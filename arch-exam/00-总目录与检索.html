@@ -1061,23 +1061,72 @@ a.atitle:hover{color:var(--accent)}
 .toolgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .toolgrid .pcard{padding-right:16px}
 
-/* 按页面直达 */
-.pnav-wrap{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 17px;margin-top:28px}
-.pnav-wrap > summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:9px;padding:13px 0;font-size:13.5px;font-weight:700;color:var(--ink)}
-.pnav-wrap > summary::-webkit-details-marker{display:none}
-.pnav-wrap > summary::before{content:"+";font-family:var(--mono);color:var(--accent);font-weight:700;width:10px;line-height:1}
-.pnav-wrap[open] > summary::before{content:"–"}
-.pnav-wrap > summary span{font-weight:400;font-size:12px;color:var(--muted)}
-.pagenav{padding:4px 0 14px;border-top:1px solid var(--line)}
-.pnrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:9px}
-.pnl{flex:none;width:40px;font-size:12px;color:var(--faint)}
-.pn{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;text-decoration:none;color:var(--ink);padding:2px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);line-height:1.75}
-.pn b{font-family:var(--mono);font-size:10.5px;color:var(--accent);font-weight:700}
-.pn.old b{color:var(--old)}
-.pn:hover{border-color:var(--accent);background:var(--accent-soft)}
-.pn .stars{font-size:10px;opacity:.75;margin-left:1px}
-.pn .pv{font-style:normal;color:var(--ok);font-weight:700;font-size:10px;margin-left:1px}
-.pn.visited{border-color:color-mix(in srgb,var(--ok) 36%,var(--line))}
+/* v10：完整课程目录（折叠，放在学习地图里；含简介 / 小节直达 / 视频 / 收藏） */
+.cat-wrap{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 17px}
+.cat-wrap > summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:13px 0;font-size:13.5px;font-weight:700;color:var(--ink)}
+.cat-wrap > summary::-webkit-details-marker{display:none}
+.cat-wrap > summary::before{content:"+";font-family:var(--mono);color:var(--accent);font-weight:700;width:10px;line-height:1}
+.cat-wrap[open] > summary::before{content:"–"}
+.cat-wrap > summary span{font-weight:400;font-size:12px;color:var(--muted)}
+.cat-body{padding:4px 0 18px;border-top:1px solid var(--line)}
+.cat-body .stageblock{margin-top:18px}
+
+/* v10：章节练习（按章节刷题） */
+.qp-wrap{margin-top:0}
+.qp-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 18px;flex-wrap:wrap}
+.qp-hd h2{display:block;font:23px var(--serif);font-weight:700;margin:0;line-height:1.3}
+.qp-hd .mh-sub{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.7}
+.qp-tools{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap}
+.qp-acts{display:flex;gap:8px;flex-wrap:wrap}
+/* 读 / 练 分段切换（学习地图 ⇄ 章节练习，两个面板顶部都有，手机端也常驻） */
+.mh-tt{min-width:0}
+.seg{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--surface-2);flex:none}
+.seg a{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:var(--muted);text-decoration:none;padding:5px 13px;border-radius:999px;line-height:1.6;white-space:nowrap;transition:background .15s,color .15s}
+.seg a i{font-style:normal;font-size:10.5px;font-weight:400;color:var(--faint);line-height:1}
+.seg a:hover{color:var(--ink)}
+.seg a.on{background:var(--surface);color:var(--accent);box-shadow:0 1px 2px color-mix(in srgb,var(--ink) 14%,transparent)}
+.seg a.on i{color:var(--accent);opacity:.7}
+.qp-btn{font:inherit;font-size:12.5px;font-weight:700;color:var(--on-accent);background:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:6px 15px;cursor:pointer;line-height:1.6;white-space:nowrap}
+.qp-btn:hover{filter:brightness(1.07)}
+.qp-btn.ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.qp-btn.ghost:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);filter:none}
+.qp-sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 4px}
+.qps{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:11px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.qps b{font:700 20px var(--serif);color:var(--ink);line-height:1.3;font-variant-numeric:tabular-nums}
+.qps span{font-size:11.5px;color:var(--muted);line-height:1.5}
+.qps.warn b{color:var(--bad)}
+.qp-stage{margin-top:22px}
+.qp-list .map-sh .qp-cnt{font-size:11px;font-weight:400;color:var(--faint);white-space:nowrap}
+.qp-rows{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qpr{display:flex;align-items:center;gap:12px;padding:11px 15px;min-width:0}
+.qpr + .qpr{border-top:1px solid var(--line)}
+.qpr:hover{background:color-mix(in srgb,var(--accent) 3%,var(--surface))}
+.qpr-b{flex:none;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:2px 7px;line-height:1.6;min-width:38px;text-align:center}
+.qpr-b.old{color:var(--old);background:var(--old-soft)}
+.qpr.done .qpr-b{background:var(--ok-soft);color:var(--ok)}
+.qpr-m{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.qpr-h{display:flex;align-items:baseline;gap:8px;min-width:0}
+.qpr-t{font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.qpr-t:hover{color:var(--accent)}
+.qpr-n{flex:none;font-size:11px;color:var(--muted);font-family:var(--mono)}
+.qpr-s{display:flex;align-items:center;gap:3px 10px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);line-height:1.5}
+.qpr-s .qpr-w{color:var(--bad);font-weight:700}
+.qpr-bar{height:3px;max-width:220px;border-radius:3px;background:var(--surface-2);overflow:hidden}
+.qpr-bar i{display:block;height:100%;background:var(--accent);border-radius:3px;opacity:.7;transition:width .3s}
+.qpr-go{flex:none;font:inherit;font-size:12px;font-weight:700;color:var(--accent);background:transparent;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));border-radius:999px;padding:5px 13px;cursor:pointer;line-height:1.6;white-space:nowrap}
+.qpr-go:hover{background:var(--accent-soft)}
+.qpr-go.pri{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.qpr-go.pri:hover{filter:brightness(1.07)}
+.qpskip{margin:8px 2px 0;font-size:11.5px;color:var(--faint);line-height:1.9}
+.qpskip a{color:var(--muted);text-decoration:none;margin-right:8px;overflow-wrap:anywhere}
+.qpskip a:hover{color:var(--accent);text-decoration:underline}
+.qp-tip{margin:18px 0 0;font-size:11.5px;color:var(--faint);line-height:1.8}
+@media (max-width:720px){
+  .qp-sum{grid-template-columns:repeat(2,1fr)}
+  .qpr{flex-wrap:wrap}
+  .qpr-t{white-space:normal}
+  .qpr-go{margin-left:auto}
+}
 
 /* ---------- 9. 刷题浮层 ---------- */
 .pq{padding:8vh 16px 24px}
@@ -1238,10 +1287,18 @@ body.is-index .readbar{display:none}
 
 /* ---------- 学习地图 ---------- */
 .map-wrap{margin-top:34px;scroll-margin-top:74px}
-.map-hd{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.map-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;margin-bottom:4px}
 .map-hd h2{display:block;font:23px var(--serif);font-weight:700;margin:0;line-height:1.3}
-.map-hd .mh-sub{font-size:12.5px;color:var(--muted)}
+.map-hd .mh-sub{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.7}
 .map-note{font-size:12.5px;color:var(--muted);margin:0 0 14px;line-height:1.8}
+.map-note a{color:var(--accent);font-weight:700;text-decoration:none}
+.map-note a:hover{text-decoration:underline}
+.map-meta{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:2px 0 6px;line-height:1.7}
+.map-meta b{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+.map-next{display:inline-flex;align-items:center;gap:6px;margin-left:auto}
+.map-next span{color:var(--faint)}
+.map-next a{color:var(--accent);font-weight:700;text-decoration:none}
+.map-next a:hover{text-decoration:underline}
 .map-mod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .mm{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px 12px;
   text-decoration:none;color:var(--ink);min-width:0;transition:border-color .15s,box-shadow .2s}
@@ -1332,11 +1389,11 @@ body.is-index .readbar{display:none}
    ====================================================================== */
 .panel-page{padding:22px 0 8px;margin-top:0;border-top:0;min-width:0}
 .panel-page[hidden]{display:none!important}
-.panel-page > .map-wrap:first-child,.panel-page > .wb-wrap:first-child{margin-top:0}
+.panel-page > .map-wrap:first-child,.panel-page > .wb-wrap:first-child,.panel-page > .qp-wrap:first-child{margin-top:0}
 .panel-page > .data-wrap:first-child{margin-top:0;padding-top:0;border-top:0}
 .panel-page > .block{margin-top:0}
 .panel-page > .searchbar{margin-top:0}
-.panel-page #dir > .stageh,.panel-page #tools > .stageh{margin-top:0}
+.panel-page #tools > .stageh{margin-top:0}
 .panel-page #hits{margin-top:16px}
 .panel-page > .nohit{margin-top:16px}
 .favbox{display:block;margin-top:0}
@@ -1397,7 +1454,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 @media print{
   .side,.sidebtn,.map-wrap,.wb-wrap,.data-wrap,.errbar{display:none!important}
   body.has-side{padding-left:0}
-  .top,.tocrail,.fabs,.cmdk,.pq,.hlbar,#sitetip,.searchbar,.dash,.acts3,.pnav-wrap,.favbtn,.readbar,.sift,.kbdhint,.rv-act,.heroact,.tocd,.starhelp{display:none!important}
+  .top,.tocrail,.fabs,.cmdk,.pq,.hlbar,#sitetip,.searchbar,.dash,.acts3,.favbtn,.readbar,.sift,.kbdhint,.rv-act,.heroact,.tocd,.starhelp,.seg{display:none!important}
   body{background:#fff!important}
   .pcard,.ucard,.hit,.panel{box-shadow:none!important}
   main > section{border-top:0;margin-top:0}
@@ -1495,20 +1552,22 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   </section>
 
   <section class="panel-page" data-panel="map" id="p-map" hidden>
-    <!-- 学习地图：三阶段模块卡 + 每页节点，点节点直接进对应考点卡学习 -->
+    <!-- 学习地图：只管「读」——三阶段路线 + 每页节点 + 折叠的完整课程目录（含小节直达 / 视频 / 收藏） -->
     <section class="map-wrap" id="map">
-      <div class="map-hd"><h2>学习地图</h2><span class="mh-sub">按 W1–W24 学习顺序，从任意节点进入考点卡</span></div>
-      <p class="map-note">每个节点 = 一张离线考点卡。编号是学习顺序，星条是希赛 PPT 提要的重要程度，进度条是你在这页读到的位置；点节点即可跳转到该页正文学习。</p>
+      <div class="map-hd">
+        <div class="mh-tt"><h2>学习地图</h2><span class="mh-sub">按 W1–W24 学习顺序，从任意节点进入考点卡</span></div>
+        <nav class="seg" aria-label="读与练切换">
+          <a class="on" href="#map" data-panel="map" aria-current="page">学习地图<i>读</i></a>
+          <a href="#dir" data-panel="dir">章节练习<i>练</i></a>
+        </nav>
+      </div>
+      <div class="map-meta"><span id="mapStat"></span><span class="map-next" id="mapNext"></span></div>
+      <p class="map-note">每个节点 = 一张离线考点卡。编号是学习顺序，星条是希赛 PPT 提要的重要程度，进度条是你在这页读到的位置；点节点直接进正文学习。刷题去 <a href="#dir" data-panel="dir">章节练习</a>。</p>
       <div class="map-mod" id="mapMod"></div>
       <div id="mapStages"></div>
-    </section>
-  </section>
-
-  <section class="panel-page" data-panel="dir" id="p-dir" hidden>
-    <div id="dir">
-      <div class="stageh"><span class="stg">目录</span>按学习顺序 W1–W24</div>
-      <p class="stagesub">S 编号 = 学习顺序；棕黄编号是原交互图解页，其余按知识卡正文生成。点卡片进入正文；「小节直达」可展开页内考点；右上角 ☆ 收藏；星条 = 对齐希赛 PPT 提要的重要程度。</p>
-      <div class="stageblock"><div class="stageh">建体系 · W1–W8（第7–15章、第18–19章）<span class="stg">10 页</span></div><div class="plist"><div class="pcard" data-f="11-架构基础与4加1视图-考点卡"><a class="pmain" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html"><div class="ph"><span class="badge">S01</span><span class="pt">架构基础与 4+1 视图</span><span class="pstar"><span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></span></div><div class="pm">第7章 7.1–7.4 · V07 7.1–7.4 · 综合知识 + 案例 / 论文地基</div><p class="pd">架构 = 构件 + 连接件 + 约束 ；把架构说清楚靠 4+1 视图 （四个描述视图 + 一个场景验证）；把架构写成可分析的形式靠 ADL 。这一页是后面所有架构题的「名词地基」。</p></a><div class="pfoot"><a class="vpill" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#sV" title="本页配套本地视频：V07 7.1–7.4">▶ 本地视频 <span>V07 7.1–7.4 · 4 段</span></a></div><details class="pmore"><summary>小节直达 <i>7 个</i></summary><div class="anch"><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#c1">架构定义<span class="stars" style="--v:3" role="img" aria-label="本卡重要程度 3.0 / 5 · 常考" title="本卡重要程度 3.0 / 5 · 常考"></span></a><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#c2">4+1 视图<span class="stars" style="--v:3" role="img" aria-label="本卡重要程度 3.0 / 5 · 常考" title="本卡重要程度 3.0 / 5 · 常考"></span></a></div><div class="uanch"><span class="ulab">子章节</span><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#u1">架构的三个定义口径<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#u2">约束与「需求分配」：架构的位置<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#u3">4+1 视图：四扇门 + 一个监控<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#u4">ADL 三要素与常见语言<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#u5">软件产品线：双生命周期 + 四要素<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a></div></details></div>
+      <details class="cat-wrap" id="catWrap">
+        <summary>完整课程目录 <span>24 张学习页 · 简介 / 小节直达 / 本地视频 / 收藏</span></summary>
+        <div class="cat-body" id="catalog"><div class="stageblock"><div class="stageh">建体系 · W1–W8（第7–15章、第18–19章）<span class="stg">10 页</span></div><div class="plist"><div class="pcard" data-f="11-架构基础与4加1视图-考点卡"><a class="pmain" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html"><div class="ph"><span class="badge">S01</span><span class="pt">架构基础与 4+1 视图</span><span class="pstar"><span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></span></div><div class="pm">第7章 7.1–7.4 · V07 7.1–7.4 · 综合知识 + 案例 / 论文地基</div><p class="pd">架构 = 构件 + 连接件 + 约束 ；把架构说清楚靠 4+1 视图 （四个描述视图 + 一个场景验证）；把架构写成可分析的形式靠 ADL 。这一页是后面所有架构题的「名词地基」。</p></a><div class="pfoot"><a class="vpill" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#sV" title="本页配套本地视频：V07 7.1–7.4">▶ 本地视频 <span>V07 7.1–7.4 · 4 段</span></a></div><details class="pmore"><summary>小节直达 <i>7 个</i></summary><div class="anch"><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#c1">架构定义<span class="stars" style="--v:3" role="img" aria-label="本卡重要程度 3.0 / 5 · 常考" title="本卡重要程度 3.0 / 5 · 常考"></span></a><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#c2">4+1 视图<span class="stars" style="--v:3" role="img" aria-label="本卡重要程度 3.0 / 5 · 常考" title="本卡重要程度 3.0 / 5 · 常考"></span></a></div><div class="uanch"><span class="ulab">子章节</span><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#u1">架构的三个定义口径<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#u2">约束与「需求分配」：架构的位置<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#u3">4+1 视图：四扇门 + 一个监控<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#u4">ADL 三要素与常见语言<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a><a href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html#u5">软件产品线：双生命周期 + 四要素<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a></div></details></div>
 <div class="pcard old" data-f="01-软件架构风格-图解记忆卡"><a class="pmain" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html"><div class="ph"><span class="badge">S02</span><span class="pt">软件架构风格</span><span class="pstar"><span class="stars" style="--v:5" role="img" aria-label="本页重要程度 5.0 / 5 · 必考" title="本页重要程度 5.0 / 5 · 必考"></span></span></div><div class="pm">第7章 7.6 · W1–W2</div><p class="pd">五大类风格全景、每种风格长什么样、场景词对号、案例答题模板。</p></a><div class="pfoot"><a class="vpill" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#sV" title="本页配套本地视频：V07 7.6.1–7.6.14">▶ 本地视频 <span>V07 7.6.1–7.6.14 · 14 段</span></a></div><details class="pmore"><summary>小节直达 <i>6 个</i></summary><div class="anch"><a href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s1">1 先看图：架构风格到底是什么<span class="stars" style="--v:4" role="img" aria-label="本小节重要程度 4.0 / 5 · 重点" title="本小节重要程度 4.0 / 5 · 重点"></span></a><a href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s2">2 五大类全景图：一张图背完整个考点<span class="stars" style="--v:5" role="img" aria-label="本小节重要程度 5.0 / 5 · 必考" title="本小节重要程度 5.0 / 5 · 必考"></span></a><a href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s3">3 每种风格长什么样：看图 + 例子<span class="stars" style="--v:5" role="img" aria-label="本小节重要程度 5.0 / 5 · 必考" title="本小节重要程度 5.0 / 5 · 必考"></span></a><a href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s4">4 场景词 → 风格：看到这些词直接对号<span class="stars" style="--v:5" role="img" aria-label="本小节重要程度 5.0 / 5 · 必考" title="本小节重要程度 5.0 / 5 · 必考"></span></a><a href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s5">5 最易混的 4 组：一句判据记住<span class="stars" style="--v:4.5" role="img" aria-label="本小节重要程度 4.5 / 5 · 高频重点" title="本小节重要程度 4.5 / 5 · 高频重点"></span></a><a href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s6">6 案例分析怎么答：试题一必答的四步模板<span class="stars" style="--v:4.5" role="img" aria-label="本小节重要程度 4.5 / 5 · 高频重点" title="本小节重要程度 4.5 / 5 · 高频重点"></span></a></div></details></div>
 <div class="pcard old" data-f="02-ABSD-图解记忆卡"><a class="pmain" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html"><div class="ph"><span class="badge">S03</span><span class="pt">ABSD 基于架构的软件开发</span><span class="pstar"><span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></span></div><div class="pm">第7章 7.5 · W1</div><p class="pd">三个基础、三个驱动力、六个阶段、顶层分解。</p></a><div class="pfoot"><a class="vpill" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#sV" title="本页配套本地视频：V07 7.5">▶ 本地视频 <span>V07 7.5 · 1 段</span></a></div><details class="pmore"><summary>小节直达 <i>7 个</i></summary><div class="anch"><a href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s1">1 先把一句话拆成三个关键词<span class="stars" style="--v:4" role="img" aria-label="本小节重要程度 4.0 / 5 · 重点" title="本小节重要程度 4.0 / 5 · 重点"></span></a><a href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s2">2 三个基础：2025下 16 直接考<span class="stars" style="--v:4" role="img" aria-label="本小节重要程度 4.0 / 5 · 重点" title="本小节重要程度 4.0 / 5 · 重点"></span></a><a href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s3">3 三个驱动：是什么在推着架构往前走<span class="stars" style="--v:3.5" role="img" aria-label="本小节重要程度 3.5 / 5 · 次重点" title="本小节重要程度 3.5 / 5 · 次重点"></span></a><a href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s4">4 六个阶段：一条流水线，末尾回到开头<span class="stars" style="--v:4" role="img" aria-label="本小节重要程度 4.0 / 5 · 重点" title="本小节重要程度 4.0 / 5 · 重点"></span></a><a href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s5">5 递归细化：顶层是「概念子系统」，终点是「构件和类」<span class="stars" style="--v:3.5" role="img" aria-label="本小节重要程度 3.5 / 5 · 次重点" title="本小节重要程度 3.5 / 5 · 次重点"></span></a><a href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s6">6 用例子跑一遍六阶段：秒杀系统<span class="stars" style="--v:3.5" role="img" aria-label="本小节重要程度 3.5 / 5 · 次重点" title="本小节重要程度 3.5 / 5 · 次重点"></span></a><a href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s7">7 四个「像」的东西，一张表分开<span class="stars" style="--v:3" role="img" aria-label="本小节重要程度 3.0 / 5 · 常考" title="本小节重要程度 3.0 / 5 · 常考"></span></a></div></details></div>
 <div class="pcard old" data-f="03-DSSA-图解记忆卡"><a class="pmain" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html"><div class="ph"><span class="badge">S04</span><span class="pt">DSSA 特定领域软件架构</span><span class="pstar"><span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></span></div><div class="pm">第7章 7.7 · W2</div><p class="pd">三个限定、三阶段三产出、垂直域与水平域、建立过程五阶段。</p></a><div class="pfoot"><a class="vpill" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#sV" title="本页配套本地视频：V07 7.7">▶ 本地视频 <span>V07 7.7 · 1 段</span></a></div><details class="pmore"><summary>小节直达 <i>7 个</i></summary><div class="anch"><a href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s1">1 定义里的三个限定：特定领域 · 一族系统 · 标准架构<span class="stars" style="--v:3" role="img" aria-label="本小节重要程度 3.0 / 5 · 常考" title="本小节重要程度 3.0 / 5 · 常考"></span></a><a href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s2">2 三阶段三产出：全篇最高频，考了 4 次<span class="stars" style="--v:3" role="img" aria-label="本小节重要程度 3.0 / 5 · 常考" title="本小节重要程度 3.0 / 5 · 常考"></span></a><a href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s3">3 垂直域 vs 水平域：同一个考点隔 4 年原样再考<span class="stars" style="--v:3" role="img" aria-label="本小节重要程度 3.0 / 5 · 常考" title="本小节重要程度 3.0 / 5 · 常考"></span></a><a href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s4">4 建立过程：五个阶段 + 三个性质（螺旋迭代）<span class="stars" style="--v:2.5" role="img" aria-label="本小节重要程度 2.5 / 5 · 次常考" title="本小节重要程度 2.5 / 5 · 次常考"></span></a><a href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s5">5 三要素 + 四类角色：把「组成」和「谁来做」对号入座<span class="stars" style="--v:3" role="img" aria-label="本小节重要程度 3.0 / 5 · 常考" title="本小节重要程度 3.0 / 5 · 常考"></span></a><a href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s6">6 用例子跑一遍：电商营销活动领域的 DSSA<span class="stars" style="--v:2.5" role="img" aria-label="本小节重要程度 2.5 / 5 · 次常考" title="本小节重要程度 2.5 / 5 · 次常考"></span></a><a href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html#s7">7 四个「领域」别混：DSSA / ABSD / DDD / 产品线<span class="stars" style="--v:2.5" role="img" aria-label="本小节重要程度 2.5 / 5 · 次常考" title="本小节重要程度 2.5 / 5 · 次常考"></span></a></div></details></div>
@@ -1531,12 +1590,34 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <div class="pcard" data-f="26-网络与通信-考点卡"><a class="pmain" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html"><div class="ph"><span class="badge">S21</span><span class="pt">网络基础与通信系统架构：OSI · TCP/UDP · 层次化网络</span><span class="pstar"><span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></span></div><div class="pm">第2章 + 第14章 · V14 挑段（约 80 分钟）+ V02 2.14 · 综合知识 3–4 题 + 案例选答</div><p class="pd">网络题分两半： 协议与设备 （OSI 七层对照表 + TCP/UDP + 端口，纯记忆送分）和 网络设计 （层次化三层 + 冗余手段 + 5G / SD-WAN 新词）。</p></a><div class="pfoot"><a class="vpill" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html#sV" title="本页配套本地视频：V14 14.1–14.6.4 全章">▶ 本地视频 <span>V14 14.1–14.6.4 全章 · 14 段</span></a></div><details class="pmore"><summary>小节直达 <i>9 个</i></summary><div class="anch"><a href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html#c1">网络基础<span class="stars" style="--v:3" role="img" aria-label="本卡重要程度 3.0 / 5 · 常考" title="本卡重要程度 3.0 / 5 · 常考"></span></a><a href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html#c2">通信系统网络架构<span class="stars" style="--v:4" role="img" aria-label="本卡重要程度 4.0 / 5 · 重点" title="本卡重要程度 4.0 / 5 · 重点"></span></a></div><div class="uanch"><span class="ulab">子章节</span><a href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html#u1">OSI 七层与设备 / 协议对照<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html#u2">TCP vs UDP、端口、DNS / DHCP<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html#u3">IP 地址与子网划分<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a><a href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html#u4">局域网 / 广域网 / 5G 三场景<span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span></a><a href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html#u5">层次化网络设计 + 网络冗余<span class="stars" style="--v:4" role="img" aria-label="本子章节重要程度 4.0 / 5 · 重点" title="本子章节重要程度 4.0 / 5 · 重点"></span></a><a href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html#u6">网络存储：DAS / NAS / SAN 与 RAID<span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span></a><a href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html#u7">IPv6、接入技术、物联网与综合布线<span class="stars" style="--v:1.5" role="img" aria-label="本子章节重要程度 1.5 / 5 · 略看" title="本子章节重要程度 1.5 / 5 · 略看"></span></a></div></details></div>
 <div class="pcard" data-f="27-中间件与新技术-考点卡"><a class="pmain" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html"><div class="ph"><span class="badge">S22</span><span class="pt">中间件与新技术：云计算 · 物联网 · 区块链 · 大模型</span><span class="pstar"><span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></span></div><div class="pm">第14章 + 第19章 19.x · V07 中间件 + V08 云计算 · 综合知识 2–4 题 + 论文素材</div><p class="pd">两块拼图： 中间件与云 是「老架构词」（五类中间件 + IaaS/PaaS/SaaS + 虚拟化 + Serverless）， 物联网 / 区块链 / 大模型 / 数字孪生 是「新概念词」（概念辨析题为主，考前过一遍即可）。</p></a><div class="pfoot"><a class="vpill" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html#sV" title="本页配套本地视频：V07 7.16–7.18 + V08 8.19–8.21 + V02 2.25–2.26">▶ 本地视频 <span>V07 7.16–7.18 + V08 8.19–8.21 + V02 2.25–2.26 · 8 段</span></a></div><details class="pmore"><summary>小节直达 <i>8 个</i></summary><div class="anch"><a href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html#c1">中间件与云计算<span class="stars" style="--v:3" role="img" aria-label="本卡重要程度 3.0 / 5 · 常考" title="本卡重要程度 3.0 / 5 · 常考"></span></a><a href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html#c2">物联网与区块链<span class="stars" style="--v:2" role="img" aria-label="本卡重要程度 2.0 / 5 · 熟悉" title="本卡重要程度 2.0 / 5 · 熟悉"></span></a><a href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html#c3">大模型与数字孪生<span class="stars" style="--v:2" role="img" aria-label="本卡重要程度 2.0 / 5 · 熟悉" title="本卡重要程度 2.0 / 5 · 熟悉"></span></a></div><div class="uanch"><span class="ulab">子章节</span><a href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html#u1">中间件：定义、七优点、九分类<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html#u2">云计算三服务、五特征、虚拟化与容器<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a><a href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html#u3">物联网三层架构与 RFID<span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span></a><a href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html#u4">区块链五特征与核心技术<span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span></a><a href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html#u5">大模型、AIGC 与数字孪生<span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span></a></div></details></div></div></div>
 <div class="stageblock"><div class="stageh">输出 · W17–W24（论文 · 数学 · 法规）<span class="stg">2 页</span></div><div class="plist"><div class="pcard" data-f="28-知识产权与标准化-考点卡"><a class="pmain" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html"><div class="ph"><span class="badge">S23</span><span class="pt">知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号</span><span class="pstar"><span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></span></div><div class="pm">第11章 · V18 必看 39 分钟 · 综合知识 1–2 题（考前一周学，别提前背）</div><p class="pd">纯背表题，考 1–2 分但极易混： 保护期限三个起算点 （创作完成 / 申请日 / 核准注册日）、 委托开发未约定归属归受托方 、 标准代号 （GB / YD / SJ / DB / Q）。建议放在 W24 或考前一周的晚上看。</p></a><div class="pfoot"><a class="vpill" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html#sV" title="本页配套本地视频：V18 18.1–18.8 全章">▶ 本地视频 <span>V18 18.1–18.8 全章 · 8 段</span></a></div><details class="pmore"><summary>小节直达 <i>6 个</i></summary><div class="anch"><a href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html#c1">知识产权与标准化<span class="stars" style="--v:4" role="img" aria-label="本卡重要程度 4.0 / 5 · 重点" title="本卡重要程度 4.0 / 5 · 重点"></span></a></div><div class="uanch"><span class="ulab">子章节</span><a href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html#u1">保护范围与对象、保护期限<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html#u2">权属判定：职务 / 委托 / 合作<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html#u3">侵权判定与合理使用<span class="stars" style="--v:4" role="img" aria-label="本子章节重要程度 4.0 / 5 · 重点" title="本子章节重要程度 4.0 / 5 · 重点"></span></a><a href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html#u4">标准化：分级、代号与采用程度<span class="stars" style="--v:1.5" role="img" aria-label="本子章节重要程度 1.5 / 5 · 略看" title="本子章节重要程度 1.5 / 5 · 略看"></span></a><a href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html#u5">其他易考小点：商标、专利三性与软件著作权<span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span></a></div></details></div>
-<div class="pcard" data-f="29-论文与案例作答-考点卡"><a class="pmain" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html"><div class="ph"><span class="badge">S24</span><span class="pt">论文与案例作答：四部曲 · 素材抽屉 · 考场时间</span><span class="pstar"><span class="stars" style="--v:5" role="img" aria-label="本页重要程度 5.0 / 5 · 必考" title="本页重要程度 5.0 / 5 · 必考"></span></span></div><div class="pm">V19 论文写作（1 小时 49 分）+ V05 案例技巧 · 输出环节：把知识卡变成分数</div><p class="pd">前 23 页解决「知道」，这一页解决 「写得出」 ：论文四部曲 + 三段论点骨架、素材库的 A / B 项目与 C1–C9 技术抽屉、36 道论文真题速查、案例必答题骨架与题面动词的得分点、三科时间分配。</p></a><div class="pfoot"><a class="vpill" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#sV" title="本页配套本地视频：V19 19.1–19.5 全章 + V05 5.1–5.4 全章">▶ 本地视频 <span>V19 19.1–19.5 全章 + V05 5.1–5.4 全章 · 9 段</span></a></div><details class="pmore"><summary>小节直达 <i>12 个</i></summary><div class="anch"><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#x1">论文：四部曲与段落骨架<span class="stars" style="--v:5" role="img" aria-label="本专题重要程度 5.0 / 5 · 必考" title="本专题重要程度 5.0 / 5 · 必考"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#x2">素材库：项目底座 A / B 与技术抽屉 C1–C9<span class="stars" style="--v:4.5" role="img" aria-label="本专题重要程度 4.5 / 5 · 高频重点" title="本专题重要程度 4.5 / 5 · 高频重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#x3">36 道论文真题速查（2020 下 – 2026 上）<span class="stars" style="--v:3.5" role="img" aria-label="本专题重要程度 3.5 / 5 · 次重点" title="本专题重要程度 3.5 / 5 · 次重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#x4">案例：必答题骨架与选答题分布<span class="stars" style="--v:4.5" role="img" aria-label="本专题重要程度 4.5 / 5 · 高频重点" title="本专题重要程度 4.5 / 5 · 高频重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#x5">三科时间分配与答题顺序<span class="stars" style="--v:3.5" role="img" aria-label="本专题重要程度 3.5 / 5 · 次重点" title="本专题重要程度 3.5 / 5 · 次重点"></span></a></div><div class="uanch"><span class="ulab">子章节</span><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u1">论文四部曲与段落骨架<span class="stars" style="--v:5" role="img" aria-label="本子章节重要程度 5.0 / 5 · 必考" title="本子章节重要程度 5.0 / 5 · 必考"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u2">摘要模板与框架字数<span class="stars" style="--v:5" role="img" aria-label="本子章节重要程度 5.0 / 5 · 必考" title="本子章节重要程度 5.0 / 5 · 必考"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u3">正文写作七要、评分线与常见病<span class="stars" style="--v:4.5" role="img" aria-label="本子章节重要程度 4.5 / 5 · 高频重点" title="本子章节重要程度 4.5 / 5 · 高频重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u4">主题训练四题骨架<span class="stars" style="--v:4" role="img" aria-label="本子章节重要程度 4.0 / 5 · 重点" title="本子章节重要程度 4.0 / 5 · 重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u5">素材抽屉：项目底座与 C1–C9 技术抽屉<span class="stars" style="--v:3.5" role="img" aria-label="本子章节重要程度 3.5 / 5 · 次重点" title="本子章节重要程度 3.5 / 5 · 次重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u6">案例作答：必答题骨架与选答分布<span class="stars" style="--v:4.5" role="img" aria-label="本子章节重要程度 4.5 / 5 · 高频重点" title="本子章节重要程度 4.5 / 5 · 高频重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u7">三科时间分配与答题顺序<span class="stars" style="--v:3.5" role="img" aria-label="本子章节重要程度 3.5 / 5 · 次重点" title="本子章节重要程度 3.5 / 5 · 次重点"></span></a></div></details></div></div></div>
-    </div>
-    <details class="pnav-wrap"><summary>按页面直达 <span>24 张学习页 · 5 个训练工具 · 点击展开</span></summary><nav class="pagenav" id="pagenav" aria-label="按页面直达"><div class="pnh"><span>🧭 按页面直达</span><i>靛蓝编号 = 考点卡（S01、S07–S24）· 青绿编号 = 原交互图解页（S02–S06）与训练工具</i></div><div class="pnrow"><span class="pnl">建体系</span><a class="pn" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构基础与 4+1 视图"><b>S01</b>架构基础<span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></a><a class="pn old" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="软件架构风格"><b>S02</b>架构风格<span class="stars" style="--v:5" role="img" aria-label="本页重要程度 5.0 / 5 · 必考" title="本页重要程度 5.0 / 5 · 必考"></span></a><a class="pn old" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="ABSD 基于架构的软件开发"><b>S03</b>ABSD<span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></a><a class="pn old" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="DSSA 特定领域软件架构"><b>S04</b>DSSA<span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></a><a class="pn old" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="质量属性与质量属性场景"><b>S05</b>质量属性<span class="stars" style="--v:5" role="img" aria-label="本页重要程度 5.0 / 5 · 必考" title="本页重要程度 5.0 / 5 · 必考"></span></a><a class="pn old" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="架构评估与 ATAM"><b>S06</b>架构评估<span class="stars" style="--v:4.5" role="img" aria-label="本页重要程度 4.5 / 5 · 高频重点" title="本页重要程度 4.5 / 5 · 高频重点"></span></a><a class="pn" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="可靠性设计与架构演化"><b>S07</b>可靠性与演化<span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></a><a class="pn" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统架构与层次式架构"><b>S08</b>信息系统与分层<span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></a><a class="pn" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="云原生架构与 Serverless"><b>S09</b>云原生<span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></a><a class="pn" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="SOA 与微服务架构"><b>S10</b>SOA与微服务<span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></a></div>
-<div class="pnrow"><span class="pnl">转化</span><a class="pn" href="./16-%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全架构与安全模型"><b>S11</b>安全架构<span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></a><a class="pn" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="大数据架构：Lambda 与 Kappa"><b>S12</b>大数据架构<span class="stars" style="--v:3.5" role="img" aria-label="本页重要程度 3.5 / 5 · 次重点" title="本页重要程度 3.5 / 5 · 次重点"></span></a><a class="pn" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="嵌入式架构与 FACE"><b>S13</b>嵌入式架构<span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></a><a class="pn" href="./19-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="数据库系统：规范化 · 分布式 · 缓存 · NoSQL"><b>S14</b>数据库系统<span class="stars" style="--v:5" role="img" aria-label="本页重要程度 5.0 / 5 · 必考" title="本页重要程度 5.0 / 5 · 必考"></span></a><a class="pn" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息安全：密码学 · 访问控制 · 安全设备 · 等保"><b>S15</b>信息安全<span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></a><a class="pn" href="./21-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BC%80%E5%8F%91%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="软件工程：开发模型 · CMMI · 测试 · 复用与再工程"><b>S16</b>软件工程<span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></a><a class="pn" href="./22-UML%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E6%9E%90-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="UML 九图与结构化分析（DFD / ER）"><b>S17</b>UML与结构化分析<span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></a><a class="pn" href="./23-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%80%A7%E8%83%BD-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="计算机系统与性能：存储 · 流水线 · 操作系统"><b>S18</b>计算机系统<span class="stars" style="--v:5" role="img" aria-label="本页重要程度 5.0 / 5 · 必考" title="本页重要程度 5.0 / 5 · 必考"></span></a><a class="pn" href="./24-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="进度计算与经济管理：关键路径 · 数学 · 决策"><b>S19</b>项目管理与数学<span class="stars" style="--v:3.5" role="img" aria-label="本页重要程度 3.5 / 5 · 次重点" title="本页重要程度 3.5 / 5 · 次重点"></span></a><a class="pn" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统分类与系统工程方法：四类系统 · 霍尔三维"><b>S20</b>信息系统与系统工程<span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></a><a class="pn" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络基础与通信系统架构：OSI · TCP/UDP · 层次化网络"><b>S21</b>网络与通信<span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></a><a class="pn" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="中间件与新技术：云计算 · 物联网 · 区块链 · 大模型"><b>S22</b>中间件与新技术<span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></a></div>
-<div class="pnrow"><span class="pnl">输出</span><a class="pn" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号"><b>S23</b>知识产权与标准化<span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></a><a class="pn" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="论文与案例作答：四部曲 · 素材抽屉 · 考场时间"><b>S24</b>论文与案例作答<span class="stars" style="--v:5" role="img" aria-label="本页重要程度 5.0 / 5 · 必考" title="本页重要程度 5.0 / 5 · 必考"></span></a></div>
-<div class="pnrow"><span class="pnl">训练</span><a class="pn old" href="./04-%E6%95%B0%E5%AD%97%E6%A1%A9%E6%89%8B%E6%8E%8C%E5%8D%A1.html" title="数字桩手掌卡"><b>04</b>数字桩手掌卡<span class="stars" style="--v:3" role="img" aria-label="本页重要程度 3.0 / 5 · 常考" title="本页重要程度 3.0 / 5 · 常考"></span></a><a class="pn old" href="./05-%E7%A9%BA%E7%99%BD%E9%BB%98%E5%86%99%E5%8D%B7.html" title="空白默写卷（风格线）"><b>05</b>空白默写卷（风格线）<span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></a><a class="pn old" href="./06-%E4%B8%89%E9%A1%B5%E6%B7%B7%E9%A2%98%E4%BA%A4%E9%94%99%E5%8D%B7.html" title="三页混题交错卷"><b>06</b>三页混题交错卷<span class="stars" style="--v:4" role="img" aria-label="本页重要程度 4.0 / 5 · 重点" title="本页重要程度 4.0 / 5 · 重点"></span></a><a class="pn old" href="./09-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0-%E9%BB%98%E5%86%99%E5%8D%B7.html" title="架构评估默写卷"><b>09</b>架构评估默写卷<span class="stars" style="--v:4.5" role="img" aria-label="本页重要程度 4.5 / 5 · 高频重点" title="本页重要程度 4.5 / 5 · 高频重点"></span></a><a class="pn old" href="./10-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0-%E6%B7%B7%E9%A2%98%E5%8D%B7.html" title="架构评估混题卷"><b>10</b>架构评估混题卷<span class="stars" style="--v:4.5" role="img" aria-label="本页重要程度 4.5 / 5 · 高频重点" title="本页重要程度 4.5 / 5 · 高频重点"></span></a></div></nav></details>
+<div class="pcard" data-f="29-论文与案例作答-考点卡"><a class="pmain" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html"><div class="ph"><span class="badge">S24</span><span class="pt">论文与案例作答：四部曲 · 素材抽屉 · 考场时间</span><span class="pstar"><span class="stars" style="--v:5" role="img" aria-label="本页重要程度 5.0 / 5 · 必考" title="本页重要程度 5.0 / 5 · 必考"></span></span></div><div class="pm">V19 论文写作（1 小时 49 分）+ V05 案例技巧 · 输出环节：把知识卡变成分数</div><p class="pd">前 23 页解决「知道」，这一页解决 「写得出」 ：论文四部曲 + 三段论点骨架、素材库的 A / B 项目与 C1–C9 技术抽屉、36 道论文真题速查、案例必答题骨架与题面动词的得分点、三科时间分配。</p></a><div class="pfoot"><a class="vpill" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#sV" title="本页配套本地视频：V19 19.1–19.5 全章 + V05 5.1–5.4 全章">▶ 本地视频 <span>V19 19.1–19.5 全章 + V05 5.1–5.4 全章 · 9 段</span></a></div><details class="pmore"><summary>小节直达 <i>12 个</i></summary><div class="anch"><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#x1">论文：四部曲与段落骨架<span class="stars" style="--v:5" role="img" aria-label="本专题重要程度 5.0 / 5 · 必考" title="本专题重要程度 5.0 / 5 · 必考"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#x2">素材库：项目底座 A / B 与技术抽屉 C1–C9<span class="stars" style="--v:4.5" role="img" aria-label="本专题重要程度 4.5 / 5 · 高频重点" title="本专题重要程度 4.5 / 5 · 高频重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#x3">36 道论文真题速查（2020 下 – 2026 上）<span class="stars" style="--v:3.5" role="img" aria-label="本专题重要程度 3.5 / 5 · 次重点" title="本专题重要程度 3.5 / 5 · 次重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#x4">案例：必答题骨架与选答题分布<span class="stars" style="--v:4.5" role="img" aria-label="本专题重要程度 4.5 / 5 · 高频重点" title="本专题重要程度 4.5 / 5 · 高频重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#x5">三科时间分配与答题顺序<span class="stars" style="--v:3.5" role="img" aria-label="本专题重要程度 3.5 / 5 · 次重点" title="本专题重要程度 3.5 / 5 · 次重点"></span></a></div><div class="uanch"><span class="ulab">子章节</span><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u1">论文四部曲与段落骨架<span class="stars" style="--v:5" role="img" aria-label="本子章节重要程度 5.0 / 5 · 必考" title="本子章节重要程度 5.0 / 5 · 必考"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u2">摘要模板与框架字数<span class="stars" style="--v:5" role="img" aria-label="本子章节重要程度 5.0 / 5 · 必考" title="本子章节重要程度 5.0 / 5 · 必考"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u3">正文写作七要、评分线与常见病<span class="stars" style="--v:4.5" role="img" aria-label="本子章节重要程度 4.5 / 5 · 高频重点" title="本子章节重要程度 4.5 / 5 · 高频重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u4">主题训练四题骨架<span class="stars" style="--v:4" role="img" aria-label="本子章节重要程度 4.0 / 5 · 重点" title="本子章节重要程度 4.0 / 5 · 重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u5">素材抽屉：项目底座与 C1–C9 技术抽屉<span class="stars" style="--v:3.5" role="img" aria-label="本子章节重要程度 3.5 / 5 · 次重点" title="本子章节重要程度 3.5 / 5 · 次重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u6">案例作答：必答题骨架与选答分布<span class="stars" style="--v:4.5" role="img" aria-label="本子章节重要程度 4.5 / 5 · 高频重点" title="本子章节重要程度 4.5 / 5 · 高频重点"></span></a><a href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html#u7">三科时间分配与答题顺序<span class="stars" style="--v:3.5" role="img" aria-label="本子章节重要程度 3.5 / 5 · 次重点" title="本子章节重要程度 3.5 / 5 · 次重点"></span></a></div></details></div></div></div></div>
+      </details>
+    </section>
+  </section>
+
+  <section class="panel-page" data-panel="dir" id="p-dir" hidden>
+    <!-- 章节练习：只管「练」——按章节从题库抽题，答错进错题本、做对移出 -->
+    <section class="qp-wrap" id="quizbychapter">
+      <div class="qp-hd">
+        <div class="mh-tt">
+          <h2>章节练习</h2>
+          <span class="mh-sub">按章节从题库抽题，答完即判、附解析；答错自动进错题本，做对即移出</span>
+        </div>
+        <div class="qp-tools">
+          <nav class="seg" aria-label="读与练切换">
+            <a href="#map" data-panel="map">学习地图<i>读</i></a>
+            <a class="on" href="#dir" data-panel="dir" aria-current="page">章节练习<i>练</i></a>
+          </nav>
+          <div class="qp-acts">
+            <button class="qp-btn" type="button" data-act="practice">随机 10 题</button>
+            <button class="qp-btn ghost" type="button" data-act="wrong">错题重做</button>
+          </div>
+        </div>
+      </div>
+      <div class="qp-sum" id="qpSum"></div>
+      <div class="qp-list" id="qpList"></div>
+      <p class="qp-tip">每章对应一张考点卡：点章节标题回看正文；考点卡里的页内「真题演练」也照常可用。</p>
+    </section>
   </section>
 
   <section class="panel-page" data-panel="wrong" id="p-wrong" hidden>
@@ -2618,20 +2699,10 @@ var EXAM_DAY = '2027-05-22';
         rp.style.width = Math.max(4, Math.min(100, pct)) + '%';
       } else if (rp && rp.parentNode){ rp.parentNode.removeChild(rp); }
     });
-    $$('.pagenav .pn').forEach(function(a){
-      var f = (a.getAttribute('href') || '').replace(/^\.\//, '').split('#')[0].replace(/\.html$/, '');
-      var pct = V[f] || 0;
-      a.classList.toggle('visited', pct >= 3);
-      var pv = a.querySelector('.pv');
-      if (pct >= 3){
-        if (!pv){ pv = D.createElement('i'); pv.className = 'pv'; a.appendChild(pv); }
-        pv.textContent = pct >= 85 ? '✓' : '·';
-      } else if (pv && pv.parentNode){ pv.parentNode.removeChild(pv); }
-    });
     WB.paintFav();
   }
 
-  /* ================= v4：学习地图（每节点直达考点卡） ================= */
+  /* ================= v10：学习地图（只管「读」：阶段路线 + 节点进度 + 折叠目录） ================= */
   var MAP_STAGE = [
     {g:1, n:'建体系', w:'W1–W8', d:'第 7–15 章、第 18–19 章 · 先把架构主干搭起来'},
     {g:2, n:'转化',   w:'W9–W16', d:'第 16 章、第 6 章、第 4 章、第 5 章、第 2/3/1 章'},
@@ -2640,17 +2711,29 @@ var EXAM_DAY = '2027-05-22';
   function stars(v){ return (v === undefined || v === null) ? '' : '<span class="stars" style="--v:' + v + '" role="img" aria-label="重要程度 ' + v + ' / 5"></span>'; }
   function stageList(g){ return PG.filter(function(p){ return (p.g || 1) === g; }); }
   function renderMap(){
-    var V = WB.vis();
+    var V = WB.vis(), tot = PG.length, sum = 0, done = 0, next = null;
+    PG.forEach(function(p){
+      var v = V[p.f] || 0; sum += v;
+      if (v >= 85) done++; else if (!next) next = p;
+    });
+    var avg = tot ? Math.round(sum / tot) : 0;
+    var stat = $('#mapStat'), nx = $('#mapNext');
+    if (stat) stat.innerHTML = '共 <b>' + tot + '</b> 页 · 已读完 <b>' + done + '</b> 页 · 平均进度 <b>' + avg + '%</b>';
+    if (nx){
+      nx.innerHTML = next
+        ? '<span>下一站</span><a href="' + pgurl(next.f) + '">' + esc(next.s + ' · ' + next.t) + ' →</a>'
+        : '<span>全部读完</span><a href="#review" data-panel="review">去复习清单 →</a>';
+    }
     $('#mapMod').innerHTML = MAP_STAGE.map(function(st){
-      var list = stageList(st.g), sum = 0, done = 0;
-      list.forEach(function(p){ var v = V[p.f] || 0; sum += v; if (v >= 85) done++; });
-      var avg = list.length ? Math.round(sum / list.length) : 0;
+      var list = stageList(st.g), s = 0, d = 0;
+      list.forEach(function(p){ var v = V[p.f] || 0; s += v; if (v >= 85) d++; });
+      var a = list.length ? Math.round(s / list.length) : 0;
       return '<a class="mm" href="#map-stage-' + st.g + '">' +
         '<div class="mm-n">' + st.w + ' · 阶段 ' + st.g + '</div>' +
         '<div class="mm-t">' + st.n + '</div><div class="mm-d">' + esc(st.d) + '</div>' +
-        '<div class="mm-p"><i style="width:' + avg + '%"></i></div>' +
-        '<div class="mm-m"><span><b>' + done + '</b> / ' + list.length + ' 页已读完</span>' +
-        '<span>平均 <b>' + avg + '%</b> · 进入地图 →</span></div></a>';
+        '<div class="mm-p"><i style="width:' + a + '%"></i></div>' +
+        '<div class="mm-m"><span><b>' + d + '</b> / ' + list.length + ' 页已读完</span>' +
+        '<span>平均 <b>' + a + '%</b> · 进入地图 →</span></div></a>';
     }).join('');
     $('#mapStages').innerHTML = MAP_STAGE.map(function(st){
       var list = stageList(st.g);
@@ -2661,8 +2744,7 @@ var EXAM_DAY = '2027-05-22';
         return '<a class="mp-node' + (p.old ? ' old' : '') + (v >= 85 ? ' done' : '') + '" href="' + pgurl(p.f) + '">' +
           '<div class="mp-n">' + esc(p.s) + chip + '</div>' +
           '<div class="mp-t">' + esc(p.t) + '</div>' +
-          '<div class="mp-m">' + stars(p.st) + '<span>' + (p.n || 0) + ' 题</span>' +
-          (p.v ? '<span>· ' + p.v + ' 段视频</span>' : '') + '<span class="mp-go">去学习 ›</span></div>' +
+          '<div class="mp-m">' + stars(p.st) + '<span class="mp-go">去学习 ›</span></div>' +
           (v >= 3 ? '<div class="mp-bar"><i style="width:' + Math.max(4, Math.min(100, v)) + '%"></i></div>' : '') +
           '</a>';
       }).join('');
@@ -2670,6 +2752,62 @@ var EXAM_DAY = '2027-05-22';
         '<span class="stg">阶段 ' + st.g + '</span>' + st.n + ' · ' + st.w +
         '<span style="font-weight:400;color:var(--muted);font-size:12px">' + list.length + ' 页</span></div>' +
         '<div class="mp-grid">' + nodes + '</div></div>';
+    }).join('');
+  }
+
+  /* ================= v10：章节练习（只管「练」：按章节抽题 + 进度 / 正确率 / 错题） ================= */
+  function chapterIds(f){ var ids = []; QB.forEach(function(q){ if (q.f === f) ids.push(q.i); }); return ids; }
+  function quizByFile(){
+    var qa = WB.quizAll(), by = {};
+    QB.forEach(function(q){
+      var o = by[q.f] || (by[q.f] = {ids:[], att:0, right:0, wrong:0});
+      o.ids.push(q.i);
+      var e = qa[q.i];
+      if (e){ o.att++; if (e.ok === 1) o.right++; else o.wrong++; }
+    });
+    return by;
+  }
+  function renderQuizByChapter(){
+    var box = $('#qpList'); if (!box) return;
+    var st = WB.stats(), by = quizByFile(), nQ = QB.length;
+    var sum = $('#qpSum');
+    if (sum){
+      var cap = nQ ? Math.round(st.quizN / nQ * 100) : 0;
+      sum.innerHTML =
+        '<div class="qps"><b>' + nQ + '</b><span>题库总题数</span></div>' +
+        '<div class="qps"><b>' + st.quizN + '</b><span>已练 ' + st.quizN + ' 题 · 覆盖 ' + cap + '%</span></div>' +
+        '<div class="qps"><b>' + (st.quizN ? st.quizAcc + '%' : '—') + '</b><span>累计正确率</span></div>' +
+        '<div class="qps' + (st.wrongN ? ' warn' : '') + '"><b>' + st.wrongN + '</b><span>错题待重做</span></div>';
+    }
+    box.innerHTML = MAP_STAGE.map(function(sg){
+      var rows = [], skip = [];
+      stageList(sg.g).forEach(function(p){
+        var cs = by[p.f];
+        if (!cs || !cs.ids.length){ skip.push(p); return; }
+        var pct = Math.round(cs.att / cs.ids.length * 100);
+        var acc = cs.att ? Math.round(cs.right / cs.att * 100) + '%' : '—';
+        var state = cs.att === 0 ? '还没练' : (cs.att >= cs.ids.length ? '已做完' : '已练 ' + cs.att + ' / ' + cs.ids.length);
+        rows.push('<div class="qpr' + (cs.att >= cs.ids.length ? ' done' : '') + '">' +
+          '<span class="qpr-b' + (p.old ? ' old' : '') + '">' + esc(p.s) + '</span>' +
+          '<div class="qpr-m">' +
+            '<div class="qpr-h"><a class="qpr-t" href="' + pgurl(p.f) + '">' + esc(p.t) + '</a>' +
+            '<span class="qpr-n">' + cs.ids.length + ' 题</span></div>' +
+            '<div class="qpr-s"><span>' + state + '</span>' + (cs.att ? '<span>正确率 ' + acc + '</span>' : '') +
+            (cs.wrong ? '<span class="qpr-w">错题 ' + cs.wrong + '</span>' : '') + '</div>' +
+            '<div class="qpr-bar"><i style="width:' + pct + '%"></i></div>' +
+          '</div>' +
+          '<button class="qpr-go' + (cs.att ? '' : ' pri') + '" type="button" data-quiz="' + esc(p.f) + '">' +
+            (cs.att ? '再练本章' : '练本章') + '</button></div>');
+      });
+      if (!rows.length) return '';
+      var skipHtml = skip.length
+        ? '<p class="qpskip">无选择题题库，直接去学：' + skip.map(function(p){
+            return '<a href="' + pgurl(p.f) + '">' + esc(p.s + ' ' + p.t) + ' ›</a>';
+          }).join('') + '</p>'
+        : '';
+      return '<div class="qp-stage"><div class="map-sh"><span class="stg">阶段 ' + sg.g + '</span>' + sg.n + ' · ' + sg.w +
+        '<span class="qp-cnt">' + rows.length + ' 章可练</span></div>' +
+        '<div class="qp-rows">' + rows.join('') + '</div>' + skipHtml + '</div>';
     }).join('');
   }
 
@@ -2728,11 +2866,17 @@ var EXAM_DAY = '2027-05-22';
     CUR_PANEL = name;
     $$('.panel-page').forEach(function(sec){ sec.hidden = sec.getAttribute('data-panel') !== name; });
     $$('.side a[data-panel]').forEach(function(a){ a.classList.toggle('on', a.getAttribute('data-panel') === name); });
+    $$('.seg a[data-panel]').forEach(function(a){
+      var on = a.getAttribute('data-panel') === name;
+      a.classList.toggle('on', on);
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
     var cr = $('#crumbCur'); if (cr) cr.textContent = PANEL_TITLE[name];
     D.body.classList.remove('side-open');
     if (opts.hash !== false){ try{ history.replaceState(null, '', '#' + name); }catch(e){} }
     if (!opts.keepScroll){ try{ W.scrollTo(0, 0); }catch(e){} }
     if (name === 'map') renderMap();
+    else if (name === 'dir') renderQuizByChapter();
     else if (name === 'wrong'){ renderWrong(); updateSide(); }
     else if (name === 'review') renderReview();
     else if (name === 'fav' || name === 'home') renderFoot();
@@ -2791,13 +2935,13 @@ var EXAM_DAY = '2027-05-22';
     }catch(e){ dataLog('导出失败：' + e.message); WB.showErr && WB.showErr('导出失败', e.message); }
   }
 
-  function renderAll(){ renderToday(); renderFoot(); renderActs(); renderReview(); renderMap(); renderWrong(); updateSide(); renderData(); updateCards(); }
+  function renderAll(){ renderToday(); renderFoot(); renderActs(); renderReview(); renderMap(); renderWrong(); updateSide(); renderData(); updateCards(); renderQuizByChapter(); }
 
   /* ================= 刷题（每日一练 / 错题重做） ================= */
   var pqEl = $('#pq'), pqBody = $('#pqBody'), pqMode = $('#pqMode'), pqBar = $('#pqBar'),
       pqIdx = $('#pqIdx'), pqScore = $('#pqScore'), pqNext = $('#pqNext'), pqFoot = $('#pqFoot');
   var ses = null;
-  var MODE_LABEL = {daily:'每日一练', wrong:'错题重做', again:'再来一组', one:'单题重做'};
+  var MODE_LABEL = {daily:'每日一练', wrong:'错题重做', again:'再来一组', one:'单题重做', chapter:'章节练习'};
   function hashStr(s){ var h = 2166136261; for (var i = 0; i < s.length; i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
   function mulberry(seed){
     return function(){
@@ -2822,7 +2966,7 @@ var EXAM_DAY = '2027-05-22';
   function wrongIds(){
     return WB.wrongList().filter(function(id){ return !!QBM[id]; });
   }
-  function startQuiz(mode, idsOverride){
+  function startQuiz(mode, idsOverride, label){
     var ids = idsOverride;
     if (!ids){
     if (mode === 'wrong'){
@@ -2835,7 +2979,7 @@ var EXAM_DAY = '2027-05-22';
     }
     }
     if (!ids || !ids.length){ WB.toast('没有可练的题'); return; }
-    ses = {mode:mode, ids:ids, i:0, right:0, wrong:0, answered:false, done:false};
+    ses = {mode:mode, ids:ids, i:0, right:0, wrong:0, answered:false, done:false, label:label || ''};
     pqEl.hidden = false; pqFoot.hidden = false;
     D.body.classList.add('pqopen');
     renderQ();
@@ -2849,7 +2993,7 @@ var EXAM_DAY = '2027-05-22';
   function renderQ(){
     var q = QBM[ses.ids[ses.i]];
     ses.answered = false;
-    pqMode.innerHTML = MODE_LABEL[ses.mode] + '<i>共 ' + ses.ids.length + ' 题</i>';
+    pqMode.innerHTML = esc(ses.label || MODE_LABEL[ses.mode] || '练习') + '<i>共 ' + ses.ids.length + ' 题</i>';
     pqIdx.textContent = (ses.i + 1) + ' / ' + ses.ids.length;
     pqBar.style.width = Math.round(ses.i / ses.ids.length * 100) + '%';
     pqScore.textContent = ses.i === 0 ? '选择答案后查看解析' : ('已答 ' + ses.i + ' 题 · 答对 ' + ses.right);
@@ -2896,7 +3040,7 @@ var EXAM_DAY = '2027-05-22';
   function renderResult(){
     ses.done = true;
     var n = ses.ids.length, r = ses.right, pct = n ? Math.round(r / n * 100) : 0;
-    pqMode.innerHTML = MODE_LABEL[ses.mode] + '<i>本轮结果</i>';
+    pqMode.innerHTML = esc(ses.label || MODE_LABEL[ses.mode] || '练习') + '<i>本轮结果</i>';
     pqIdx.textContent = n + ' / ' + n;
     pqBar.style.width = '100%';
     var tag = pct >= 90 ? '稳了，保持节奏' : (pct >= 70 ? '不错，再过一遍错题' : (pct >= 50 ? '基础有了，回看错题解析' : '别急，先把错题对应的考点读一遍'));
@@ -2906,7 +3050,8 @@ var EXAM_DAY = '2027-05-22';
     pqBody.innerHTML = '<div class="pq-res"><div class="big">' + r + '<small>/ ' + n + ' 题</small></div>' +
       '<div class="tag">' + esc(tag) + ' · 正确率 ' + pct + '%</div>' +
       '<p>' + esc(msg) + '</p><div class="resacts">' +
-      '<button class="pq-btn" type="button" data-act="again">再来一组</button>' +
+      '<button class="pq-btn" type="button" data-act="' + (ses.mode === 'chapter' ? 'rechapter' : 'again') + '">' +
+        (ses.mode === 'chapter' ? '再练本章' : '再来一组') + '</button>' +
       (wrongIds().length ? '<button class="pq-btn ghost" type="button" data-act="wrong">重做错题</button>' : '') +
       '<button class="pq-btn ghost" type="button" data-act="close">回到学习台</button>' +
       '</div></div>';
@@ -2943,6 +3088,7 @@ var EXAM_DAY = '2027-05-22';
       if (act === 'practice'){ ev.preventDefault(); startQuiz('daily'); return; }
       if (act === 'wrong'){ ev.preventDefault(); startQuiz('wrong'); return; }
       if (act === 'again'){ ev.preventDefault(); startQuiz('again'); return; }
+      if (act === 'rechapter'){ ev.preventDefault(); if (ses && ses.ids) startQuiz('chapter', ses.ids.slice(), ses.label || ''); return; }
       if (act === 'close'){ ev.preventDefault(); closeQuiz(); return; }
       if (act === 'wrongclear'){
         ev.preventDefault();
@@ -2979,6 +3125,15 @@ var EXAM_DAY = '2027-05-22';
     }
     var one = el.closest('[data-one]');
     if (one){ ev.preventDefault(); startQuiz('one', [one.getAttribute('data-one')]); return; }
+    var qz = el.closest('[data-quiz]');
+    if (qz){
+      ev.preventDefault();
+      var qf = qz.getAttribute('data-quiz'), qp = PGM[qf];
+      var qids = chapterIds(qf);
+      if (!qids.length){ WB.toast('这一章暂无选择题'); return; }
+      startQuiz('chapter', qids, (qp ? qp.s + ' · ' : '') + '章节练习');
+      return;
+    }
     var drop = el.closest('[data-drop]');
     if (drop){ ev.preventDefault(); if (WB.dropQuiz) WB.dropQuiz(drop.getAttribute('data-drop')); WB.toast('已移出错题本'); return; }
     var wm = el.closest('[data-wmin]');
@@ -3020,7 +3175,7 @@ var EXAM_DAY = '2027-05-22';
   });
 
   D.addEventListener('wbday', function(){ renderToday(); renderActs(); });
-  D.addEventListener('wbquiz', function(){ renderToday(); renderFoot(); renderActs(); renderWrong(); updateSide(); });
+  D.addEventListener('wbquiz', function(){ renderToday(); renderFoot(); renderActs(); renderWrong(); updateSide(); renderQuizByChapter(); });
   D.addEventListener('wbsrs', function(){ renderToday(); renderFoot(); renderReview(); updateSide(); });
   D.addEventListener('wbdata', function(){ renderAll(); });
   var df = $('#dataFile');
