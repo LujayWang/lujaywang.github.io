@@ -606,6 +606,9 @@ footer a:hover{text-decoration:underline}
 .iconbtn.on{color:var(--star-on)}
 .vault{font-size:12.5px;font-weight:600;text-decoration:none;color:var(--ink);padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--surface);white-space:nowrap;margin-left:4px;transition:.15s}
 .vault:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.quizbtn{font-size:12.5px;font-weight:700;text-decoration:none;color:var(--accent);padding:5px 12px;border:1px solid color-mix(in srgb,var(--accent) 42%,var(--line));border-radius:999px;background:var(--accent-soft);white-space:nowrap;margin-left:4px;transition:.15s}
+.quizbtn i{font-style:normal;font-family:var(--mono);font-size:11px;opacity:.78;margin-left:2px}
+.quizbtn:hover{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 
 /* ---------- 4. 文章头（hero） ---------- */
 .hero{padding:40px 0 6px}
@@ -790,8 +793,9 @@ table.small th,table.small td{padding:7px 10px;font-size:13px}
 /* ---------- 7. 右侧目录 rail / 浮层 ---------- */
 .tocrail{display:none}
 @media (min-width:1440px){
+  html.has-rail body{padding-right:212px}
   html.has-rail .tocrail{display:flex;flex-direction:column;gap:10px;position:fixed;top:84px;
-    right:max(10px,calc((100vw - 1060px)/2 - 196px));width:180px;max-height:calc(100vh - 170px);
+    right:14px;width:176px;max-height:calc(100vh - 170px);
     overflow:auto;z-index:35;font-size:12px;line-height:1.5;padding:0 2px 4px;scrollbar-width:thin}
   html.has-rail .tocrail::-webkit-scrollbar{width:3px}
   html.has-rail .tocrail::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:3px}
@@ -1113,10 +1117,13 @@ a.atitle:hover{color:var(--accent)}
 .qpr-s .qpr-w{color:var(--bad);font-weight:700}
 .qpr-bar{height:3px;max-width:220px;border-radius:3px;background:var(--surface-2);overflow:hidden}
 .qpr-bar i{display:block;height:100%;background:var(--accent);border-radius:3px;opacity:.7;transition:width .3s}
-.qpr-go{flex:none;font:inherit;font-size:12px;font-weight:700;color:var(--accent);background:transparent;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));border-radius:999px;padding:5px 13px;cursor:pointer;line-height:1.6;white-space:nowrap}
+.qpr-go{flex:none;font:inherit;font-size:12px;font-weight:700;color:var(--accent);background:transparent;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));border-radius:999px;padding:5px 13px;cursor:pointer;line-height:1.6;white-space:nowrap;text-decoration:none}
 .qpr-go:hover{background:var(--accent-soft)}
 .qpr-go.pri{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .qpr-go.pri:hover{filter:brightness(1.07)}
+.qpr-go.go{color:var(--ink);border-color:var(--line-strong);background:transparent}
+.qpr-go.go:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.qpr-acts{display:flex;align-items:center;gap:6px;flex:none}
 .qpskip{margin:8px 2px 0;font-size:11.5px;color:var(--faint);line-height:1.9}
 .qpskip a{color:var(--muted);text-decoration:none;margin-right:8px;overflow-wrap:anywhere}
 .qpskip a:hover{color:var(--accent);text-decoration:underline}
@@ -1125,7 +1132,7 @@ a.atitle:hover{color:var(--accent)}
   .qp-sum{grid-template-columns:repeat(2,1fr)}
   .qpr{flex-wrap:wrap}
   .qpr-t{white-space:normal}
-  .qpr-go{margin-left:auto}
+  .qpr-acts{margin-left:auto}
 }
 
 /* ---------- 9. 刷题浮层 ---------- */
@@ -1167,11 +1174,15 @@ a.atitle:hover{color:var(--accent)}
 .pq-fb a{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:700;color:var(--accent);text-decoration:none}
 .pq-fb a:hover{text-decoration:underline}
 .pq-foot{display:flex;align-items:center;gap:12px;padding:10px 22px 16px}
+.pq-foot[hidden]{display:none}
 .pq-score{font-size:12.5px;color:var(--muted);margin-right:auto;line-height:1.6}
 .pq-btn{font:inherit;font-size:13px;font-weight:700;color:var(--on-accent);background:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:7px 18px;cursor:pointer;line-height:1.6;transition:.15s}
 .pq-btn:hover{filter:brightness(1.07)}
 .pq-btn.ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
 .pq-btn.ghost:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);filter:none}
+a.pq-btn{display:inline-flex;align-items:center;text-decoration:none}
+.pq-ch{margin-left:8px;font-size:11.5px;font-weight:700;color:var(--accent);text-decoration:none;white-space:nowrap}
+.pq-ch:hover{text-decoration:underline}
 .pq-btn[disabled]{opacity:.38;pointer-events:none}
 .pq-res{text-align:center;padding:14px 0 12px}
 .pq-res .big{font-family:var(--serif);font-size:48px;font-weight:700;line-height:1.15;color:var(--ink)}
@@ -1190,6 +1201,7 @@ a.atitle:hover{color:var(--accent)}
 @media (max-width:860px){
   .brand .bsep{display:none}
   .vault{display:none}
+  .quizbtn{margin-left:0;padding:4px 10px;font-size:12px}
 }
 @media (max-width:720px){
   .wrap{padding:0 15px}
@@ -1326,12 +1338,24 @@ body.is-index .readbar{display:none}
 .mp-node.old .mp-n{color:var(--old)}
 .mp-n .mp-chip{font:10px var(--sans);font-weight:700;color:var(--ok);background:var(--ok-soft);border-radius:5px;padding:0 6px;line-height:1.8}
 .mp-n .mp-chip.mid{color:var(--warn);background:var(--warn-soft)}
-.mp-t{font-size:13.5px;font-weight:700;line-height:1.5;margin:3px 0 5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mp-t{display:block;font-size:13.5px;font-weight:700;line-height:1.5;margin:3px 0 5px;color:var(--ink);text-decoration:none}
+.mp-t .mp-tt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mp-t::after{content:"";position:absolute;inset:0;border-radius:12px}
+.mp-t:hover{color:var(--accent)}
 .mp-m{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:11px;color:var(--muted)}
 .mp-m .stars{font-size:10px}
-.mp-go{margin-left:auto;color:var(--accent);font-size:11px;font-weight:700;white-space:nowrap}
 .mp-bar{height:3px;border-radius:3px;background:var(--surface-2);margin-top:8px;overflow:hidden}
 .mp-bar i{display:block;height:100%;background:var(--accent);border-radius:3px;opacity:.7}
+/* 读 / 练 快速切换：学本章（进正文）｜练本章（切到本章章节练习） */
+.mp-acts{display:flex;align-items:center;gap:6px;margin-top:9px;position:relative;z-index:2;pointer-events:none}
+.mp-act{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;font:inherit;font-size:11.5px;font-weight:700;
+  line-height:1.6;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  text-decoration:none;white-space:nowrap;cursor:pointer;transition:.15s}
+.mp-act:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.mp-act.quiz{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));background:var(--accent-soft)}
+.mp-act.quiz:hover{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.mp-node.old .mp-act.quiz{color:var(--old);border-color:color-mix(in srgb,var(--old) 40%,var(--line));background:var(--old-soft)}
+.mp-node.old .mp-act.quiz:hover{background:var(--old);color:var(--on-old);border-color:var(--old)}
 
 /* ---------- 错题本（书木兰式：错次 / 二刷 / 移出） ---------- */
 .wb-wrap{margin-top:34px;scroll-margin-top:74px}
@@ -1454,7 +1478,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 @media print{
   .side,.sidebtn,.map-wrap,.wb-wrap,.data-wrap,.errbar{display:none!important}
   body.has-side{padding-left:0}
-  .top,.tocrail,.fabs,.cmdk,.pq,.hlbar,#sitetip,.searchbar,.dash,.acts3,.favbtn,.readbar,.sift,.kbdhint,.rv-act,.heroact,.tocd,.starhelp,.seg{display:none!important}
+  .top,.tocrail,.fabs,.cmdk,.pq,.hlbar,#sitetip,.searchbar,.dash,.acts3,.favbtn,.readbar,.sift,.kbdhint,.rv-act,.heroact,.tocd,.starhelp,.seg,.quizbtn{display:none!important}
   body{background:#fff!important}
   .pcard,.ucard,.hit,.panel{box-shadow:none!important}
   main > section{border-top:0;margin-top:0}
@@ -1562,7 +1586,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
         </nav>
       </div>
       <div class="map-meta"><span id="mapStat"></span><span class="map-next" id="mapNext"></span></div>
-      <p class="map-note">每个节点 = 一张离线考点卡。编号是学习顺序，星条是希赛 PPT 提要的重要程度，进度条是你在这页读到的位置；点节点直接进正文学习。刷题去 <a href="#dir" data-panel="dir">章节练习</a>。</p>
+      <p class="map-note">每个节点 = 一张离线考点卡。编号是学习顺序，星条是希赛 PPT 提要的重要程度，进度条是你在这页读到的位置；点标题或「学本章」进正文，点「练本章」直接切到这一章的章节练习。所有题去 <a href="#dir" data-panel="dir">章节练习</a>。</p>
       <div class="map-mod" id="mapMod"></div>
       <div id="mapStages"></div>
       <details class="cat-wrap" id="catWrap">
@@ -2712,6 +2736,8 @@ var EXAM_DAY = '2027-05-22';
   function stageList(g){ return PG.filter(function(p){ return (p.g || 1) === g; }); }
   function renderMap(){
     var V = WB.vis(), tot = PG.length, sum = 0, done = 0, next = null;
+    var QN = {};
+    QB.forEach(function(q){ QN[q.f] = (QN[q.f] || 0) + 1; });
     PG.forEach(function(p){
       var v = V[p.f] || 0; sum += v;
       if (v >= 85) done++; else if (!next) next = p;
@@ -2741,12 +2767,17 @@ var EXAM_DAY = '2027-05-22';
         var v = V[p.f] || 0;
         var chip = v >= 85 ? '<span class="mp-chip">已读完</span>'
           : (v >= 3 ? '<span class="mp-chip mid">已读 ' + v + '%</span>' : '');
-        return '<a class="mp-node' + (p.old ? ' old' : '') + (v >= 85 ? ' done' : '') + '" href="' + pgurl(p.f) + '">' +
+        var qn = QN[p.f] || 0;
+        return '<div class="mp-node' + (p.old ? ' old' : '') + (v >= 85 ? ' done' : '') + '">' +
           '<div class="mp-n">' + esc(p.s) + chip + '</div>' +
-          '<div class="mp-t">' + esc(p.t) + '</div>' +
-          '<div class="mp-m">' + stars(p.st) + '<span class="mp-go">去学习 ›</span></div>' +
+          '<a class="mp-t" href="' + pgurl(p.f) + '"><span class="mp-tt">' + esc(p.t) + '</span></a>' +
+          '<div class="mp-m">' + stars(p.st) + '</div>' +
           (v >= 3 ? '<div class="mp-bar"><i style="width:' + Math.max(4, Math.min(100, v)) + '%"></i></div>' : '') +
-          '</a>';
+          '<div class="mp-acts">' +
+            '<a class="mp-act go" href="' + pgurl(p.f) + '">学本章</a>' +
+            (qn ? '<button class="mp-act quiz" type="button" data-quiz="' + esc(p.f) + '" title="练本章 · ' + qn + ' 道选择题">练本章</button>' : '') +
+          '</div>' +
+          '</div>';
       }).join('');
       return '<div class="map-stage" id="map-stage-' + st.g + '"><div class="map-sh">' +
         '<span class="stg">阶段 ' + st.g + '</span>' + st.n + ' · ' + st.w +
@@ -2796,8 +2827,11 @@ var EXAM_DAY = '2027-05-22';
             (cs.wrong ? '<span class="qpr-w">错题 ' + cs.wrong + '</span>' : '') + '</div>' +
             '<div class="qpr-bar"><i style="width:' + pct + '%"></i></div>' +
           '</div>' +
-          '<button class="qpr-go' + (cs.att ? '' : ' pri') + '" type="button" data-quiz="' + esc(p.f) + '">' +
-            (cs.att ? '再练本章' : '练本章') + '</button></div>');
+          '<div class="qpr-acts">' +
+            '<a class="qpr-go go" href="' + pgurl(p.f) + '">学本章</a>' +
+            '<button class="qpr-go' + (cs.att ? '' : ' pri') + '" type="button" data-quiz="' + esc(p.f) + '">' +
+              (cs.att ? '再练本章' : '练本章') + '</button>' +
+          '</div></div>');
       });
       if (!rows.length) return '';
       var skipHtml = skip.length
@@ -2884,17 +2918,31 @@ var EXAM_DAY = '2027-05-22';
     if (name === 'home'){ renderToday(); renderActs(); }
     return name;
   }
+  function launchSideQuiz(sid){
+    var p = null;
+    PG.forEach(function(x){ if (x.s === sid) p = x; });
+    if (!p) return;
+    var ids = chapterIds(p.f);
+    showPanel('dir', {hash:false});
+    if (!ids.length){ WB.toast(p.s + ' 暂无选择题，先读本章'); return; }
+    startQuiz('chapter', ids, p.s + ' · 章节练习');
+  }
   function setupNav(){
     W.addEventListener('hashchange', function(){
       var h = (location.hash || '').replace(/^#/, '');
       if (PANEL_ALIAS[h]){ showPanel(PANEL_ALIAS[h], {hash:false}); return; }
-      if (/^map-stage-\d+$/.test(h)) showPanel('map', {hash:false, keepScroll:true});
+      if (/^map-stage-\d+$/.test(h)){ showPanel('map', {hash:false, keepScroll:true}); return; }
+      var mq = h.match(/^quiz-(S\d+)$/);
+      if (mq){ launchSideQuiz(mq[1]); return; }
     });
     var h0 = (location.hash || '').replace(/^#/, '');
-    var p0 = PANEL_ALIAS[h0] || (/^map-stage-\d+$/.test(h0) ? 'map' : '');
+    var m0 = h0.match(/^quiz-(S\d+)$/);
+    var p0 = PANEL_ALIAS[h0] || (/^map-stage-\d+$/.test(h0) ? 'map' : (m0 ? 'dir' : ''));
     showPanel(p0 || 'home', {hash:false});
     if (/^map-stage-\d+$/.test(h0)){
       setTimeout(function(){ var t = D.getElementById(h0); if (t && t.scrollIntoView) t.scrollIntoView({block:'start'}); }, 60);
+    } else if (m0){
+      setTimeout(function(){ launchSideQuiz(m0[1]); }, 80);
     }
   }
   WB.showPanel = showPanel;
@@ -2979,7 +3027,14 @@ var EXAM_DAY = '2027-05-22';
     }
     }
     if (!ids || !ids.length){ WB.toast('没有可练的题'); return; }
-    ses = {mode:mode, ids:ids, i:0, right:0, wrong:0, answered:false, done:false, label:label || ''};
+    var sf = '', first = QBM[ids[0]] ? QBM[ids[0]].f : '';
+    if (first){
+      sf = first;
+      for (var si = 1; si < ids.length; si++){
+        if (!QBM[ids[si]] || QBM[ids[si]].f !== first){ sf = ''; break; }
+      }
+    }
+    ses = {mode:mode, ids:ids, i:0, right:0, wrong:0, answered:false, done:false, label:label || '', file:sf};
     pqEl.hidden = false; pqFoot.hidden = false;
     D.body.classList.add('pqopen');
     renderQ();
@@ -2988,12 +3043,14 @@ var EXAM_DAY = '2027-05-22';
     if (!pqEl) return;
     pqEl.hidden = true; ses = null;
     D.body.classList.remove('pqopen');
+    if (/^#quiz-S\d+$/.test(location.hash)){ try{ history.replaceState(null, '', '#dir'); }catch(e){} }
     renderAll();
   }
   function renderQ(){
     var q = QBM[ses.ids[ses.i]];
     ses.answered = false;
-    pqMode.innerHTML = esc(ses.label || MODE_LABEL[ses.mode] || '练习') + '<i>共 ' + ses.ids.length + ' 题</i>';
+    pqMode.innerHTML = esc(ses.label || MODE_LABEL[ses.mode] || '练习') + '<i>共 ' + ses.ids.length + ' 题</i>' +
+      (ses.file ? '<a class="pq-ch" href="' + pgurl(ses.file) + '">学本章 →</a>' : '');
     pqIdx.textContent = (ses.i + 1) + ' / ' + ses.ids.length;
     pqBar.style.width = Math.round(ses.i / ses.ids.length * 100) + '%';
     pqScore.textContent = ses.i === 0 ? '选择答案后查看解析' : ('已答 ' + ses.i + ' 题 · 答对 ' + ses.right);
@@ -3040,7 +3097,8 @@ var EXAM_DAY = '2027-05-22';
   function renderResult(){
     ses.done = true;
     var n = ses.ids.length, r = ses.right, pct = n ? Math.round(r / n * 100) : 0;
-    pqMode.innerHTML = esc(ses.label || MODE_LABEL[ses.mode] || '练习') + '<i>本轮结果</i>';
+    pqMode.innerHTML = esc(ses.label || MODE_LABEL[ses.mode] || '练习') + '<i>本轮结果</i>' +
+      (ses.file ? '<a class="pq-ch" href="' + pgurl(ses.file) + '">学本章 →</a>' : '');
     pqIdx.textContent = n + ' / ' + n;
     pqBar.style.width = '100%';
     var tag = pct >= 90 ? '稳了，保持节奏' : (pct >= 70 ? '不错，再过一遍错题' : (pct >= 50 ? '基础有了，回看错题解析' : '别急，先把错题对应的考点读一遍'));
@@ -3052,6 +3110,7 @@ var EXAM_DAY = '2027-05-22';
       '<p>' + esc(msg) + '</p><div class="resacts">' +
       '<button class="pq-btn" type="button" data-act="' + (ses.mode === 'chapter' ? 'rechapter' : 'again') + '">' +
         (ses.mode === 'chapter' ? '再练本章' : '再来一组') + '</button>' +
+      (ses.file ? '<a class="pq-btn ghost" href="' + pgurl(ses.file) + '">学本章</a>' : '') +
       (wrongIds().length ? '<button class="pq-btn ghost" type="button" data-act="wrong">重做错题</button>' : '') +
       '<button class="pq-btn ghost" type="button" data-act="close">回到学习台</button>' +
       '</div></div>';
@@ -3128,6 +3187,7 @@ var EXAM_DAY = '2027-05-22';
     var qz = el.closest('[data-quiz]');
     if (qz){
       ev.preventDefault();
+      if (CUR_PANEL !== 'dir') showPanel('dir');
       var qf = qz.getAttribute('data-quiz'), qp = PGM[qf];
       var qids = chapterIds(qf);
       if (!qids.length){ WB.toast('这一章暂无选择题'); return; }
