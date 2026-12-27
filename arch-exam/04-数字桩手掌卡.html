@@ -568,9 +568,9 @@ table.small th,table.small td{padding:7px 10px;font-size:13px}
 #toTop{opacity:0;transform:translateY(6px);pointer-events:none}
 #toTop.show{opacity:1;transform:none;pointer-events:auto}
 
-.cmdk,.pq{position:fixed;inset:0;z-index:100;display:flex;align-items:flex-start;justify-content:center;padding:10vh 16px 20px;
+.cmdk{position:fixed;inset:0;z-index:100;display:flex;align-items:flex-start;justify-content:center;padding:10vh 16px 20px;
   background:var(--scrim);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)}
-.cmdk[hidden],.pq[hidden]{display:none!important}
+.cmdk[hidden]{display:none!important}
 .cmdk-box{width:min(640px,100%);background:var(--surface);border:1px solid var(--line);border-radius:16px;
   box-shadow:0 30px 80px -28px rgba(8,16,14,.6);overflow:hidden;animation:popin .16s ease}
 @keyframes popin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
@@ -877,11 +877,18 @@ a.atitle:hover{color:var(--accent)}
   .qpr-acts{margin-left:auto}
 }
 
-/* ---------- 9. 刷题浮层 ---------- */
-.pq{padding:8vh 16px 24px}
-.pq-box{width:min(700px,100%);max-height:86vh;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;
-  box-shadow:0 30px 80px -30px rgba(8,16,14,.55);animation:popin .18s ease}
-.pq-head{display:flex;align-items:center;gap:12px;padding:12px 14px 12px 20px;border-bottom:1px solid var(--line)}
+/* ---------- 9. 刷题面板（页内，不是弹框） ---------- */
+.pq-wrap{margin-top:0}
+.pq-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 18px;flex-wrap:wrap}
+.pq-hd h2{display:block;font:23px var(--serif);font-weight:700;margin:0;line-height:1.3}
+.pq-hd .mh-sub{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.7}
+.pq-tools{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap}
+.pq-back{font:inherit;font-size:12.5px;font-weight:600;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;line-height:1.6;white-space:nowrap;transition:.15s}
+.pq-back:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.pq{margin-top:18px}
+.pq[hidden],.pq-idle[hidden],.pq-foot[hidden]{display:none!important}
+.pq-box{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.pq-head{display:flex;align-items:center;gap:12px;padding:12px 14px 12px 20px;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .pq-mode{font-size:13px;font-weight:700;color:var(--ink);white-space:nowrap;line-height:1.6}
 .pq-mode i{font-style:normal;font-weight:400;color:var(--muted);margin-left:6px;font-size:12px}
 .pq-bar{flex:1;height:3px;border-radius:3px;background:var(--surface-2);overflow:hidden;min-width:36px}
@@ -889,7 +896,7 @@ a.atitle:hover{color:var(--accent)}
 .pq-idx{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
 .pq-x{flex:none;width:28px;height:28px;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:14px;cursor:pointer;line-height:1;padding:0}
 .pq-x:hover{background:var(--surface-2);color:var(--ink)}
-.pq-body{padding:20px 22px 10px;overflow:auto;flex:1}
+.pq-body{padding:20px 22px 12px}
 .pq-src{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:12px;color:var(--muted);margin-bottom:9px}
 .pq-src .ptag{font-size:11px;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:5px;padding:1px 8px;line-height:1.8}
 .pq-stem{font-size:16px;font-weight:700;line-height:1.8;color:var(--ink);margin:0 0 14px}
@@ -916,7 +923,9 @@ a.atitle:hover{color:var(--accent)}
 .pq-fb a{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:700;color:var(--accent);text-decoration:none}
 .pq-fb a:hover{text-decoration:underline}
 .pq-foot{display:flex;align-items:center;gap:12px;padding:10px 22px 16px}
-.pq-foot[hidden]{display:none}
+.pq-idle{margin-top:18px;background:var(--surface);border:1px dashed var(--line-strong);border-radius:16px;padding:22px 22px 20px}
+.pq-idle p{margin:0 0 14px;font-size:13.5px;color:var(--muted);line-height:1.85;max-width:640px}
+.pq-idle-acts{display:flex;flex-wrap:wrap;gap:8px}
 .pq-score{font-size:12.5px;color:var(--muted);margin-right:auto;line-height:1.6}
 .pq-btn{font:inherit;font-size:13px;font-weight:700;color:var(--on-accent);background:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:7px 18px;cursor:pointer;line-height:1.6;transition:.15s}
 .pq-btn:hover{filter:brightness(1.07)}
@@ -970,11 +979,13 @@ a.pq-btn{display:inline-flex;align-items:center;text-decoration:none}
   .plist{grid-template-columns:1fr}
   .toolgrid{grid-template-columns:1fr}
   .block{margin-top:26px}
-  .pq{padding:0}
-  .pq-box{width:100%;height:100vh;max-height:100vh;border-radius:0;border:0}
-  .pq-body{padding:16px 16px 8px}
-  .pq-foot{padding:8px 16px 14px}
-  .pq-head{padding:10px 10px 10px 16px}
+  .pq{margin-top:14px}
+  .pq-box{border-radius:14px}
+  .pq-hd h2{font-size:20px}
+  .pq-body{padding:14px 14px 8px}
+  .pq-foot{padding:8px 14px 14px;flex-wrap:wrap}
+  .pq-head{padding:10px 10px 10px 14px}
+  .pq-idle{padding:16px 14px}
   .actcard{padding:13px 15px}
   .fs b{font-size:23px}
   footer{padding:18px 0 36px}
