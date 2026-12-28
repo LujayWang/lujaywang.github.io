@@ -1030,7 +1030,6 @@ a.atitle:hover{color:var(--accent)}
 .pcard .pmain{display:flex;flex-direction:column;gap:3px;text-decoration:none;color:inherit;min-width:0}
 .pcard .ph{display:flex;align-items:center;gap:8px;min-width:0}
 .pcard .badge{flex:none;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.02em;border-radius:6px;padding:2px 7px;line-height:1.45;background:var(--accent);color:var(--on-accent)}
-.pcard.old .badge{background:var(--old-soft);color:var(--old);border:1px solid color-mix(in srgb,var(--old) 32%,transparent);line-height:1.3}
 .pcard .pt{flex:1;min-width:0;font-size:15.5px;font-weight:700;line-height:1.45;letter-spacing:0;color:var(--ink)}
 .pcard .pstar{flex:none;margin-right:24px;line-height:1}
 .pcard .pstar .stars{font-size:12px}
@@ -1106,7 +1105,7 @@ a.atitle:hover{color:var(--accent)}
 .qpr + .qpr{border-top:1px solid var(--line)}
 .qpr:hover{background:color-mix(in srgb,var(--accent) 3%,var(--surface))}
 .qpr-b{flex:none;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:2px 7px;line-height:1.6;min-width:38px;text-align:center}
-.qpr-b.old{color:var(--old);background:var(--old-soft)}
+.qpr-b.old{color:var(--faint);background:var(--surface-2)}
 .qpr.done .qpr-b{background:var(--ok-soft);color:var(--ok)}
 .qpr-m{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
 .qpr-h{display:flex;align-items:baseline;gap:8px;min-width:0}
@@ -1287,9 +1286,17 @@ body.has-side{padding-left:var(--side-w)}
 .sn:hover{background:var(--surface-2);color:var(--ink)}
 .sn.on{background:var(--accent-soft);color:var(--accent-ink);font-weight:700}
 .sn.on b,.sn.on i{color:var(--accent)}
-.sn.old b{color:var(--old)}
 .sn.ico b{width:17px;text-align:center;font:13px var(--sans);color:var(--muted)}
 .sn.on.ico b{color:var(--accent)}
+/* v15：左侧目录改成 篇 → 章 → 子章节 层级（配色统一主色，不再用琥珀区分旧图解页） */
+.side-tree{gap:0}
+.side-part{font:700 10.5px var(--sans);letter-spacing:.04em;color:var(--accent);padding:10px 8px 3px}
+.side-tree > .side-part:first-child{padding-top:2px}
+.side-ch{display:flex;align-items:center;gap:7px;padding:7px 8px 1px;font-size:12px;font-weight:700;color:var(--ink);line-height:1.5}
+.side-ch b{flex:none;width:27px;font:700 10.5px var(--mono);color:var(--faint)}
+.side-ch span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.side-ch i{flex:none;font-style:normal;font:10px var(--mono);color:var(--faint)}
+.sn.sub{padding:5px 8px}
 .side-tool{display:flex;align-items:center;gap:7px;padding:6px 8px;border-radius:8px;font-size:12.5px;
   color:var(--muted);text-decoration:none}
 .side-tool:hover{background:var(--surface-2);color:var(--ink)}
@@ -1337,28 +1344,24 @@ body.is-index .readbar{display:none}
 .map-sh{display:flex;align-items:center;gap:9px;margin:0 0 10px;font-size:14.5px;font-weight:700;color:var(--ink)}
 .map-sh .stg{flex:none;font:10.5px var(--mono);font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:1px 7px;line-height:1.8}
 .map-sh::after{content:"";flex:1;height:1px;background:var(--line)}
-.mp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:10px}
-.mp-node{position:relative;display:block;min-width:0;background:var(--surface);border:1px solid var(--line);
-  border-radius:12px;padding:10px 13px 11px;text-decoration:none;color:var(--ink);transition:border-color .15s,background .15s}
-.mp-node::before{content:"";position:absolute;left:-1px;top:13px;width:3px;height:13px;border-radius:0 3px 3px 0;
-  background:var(--accent);opacity:.72}
-.mp-node.old::before{background:var(--old)}
-.mp-node:hover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 3%,var(--surface))}
-.mp-node.done{border-color:color-mix(in srgb,var(--ok) 38%,var(--line))}
-.mp-n{display:flex;align-items:center;gap:6px;font:10.5px var(--mono);font-weight:700;color:var(--accent)}
-.mp-node.old .mp-n{color:var(--old)}
+/* v15：章下子章节行（2.1 / 2.2 …）：编号 + 标题 + 星级 + 进度 + 读本页/练本页；配色统一为主色 */
+.mp-subs{display:flex;flex-direction:column;margin-top:2px;border-top:1px solid var(--line)}
+.mp-node{position:relative;display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0;
+  padding:8px 2px 8px 4px;border-bottom:1px solid var(--line);color:var(--ink)}
+.mp-node:last-child{border-bottom:0}
+.mp-node:hover{background:color-mix(in srgb,var(--accent) 4%,transparent)}
+.mp-n{flex:none;display:inline-flex;align-items:center;gap:6px;min-width:34px;font:700 11px var(--mono);color:var(--accent)}
+.mp-node.done .mp-n{color:var(--ok)}
 .mp-n .mp-chip{font:10px var(--sans);font-weight:700;color:var(--ok);background:var(--ok-soft);border-radius:5px;padding:0 6px;line-height:1.8}
 .mp-n .mp-chip.mid{color:var(--warn);background:var(--warn-soft)}
-.mp-t{display:block;font-size:13.5px;font-weight:700;line-height:1.5;margin:3px 0 5px;color:var(--ink);text-decoration:none}
-.mp-t .mp-tt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.mp-t::after{content:"";position:absolute;inset:0;border-radius:12px}
+.mp-t{display:block;flex:1 1 220px;min-width:0;font-size:13.5px;font-weight:700;line-height:1.5;color:var(--ink);text-decoration:none}
+.mp-t .mp-tt{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mp-t::after{content:"";position:absolute;inset:0}
 .mp-t:hover{color:var(--accent)}
-.mp-m{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:11px;color:var(--muted)}
+.mp-m{flex:none;display:flex;align-items:center;gap:7px;font-size:11px;color:var(--muted)}
 .mp-m .stars{font-size:10px}
-.mp-bar{height:3px;border-radius:3px;background:var(--surface-2);margin-top:8px;overflow:hidden}
-.mp-bar i{display:block;height:100%;background:var(--accent);border-radius:3px;opacity:.7}
-/* 读 / 练 快速切换：学本章（进正文）｜练本章（切到本章章节练习） */
-.mp-acts{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:9px;position:relative;z-index:2;pointer-events:none}
+/* 读 / 练 快速切换：读本页（进正文）｜练本页（本页题库） */
+.mp-acts{flex:none;display:flex;align-items:center;gap:6px;margin-left:auto;position:relative;z-index:2;pointer-events:none}
 .mp-act{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;font:inherit;font-size:11.5px;font-weight:700;
   line-height:1.6;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);
   text-decoration:none;white-space:nowrap;cursor:pointer;transition:.15s}
@@ -1366,8 +1369,6 @@ body.is-index .readbar{display:none}
 .mp-act.quiz{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));background:var(--accent-soft)}
 .mp-act.quiz:hover{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .mp-act i{font-style:normal;font-family:var(--mono);font-size:10.5px;opacity:.8;margin-left:2px}
-.mp-node.old .mp-act.quiz{color:var(--old);border-color:color-mix(in srgb,var(--old) 40%,var(--line));background:var(--old-soft)}
-.mp-node.old .mp-act.quiz:hover{background:var(--old);color:var(--on-old);border-color:var(--old)}
 
 /* ---------- v14 · 学习地图：篇 → 章 → 页（按备考规划顺序，不绑定周次） ---------- */
 .map-part{margin-top:26px;scroll-margin-top:80px}
@@ -1450,7 +1451,6 @@ body.is-index .readbar{display:none}
 }
 @media (max-width:720px){
   .map-mod{grid-template-columns:1fr}
-  .mp-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
   .map-phm{margin-left:0;white-space:normal}
   .ch-tt{flex-basis:100%}
   .ch-acts{margin-left:0}
@@ -1573,11 +1573,11 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 </head>
 <body data-page="12-可靠性与架构演化-考点卡" data-prev="18-嵌入式架构-考点卡" data-next="20-信息安全基础-考点卡" data-nquiz="8" data-nvid="34">
 
-<aside class="side" id="side" aria-label="学习地图导航">
+<aside class="side" id="side" aria-label="章节目录导航">
   <div class="side-head"><a class="side-brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html"><span class="logo">考</span><b>架构考点</b></a><button class="side-x" id="sideX" type="button" aria-label="关闭导航">✕</button></div>
   <a class="side-home" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html">‹ 回学习台</a>
-  <div class="side-scroll"><div class="side-lab">学习地图 · 24 页</div>
-    <nav class="side-nav" aria-label="按学习顺序直达"><a class="sn" href="./21-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BC%80%E5%8F%91%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="软件工程：开发模型 · CMMI · 测试 · 复用与再工程"><b>S16</b><span>软件工程</span></a><a class="sn" href="./22-UML%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E6%9E%90-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="UML 九图与结构化分析（DFD / ER）"><b>S17</b><span>UML与结构化分析</span></a><a class="sn" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构基础与 4+1 视图"><b>S01</b><span>架构基础</span></a><a class="sn old" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="软件架构风格"><b>S02</b><span>架构风格</span></a><a class="sn old" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="ABSD 基于架构的软件开发"><b>S03</b><span>ABSD</span></a><a class="sn old" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="DSSA 特定领域软件架构"><b>S04</b><span>DSSA</span></a><a class="sn old" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="质量属性与质量属性场景"><b>S05</b><span>质量属性</span></a><a class="sn old" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="架构评估与 ATAM"><b>S06</b><span>架构评估</span></a><a class="sn" href="./23-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%80%A7%E8%83%BD-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="计算机系统与性能：存储 · 流水线 · 操作系统"><b>S18</b><span>计算机系统</span></a><a class="sn" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络基础与通信系统架构：OSI · TCP/UDP · 层次化网络"><b>S21</b><span>网络与通信</span></a><a class="sn" href="./19-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="数据库系统：规范化 · 分布式 · 缓存 · NoSQL"><b>S14</b><span>数据库系统</span></a><a class="sn" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统分类与系统工程方法：四类系统 · 霍尔三维"><b>S20</b><span>信息系统与系统工程</span></a><a class="sn" href="./24-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="进度计算与经济管理：关键路径 · 数学 · 决策"><b>S19</b><span>项目管理与数学</span></a><a class="sn" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号"><b>S23</b><span>知识产权与标准化</span></a><a class="sn" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="嵌入式架构与 FACE"><b>S13</b><span>嵌入式架构</span></a><a class="sn on" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="可靠性设计与架构演化"><b>S07</b><span>可靠性与演化</span></a><a class="sn" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息安全：密码学 · 访问控制 · 安全设备 · 等保"><b>S15</b><span>信息安全</span></a><a class="sn" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统架构与层次式架构"><b>S08</b><span>信息系统与分层</span></a><a class="sn" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="云原生架构与 Serverless"><b>S09</b><span>云原生</span></a><a class="sn" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="SOA 与微服务架构"><b>S10</b><span>SOA与微服务</span></a><a class="sn" href="./16-%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全架构与安全模型"><b>S11</b><span>安全架构</span></a><a class="sn" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="大数据架构：Lambda 与 Kappa"><b>S12</b><span>大数据架构</span></a><a class="sn" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="中间件与新技术：云计算 · 物联网 · 区块链 · 大模型"><b>S22</b><span>中间件与新技术</span></a><a class="sn" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="论文与案例作答：四部曲 · 素材抽屉 · 考场时间"><b>S24</b><span>论文与案例作答</span></a></nav>
+  <div class="side-scroll"><div class="side-lab">章节目录 · 24 子章节</div>
+    <nav class="side-nav side-tree" aria-label="按章节顺序直达"><div class="side-part">核心篇</div><div class="side-ch"><b>01</b><span>软件工程</span></div><a class="sn sub" href="./21-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BC%80%E5%8F%91%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="软件工程：开发模型 · CMMI · 测试 · 复用与再工程"><b>1.1</b><span>软件工程</span></a><a class="sn sub" href="./22-UML%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E6%9E%90-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="UML 九图与结构化分析（DFD / ER）"><b>1.2</b><span>UML与结构化分析</span></a><div class="side-ch"><b>02</b><span>软件架构设计</span></div><a class="sn sub" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构基础与 4+1 视图"><b>2.1</b><span>架构基础</span></a><a class="sn sub" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="软件架构风格"><b>2.2</b><span>架构风格</span></a><a class="sn sub" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="ABSD 基于架构的软件开发"><b>2.3</b><span>ABSD</span></a><a class="sn sub" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="DSSA 特定领域软件架构"><b>2.4</b><span>DSSA</span></a><a class="sn sub" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="质量属性与质量属性场景"><b>2.5</b><span>质量属性</span></a><a class="sn sub" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="架构评估与 ATAM"><b>2.6</b><span>架构评估</span></a><div class="side-part">基础篇</div><a class="sn sub" href="./23-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%80%A7%E8%83%BD-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="计算机系统与性能：存储 · 流水线 · 操作系统"><b>3.1</b><span>计算机系统基础</span></a><a class="sn sub" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络基础与通信系统架构：OSI · TCP/UDP · 层次化网络"><b>4.1</b><span>计算机网络</span></a><a class="sn sub" href="./19-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="数据库系统：规范化 · 分布式 · 缓存 · NoSQL"><b>5.1</b><span>数据库系统</span></a><a class="sn sub" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统分类与系统工程方法：四类系统 · 霍尔三维"><b>6.1</b><span>系统工程与信息系统基础</span></a><a class="sn sub" href="./24-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="进度计算与经济管理：关键路径 · 数学 · 决策"><b>7.1</b><span>数学与经济管理</span></a><a class="sn sub" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号"><b>8.1</b><span>知识产权与标准化</span></a><a class="sn sub" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="嵌入式架构与 FACE"><b>9.1</b><span>嵌入式系统</span></a><a class="sn sub on" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="可靠性设计与架构演化"><b>10.1</b><span>系统可靠性与架构演化</span></a><a class="sn sub" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息安全：密码学 · 访问控制 · 安全设备 · 等保"><b>11.1</b><span>信息安全技术基础</span></a><div class="side-part">案例篇</div><a class="sn sub" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统架构与层次式架构"><b>12.1</b><span>信息系统与层次式架构</span></a><a class="sn sub" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="云原生架构与 Serverless"><b>13.1</b><span>云原生架构</span></a><a class="sn sub" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="SOA 与微服务架构"><b>14.1</b><span>SOA 与微服务架构</span></a><a class="sn sub" href="./16-%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全架构与安全模型"><b>15.1</b><span>安全架构</span></a><a class="sn sub" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="大数据架构：Lambda 与 Kappa"><b>16.1</b><span>大数据架构</span></a><a class="sn sub" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="中间件与新技术：云计算 · 物联网 · 区块链 · 大模型"><b>17.1</b><span>中间件与新技术</span></a><div class="side-part">论文篇</div><a class="sn sub" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="论文与案例作答：四部曲 · 素材抽屉 · 考场时间"><b>18.1</b><span>论文与案例作答</span></a></nav>
     <div class="side-lab">工具</div>
     <a class="side-tool" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#tools">▦ 训练工具</a>
     <a class="side-tool" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?practice=1">✦ 每日一练</a>
@@ -1588,7 +1588,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   <div class="readbar" id="readbar" aria-hidden="true"><i></i></div>
   <div class="wrap topin">
     <button class="sidebtn" id="sideToggle" type="button" aria-label="打开学习地图导航">☰</button>
-    <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">S07 · 可靠性与演化</span></a>
+    <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">10.1 · 可靠性与演化</span></a>
     <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="上一张：嵌入式架构与 FACE">‹ 嵌入式架构</a><a class="pnl" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：信息安全：密码学 · 访问控制 · 安全设备 · 等保">信息安全 ›</a></nav>
     <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch10" title="练整章：系统可靠性与架构演化 · 8 道选择题">练本章 <i>8</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
   </div>
@@ -1597,7 +1597,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <main class="wrap" id="top">
 
 <div class="hero">
-<div class="kicker"><b>学习顺序 S07</b><span>第9章 + 第10章 · V09 全章 + V08 8.24–8.48 · 综合知识计算题 + 案例</span><i>·</i><span>更新 2026-12-26</span></div>
+<div class="kicker"><b>学习顺序 10.1</b><span>第9章 + 第10章 · V09 全章 + V08 8.24–8.48 · 综合知识计算题 + 案例</span><i>·</i><span>更新 2026-12-28</span></div>
 <h1>可靠性设计与架构演化</h1>
 <p class="lead">可靠性只有一招：<b>用冗余换故障时的可用性</b>，代价是成本、复杂度和一致性。架构演化则是「<b>有控制的调整</b>」：六步骤顺序必背，<b>技术评审永远在最后</b>。两章都是「背 + 算」的送分题。</p>
 <div class="chips"><span class="chip"><b>综合知识</b> 串联并联 + 指标计算</span><span class="chip"><b>案例</b> 常问「用了哪些可靠性手段」</span><span class="chip"><b>论文</b> 高可用段素材</span><span class="chip">本页 <b>8</b> 道真题</span><span class="chip"><b>7</b> 张记忆卡</span><span class="chip acc"><b>口诀 4 条</b></span><span class="chip acc">已对照 PPT · <b>3</b> 段</span><span class="chip acc"><b>4</b> 个子章节</span></div>
@@ -1865,8 +1865,8 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <a class="ob" href="https://lujaywang.github.io/"><b>备考总览</b><span>W4 所在周的任务与自测节点</span><span class="go">在 Obsidian 打开 →</span></a>
 </div>
 <div class="pager">
-<a href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>‹ 上一张</span><b>S13 嵌入式架构与 FACE</b></a>
-<a class="nx" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>下一张 ›</span><b>S15 信息安全：密码学 · 访问控制 · 安全设备 · 等保</b></a>
+<a href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>‹ 上一张</span><b>9.1 嵌入式架构与 FACE</b></a>
+<a class="nx" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>下一张 ›</span><b>11.1 信息安全：密码学 · 访问控制 · 安全设备 · 等保</b></a>
 </div>
 </section>
 
