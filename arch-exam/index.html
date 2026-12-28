@@ -1860,7 +1860,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
       <div class="data-grid" id="dataGrid"></div>
       <div class="sync-card" id="syncCard">
         <div class="sync-h"><h3>GitHub 云同步</h3><span class="sync-state" id="syncState">未连接</span></div>
-        <p class="sync-tip">打开页面就自动连上你的 <b>GitHub 私有 Gist</b>：读过的页、答过的题、收藏与打卡会自动合并到云端，换设备不用再贴 Token。每个浏览器自动分配一个「<b>本机同步码</b>」，记录按同步码分格存放，互不串数据；换设备时把旧设备的同步码填进「接管」即可续上同一份。页面里的 Token 做了简单混淆（非真加密），数据只存在你自己的 Gist 里。</p>
+        <p class="sync-tip"><b>所有浏览器、所有设备共用同一份记录</b>：打开页面就自动连上 <b>GitHub 私有 Gist</b>，打开即拉取合并、改动 2 秒内推送、每 15 秒轮询；读过的页、答过的题、收藏与打卡换设备不用任何设置就是同一份。页面里的 Token 做了简单混淆（非真加密），数据只存在你自己的 Gist 里。</p>
         <div class="sync-form" id="syncForm">
           <input id="syncToken" type="password" autocomplete="off" spellcheck="false" placeholder="粘贴 GitHub Token（gist 权限）">
           <button class="dbtn" type="button" data-sync="connect">连接并同步</button>
@@ -1873,10 +1873,10 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
           <button class="dbtn" type="button" data-sync="resume">启用云同步</button>
         </div>
         <div class="sync-meta" id="syncMeta">未连接：学习记录仍只保存在本机浏览器。</div>
-        <div class="sync-code" id="syncCodeRow" hidden>本机同步码 <b id="syncCodeVal">—</b><input id="syncCode" maxlength="12" autocomplete="off" spellcheck="false" placeholder="抄别处同步码"><button class="dbtn ghost" type="button" data-sync="adopt">接管</button></div>
         <div class="sync-log" id="syncLog"></div>
         <details class="sync-help"><summary>同步说明与手动 Token（点开看）</summary>
           <ol>
+            <li>所有浏览器 / 设备共用同一份记录（同一个 Gist 里的同一格），打开即拉取合并、改动 2 秒内推送，无需同步码或手动接管。</li>
             <li>同步内容：阅读进度、答题记录、间隔复习、收藏、打卡、最近阅读。主题偏好与今日快照不同步。合并规则：进度取大、答题取最新、收藏并集（删除也同步）、清空后旧数据不回流。</li>
             <li>内置 Token 由页面构建时混淆写入，打开即连接；若它失效（401 / 限流），上面的手动输入框会出现，可粘贴自己的 Token 顶上。</li>
             <li>手动建 Token：GitHub → Settings → Developer settings → <a href="https://github.com/settings/tokens" target="_blank" rel="noopener">Personal access tokens (classic)</a>，只勾 <code>gist</code> 即可；或 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Fine-grained token</a> 给 Gists 读写权限。</li>
@@ -1892,7 +1892,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
         <button class="dbtn danger" type="button" data-act="clearall">清空全部记录</button>
       </div>
       <pre class="data-log" id="dataLog" hidden></pre>
-      <p class="data-tip">记录默认存在本机浏览器（localStorage）；上方「GitHub 云同步」打开页面即自动连接私有 Gist（内置加密 Token），改动 2 秒内推送、每 15 秒拉取合并，换设备用「同步码」接管同一份记录；也可以「导出 → 导入」手动搬运。每天首次打开会自动生成一份当日快照，误删可「从今日快照恢复」。</p>
+      <p class="data-tip">记录存在本机浏览器（localStorage）并实时同步到 GitHub 私有 Gist：所有浏览器共用同一份，打开即拉取合并、改动 2 秒内推送、每 15 秒轮询，换浏览器 / 换设备不用任何设置；也可以「导出 → 导入」手动搬运。每天首次打开会自动生成一份当日快照，误删可「从今日快照恢复」。</p>
     </section>
   </section>
 </main>
@@ -2706,14 +2706,8 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   }
   var BUILTIN = decodeSecret();
 
-  /* ---------- 本机同步码（每个浏览器一个槽位，跨设备抄同一码即共用一份） ---------- */
-  var DEV_AB = 'abcdefghijkmnpqrstuvwxyz23456789';
-  function genDev(){ var s = '', i; for (i = 0; i < 8; i++) s += DEV_AB.charAt(Math.floor(Math.random() * DEV_AB.length)); return s; }
-  var DEV = (function(){
-    var v = rawGet(CFG.dev);
-    if (!v || !/^[a-z0-9]{6,12}$/.test(v)){ v = genDev(); rawSet(CFG.dev, v); }
-    return v;
-  })();
+  /* ---------- 共享格：所有浏览器 / 所有设备共用同一份记录 ---------- */
+  var DEV = 'archmain';
 
   /* ---------- 合并（纯函数，测试可直接调用） ---------- */
   function mergeDay(a, b){
@@ -3004,14 +2998,26 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
       var doc = readDoc(g);
       var slot = isObj(doc.devices[DEV]) ? doc.devices[DEV] : {updatedAt: 0, keys: {}};
       var remote = {v:1, updatedAt: nnum(slot.updatedAt), keys: isObj(slot.keys) ? slot.keys : {}};
+      /* 旧版按浏览器分的格位：一并并进共享格（幂等），下次推送只留共享格 */
+      var staleSlots = 0;
+      if (isObj(doc.devices)){
+        Object.keys(doc.devices).forEach(function(id){
+          if (id === DEV) return;
+          staleSlots++;
+          var o = doc.devices[id];
+          if (!isObj(o) || !isObj(o.keys)) return;
+          remote = mergePayload(remote, {v:1, updatedAt: nnum(o.updatedAt), keys: o.keys});
+        });
+      }
       var local = localPayload();
       if (!local.updatedAt) local.updatedAt = remote.updatedAt || 0;
       var merged = mergePayload(local, remote);
       var now = Date.now();
-      var needPush = canonical(merged) !== canonical(remote);
+      var needPush = canonical(merged) !== canonical(remote) || staleSlots > 0;
       merged.updatedAt = needPush ? now : (remote.updatedAt || now);
       applyKeys(merged.keys);
       if (needPush){
+        doc.devices = {};
         doc.devices[DEV] = {updatedAt: merged.updatedAt, keys: merged.keys};
         doc.updatedAt = Math.max(nnum(doc.updatedAt), merged.updatedAt);
         return api('PATCH', '/gists/' + encodeURIComponent(gid), {files: gistFiles(doc)}, tokenNow).then(function(){
@@ -3091,17 +3097,6 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     emit('wbsync'); renderUI();
     setTimeout(function(){ syncNow(); }, 60);
   }
-  function adopt(code){
-    code = String(code || '').trim().toLowerCase();
-    if (!/^[a-z0-9]{6,12}$/.test(code)){ setError('同步码应为 6–12 位小写字母 / 数字'); return false; }
-    if (code === DEV) return true;
-    DEV = code; rawSet(CFG.dev, code);
-    state.error = '';
-    emit('wbsync'); renderUI();
-    syncNow();
-    return true;
-  }
-
   /* ---------- UI（学习档案面板里的卡片；文章页没有卡片时静默跳过） ---------- */
   function q(s){ return $(s); }
   function renderUI(){
@@ -3109,15 +3104,13 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     var st = statusText();
     var stEl = q('#syncState'); if (stEl){ stEl.textContent = st.t; stEl.className = 'sync-state' + (st.c ? ' ' + st.c : ''); }
     var form = q('#syncForm'), bar = q('#syncBar'), meta = q('#syncMeta'), log = q('#syncLog');
-    var codeRow = q('#syncCodeRow'), codeVal = q('#syncCodeVal'), resumeBar = q('#syncResumeBar'), offBtn = q('#syncOffBtn');
+    var resumeBar = q('#syncResumeBar'), offBtn = q('#syncOffBtn');
     var builtinOn = !!(state.builtin && state.token);
     /* 内置 token 正常时不给手动表单；内置失效（401 / 限流）才露出手动回退入口 */
     if (form) form.hidden = state.builtin ? !state.error : !!connected();
     if (bar) bar.hidden = !connected();
     if (offBtn) offBtn.textContent = builtinOn ? '停用云同步' : '断开同步';
     if (resumeBar) resumeBar.hidden = !(BUILTIN && BUILTIN.token && !connected() && rawGet(CFG.off) === '1');
-    if (codeRow) codeRow.hidden = !connected();
-    if (codeVal) codeVal.textContent = DEV;
     if (meta){
       if (connected() && !state.error){
         meta.innerHTML = (builtinOn ? '已自动连接（页面内置加密 Token）' : '手动连接') +
@@ -3148,11 +3141,6 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
       }
       if (act === 'now'){ syncNow(); return; }
       if (act === 'resume'){ resume(); return; }
-      if (act === 'adopt'){
-        var ci = q('#syncCode');
-        adopt(ci ? ci.value : '');
-        return;
-      }
       if (act === 'off'){
         if (b.getAttribute('data-arm') !== '1'){
           b.setAttribute('data-arm', '1'); b.textContent = '再点一次断开';
@@ -3170,10 +3158,6 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
       if (t && t.id === 'syncToken' && q('#syncCard')){
         ev.preventDefault();
         connect(t.value).then(function(ok){ if (ok) t.value = ''; });
-      }
-      if (t && t.id === 'syncCode' && q('#syncCard')){
-        ev.preventDefault();
-        adopt(t.value);
       }
     });
   }
@@ -3206,7 +3190,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   W.SYNC = {
     status: function(){ return {connected:connected(), builtin:!!(state.builtin && state.token), syncing:state.syncing, error:state.error, dirty:state.dirty, lastSync:state.lastSync, gist:state.gist ? state.gist.slice(0, 8) : '', dev: DEV}; },
     connect: connect, syncNow: syncNow, disconnect: disconnect, render: renderUI,
-    resume: resume, adopt: adopt, hasSecret: function(){ return !!(BUILTIN && BUILTIN.token); },
+    resume: resume, hasSecret: function(){ return !!(BUILTIN && BUILTIN.token); },
     merge: mergePayload, local: localPayload, canonical: canonical,
     keys: SYNC_KEYS.slice()
   };
