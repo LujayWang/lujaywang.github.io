@@ -1322,7 +1322,7 @@ body.is-index .readbar{display:none}
 .map-next span{color:var(--faint)}
 .map-next a{color:var(--accent);font-weight:700;text-decoration:none}
 .map-next a:hover{text-decoration:underline}
-.map-mod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.map-mod{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .mm{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px 12px;
   text-decoration:none;color:var(--ink);min-width:0;transition:border-color .15s,box-shadow .2s}
 .mm:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:var(--shadow)}
@@ -1358,15 +1358,52 @@ body.is-index .readbar{display:none}
 .mp-bar{height:3px;border-radius:3px;background:var(--surface-2);margin-top:8px;overflow:hidden}
 .mp-bar i{display:block;height:100%;background:var(--accent);border-radius:3px;opacity:.7}
 /* 读 / 练 快速切换：学本章（进正文）｜练本章（切到本章章节练习） */
-.mp-acts{display:flex;align-items:center;gap:6px;margin-top:9px;position:relative;z-index:2;pointer-events:none}
+.mp-acts{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:9px;position:relative;z-index:2;pointer-events:none}
 .mp-act{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;font:inherit;font-size:11.5px;font-weight:700;
   line-height:1.6;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);
   text-decoration:none;white-space:nowrap;cursor:pointer;transition:.15s}
 .mp-act:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
 .mp-act.quiz{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));background:var(--accent-soft)}
 .mp-act.quiz:hover{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.mp-act i{font-style:normal;font-family:var(--mono);font-size:10.5px;opacity:.8;margin-left:2px}
 .mp-node.old .mp-act.quiz{color:var(--old);border-color:color-mix(in srgb,var(--old) 40%,var(--line));background:var(--old-soft)}
 .mp-node.old .mp-act.quiz:hover{background:var(--old);color:var(--on-old);border-color:var(--old)}
+
+/* ---------- v14 · 学习地图：篇 → 章 → 页（按备考规划顺序，不绑定周次） ---------- */
+.map-part{margin-top:26px;scroll-margin-top:80px}
+.map-ph{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 11px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.map-ph .stg{flex:none;font:10.5px var(--mono);font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:1px 7px;line-height:1.8}
+.map-pht{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;min-width:0}
+.map-pht b{font:16px var(--serif);font-weight:700;color:var(--ink);line-height:1.5}
+.map-pht span{font-size:12px;color:var(--muted);line-height:1.6}
+.map-phm{margin-left:auto;font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums;white-space:nowrap}
+.map-phm b{color:var(--muted);font-weight:700}
+.map-chs{display:flex;flex-direction:column;gap:12px}
+.map-ch{background:color-mix(in srgb,var(--surface-2) 60%,var(--surface));border:1px solid var(--line);border-radius:14px;padding:12px 14px 13px;scroll-margin-top:84px;min-width:0}
+.map-chh{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;margin-bottom:10px}
+.ch-no{flex:none;font:700 11px var(--mono);color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:2px 7px;line-height:1.7;min-width:30px;text-align:center}
+.ch-tt{min-width:0;flex:1 1 260px}
+.ch-tt h3{display:inline;font:15px var(--serif);font-weight:700;margin:0;line-height:1.5;color:var(--ink)}
+.ch-tt p{display:inline;margin:0 0 0 8px;font-size:11.5px;color:var(--muted);line-height:1.6}
+.ch-meta{flex:none;font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ch-meta b{color:var(--muted);font-weight:700}
+.ch-acts{display:flex;align-items:center;gap:6px;flex:none;margin-left:auto}
+.ch-q{font:inherit;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line));border-radius:999px;padding:5px 13px;cursor:pointer;line-height:1.6;white-space:nowrap}
+.ch-q:hover{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.ch-q i{font-style:normal;font-family:var(--mono);font-size:11px;opacity:.8;margin-left:2px}
+.ch-ro{font-size:11px;font-weight:700;color:var(--faint);background:var(--surface);border:1px dashed var(--line-strong);border-radius:999px;padding:4px 11px;line-height:1.7;white-space:nowrap}
+
+/* 章节练习：按教材章成行（一行 = 多页合并） */
+.qpr-ch .qpr-t{font-size:14.5px}
+.qpr-pages{display:flex;align-items:center;gap:3px 10px;flex-wrap:wrap;font-size:11.5px;color:var(--faint);line-height:1.65}
+.qpr-pages a{color:var(--muted);text-decoration:none}
+.qpr-pages a:hover{color:var(--accent);text-decoration:underline}
+.qpr-pages .qpr-plab{color:var(--faint)}
+.qpr.pure .qpr-t{color:var(--muted)}
+.qpr-ro{font-size:11px;font-weight:700;color:var(--faint);background:var(--surface-2);border:1px dashed var(--line-strong);border-radius:999px;padding:4px 11px;line-height:1.7;white-space:nowrap}
+@media (max-width:1100px){
+  .map-mod{grid-template-columns:1fr 1fr}
+}
 
 /* ---------- 错题本（书木兰式：错次 / 二刷 / 移出） ---------- */
 .wb-wrap{margin-top:34px;scroll-margin-top:74px}
@@ -1414,6 +1451,11 @@ body.is-index .readbar{display:none}
 @media (max-width:720px){
   .map-mod{grid-template-columns:1fr}
   .mp-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+  .map-phm{margin-left:0;white-space:normal}
+  .ch-tt{flex-basis:100%}
+  .ch-acts{margin-left:0}
+  .map-next{margin-left:0;width:100%;flex-wrap:wrap}
+  .map-next span{flex:none;white-space:nowrap}
   .wb-item{flex-direction:column;gap:8px}
   .wb-act{flex-direction:row;flex-wrap:wrap}
   .wb-sift{margin-left:0;width:100%}
@@ -1494,15 +1536,48 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   .pcard,.ucard,.hit,.panel{box-shadow:none!important}
   main > section{border-top:0;margin-top:0}
 }
+
+
+/* ---------- v14 · 学习档案：GitHub 云同步 ---------- */
+.sync-card{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 17px 14px}
+.sync-h{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.sync-h h3{font:600 17px var(--serif);margin:0;line-height:1.4}
+.sync-state{font-size:11.5px;font-weight:700;color:var(--muted);background:var(--surface-2);border-radius:999px;padding:2px 10px;line-height:1.8}
+.sync-state.on{color:var(--ok);background:var(--ok-soft)}
+.sync-state.busy{color:var(--accent);background:var(--accent-soft)}
+.sync-state.err{color:var(--bad);background:var(--bad-soft)}
+.sync-tip{font-size:12px;color:var(--muted);line-height:1.85;margin:8px 0 10px}
+.sync-tip b{color:var(--ink);font-weight:600}
+.sync-form{display:flex;gap:8px;flex-wrap:wrap}
+.sync-form input{flex:1;min-width:220px;font:inherit;font-size:12.5px;padding:8px 12px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface-2);color:var(--ink);line-height:1.6}
+.sync-form input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.sync-bar{display:flex;gap:8px;flex-wrap:wrap}
+.sync-form[hidden],.sync-bar[hidden]{display:none!important}
+.sync-card .dbtn{padding:7px 15px}
+.sync-meta{font-size:11.5px;color:var(--faint);line-height:1.8;margin-top:8px}
+.sync-meta b{color:var(--muted);font-weight:600}
+.sync-log{margin-top:6px;font-size:11.5px;color:var(--muted);line-height:1.75;overflow-wrap:anywhere}
+.sync-log.err{color:var(--bad)}
+.sync-help{margin-top:10px;font-size:12px;color:var(--muted);line-height:1.8}
+.sync-help summary{cursor:pointer;color:var(--accent);font-weight:700}
+.sync-help ol{margin:6px 0 0;padding-left:20px}
+.sync-help li{margin:2px 0}
+.sync-help code{font-family:var(--mono);font-size:11.5px;background:var(--surface-2);border-radius:4px;padding:1px 5px}
+.sync-help a{color:var(--accent);text-decoration:none}
+.sync-help a:hover{text-decoration:underline}
+@media (max-width:720px){
+  .sync-form input{min-width:0;width:100%}
+  .sync-form .dbtn{width:100%}
+}
 </style>
 </head>
-<body data-page="12-可靠性与架构演化-考点卡" data-prev="08-架构评估与ATAM-图解记忆卡" data-next="13-信息系统与层次式架构-考点卡" data-nquiz="8" data-nvid="34">
+<body data-page="12-可靠性与架构演化-考点卡" data-prev="18-嵌入式架构-考点卡" data-next="20-信息安全基础-考点卡" data-nquiz="8" data-nvid="34">
 
 <aside class="side" id="side" aria-label="学习地图导航">
   <div class="side-head"><a class="side-brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html"><span class="logo">考</span><b>架构考点</b></a><button class="side-x" id="sideX" type="button" aria-label="关闭导航">✕</button></div>
   <a class="side-home" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html">‹ 回学习台</a>
   <div class="side-scroll"><div class="side-lab">学习地图 · 24 页</div>
-    <nav class="side-nav" aria-label="按学习顺序直达"><a class="sn" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构基础与 4+1 视图"><b>S01</b><span>架构基础</span></a><a class="sn old" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="软件架构风格"><b>S02</b><span>架构风格</span></a><a class="sn old" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="ABSD 基于架构的软件开发"><b>S03</b><span>ABSD</span></a><a class="sn old" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="DSSA 特定领域软件架构"><b>S04</b><span>DSSA</span></a><a class="sn old" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="质量属性与质量属性场景"><b>S05</b><span>质量属性</span></a><a class="sn old" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="架构评估与 ATAM"><b>S06</b><span>架构评估</span></a><a class="sn on" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="可靠性设计与架构演化"><b>S07</b><span>可靠性与演化</span></a><a class="sn" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统架构与层次式架构"><b>S08</b><span>信息系统与分层</span></a><a class="sn" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="云原生架构与 Serverless"><b>S09</b><span>云原生</span></a><a class="sn" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="SOA 与微服务架构"><b>S10</b><span>SOA与微服务</span></a><a class="sn" href="./16-%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全架构与安全模型"><b>S11</b><span>安全架构</span></a><a class="sn" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="大数据架构：Lambda 与 Kappa"><b>S12</b><span>大数据架构</span></a><a class="sn" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="嵌入式架构与 FACE"><b>S13</b><span>嵌入式架构</span></a><a class="sn" href="./19-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="数据库系统：规范化 · 分布式 · 缓存 · NoSQL"><b>S14</b><span>数据库系统</span></a><a class="sn" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息安全：密码学 · 访问控制 · 安全设备 · 等保"><b>S15</b><span>信息安全</span></a><a class="sn" href="./21-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BC%80%E5%8F%91%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="软件工程：开发模型 · CMMI · 测试 · 复用与再工程"><b>S16</b><span>软件工程</span></a><a class="sn" href="./22-UML%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E6%9E%90-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="UML 九图与结构化分析（DFD / ER）"><b>S17</b><span>UML与结构化分析</span></a><a class="sn" href="./23-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%80%A7%E8%83%BD-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="计算机系统与性能：存储 · 流水线 · 操作系统"><b>S18</b><span>计算机系统</span></a><a class="sn" href="./24-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="进度计算与经济管理：关键路径 · 数学 · 决策"><b>S19</b><span>项目管理与数学</span></a><a class="sn" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统分类与系统工程方法：四类系统 · 霍尔三维"><b>S20</b><span>信息系统与系统工程</span></a><a class="sn" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络基础与通信系统架构：OSI · TCP/UDP · 层次化网络"><b>S21</b><span>网络与通信</span></a><a class="sn" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="中间件与新技术：云计算 · 物联网 · 区块链 · 大模型"><b>S22</b><span>中间件与新技术</span></a><a class="sn" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号"><b>S23</b><span>知识产权与标准化</span></a><a class="sn" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="论文与案例作答：四部曲 · 素材抽屉 · 考场时间"><b>S24</b><span>论文与案例作答</span></a></nav>
+    <nav class="side-nav" aria-label="按学习顺序直达"><a class="sn" href="./21-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BC%80%E5%8F%91%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="软件工程：开发模型 · CMMI · 测试 · 复用与再工程"><b>S16</b><span>软件工程</span></a><a class="sn" href="./22-UML%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E6%9E%90-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="UML 九图与结构化分析（DFD / ER）"><b>S17</b><span>UML与结构化分析</span></a><a class="sn" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构基础与 4+1 视图"><b>S01</b><span>架构基础</span></a><a class="sn old" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="软件架构风格"><b>S02</b><span>架构风格</span></a><a class="sn old" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="ABSD 基于架构的软件开发"><b>S03</b><span>ABSD</span></a><a class="sn old" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="DSSA 特定领域软件架构"><b>S04</b><span>DSSA</span></a><a class="sn old" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="质量属性与质量属性场景"><b>S05</b><span>质量属性</span></a><a class="sn old" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="架构评估与 ATAM"><b>S06</b><span>架构评估</span></a><a class="sn" href="./23-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%80%A7%E8%83%BD-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="计算机系统与性能：存储 · 流水线 · 操作系统"><b>S18</b><span>计算机系统</span></a><a class="sn" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络基础与通信系统架构：OSI · TCP/UDP · 层次化网络"><b>S21</b><span>网络与通信</span></a><a class="sn" href="./19-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="数据库系统：规范化 · 分布式 · 缓存 · NoSQL"><b>S14</b><span>数据库系统</span></a><a class="sn" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统分类与系统工程方法：四类系统 · 霍尔三维"><b>S20</b><span>信息系统与系统工程</span></a><a class="sn" href="./24-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="进度计算与经济管理：关键路径 · 数学 · 决策"><b>S19</b><span>项目管理与数学</span></a><a class="sn" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号"><b>S23</b><span>知识产权与标准化</span></a><a class="sn" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="嵌入式架构与 FACE"><b>S13</b><span>嵌入式架构</span></a><a class="sn on" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="可靠性设计与架构演化"><b>S07</b><span>可靠性与演化</span></a><a class="sn" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息安全：密码学 · 访问控制 · 安全设备 · 等保"><b>S15</b><span>信息安全</span></a><a class="sn" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统架构与层次式架构"><b>S08</b><span>信息系统与分层</span></a><a class="sn" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="云原生架构与 Serverless"><b>S09</b><span>云原生</span></a><a class="sn" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="SOA 与微服务架构"><b>S10</b><span>SOA与微服务</span></a><a class="sn" href="./16-%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全架构与安全模型"><b>S11</b><span>安全架构</span></a><a class="sn" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="大数据架构：Lambda 与 Kappa"><b>S12</b><span>大数据架构</span></a><a class="sn" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="中间件与新技术：云计算 · 物联网 · 区块链 · 大模型"><b>S22</b><span>中间件与新技术</span></a><a class="sn" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="论文与案例作答：四部曲 · 素材抽屉 · 考场时间"><b>S24</b><span>论文与案例作答</span></a></nav>
     <div class="side-lab">工具</div>
     <a class="side-tool" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#tools">▦ 训练工具</a>
     <a class="side-tool" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?practice=1">✦ 每日一练</a>
@@ -1514,8 +1589,8 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   <div class="wrap topin">
     <button class="sidebtn" id="sideToggle" type="button" aria-label="打开学习地图导航">☰</button>
     <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">S07 · 可靠性与演化</span></a>
-    <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="上一张：架构评估与 ATAM">‹ 架构评估</a><a class="pnl" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：信息系统架构与层次式架构">信息系统与分层 ›</a></nav>
-    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-S07" title="做本章 8 道选择题">练本章 <i>8</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
+    <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="上一张：嵌入式架构与 FACE">‹ 嵌入式架构</a><a class="pnl" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：信息安全：密码学 · 访问控制 · 安全设备 · 等保">信息安全 ›</a></nav>
+    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch10" title="练整章：系统可靠性与架构演化 · 8 道选择题">练本章 <i>8</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
   </div>
 </header>
 
@@ -1790,8 +1865,8 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <a class="ob" href="https://lujaywang.github.io/"><b>备考总览</b><span>W4 所在周的任务与自测节点</span><span class="go">在 Obsidian 打开 →</span></a>
 </div>
 <div class="pager">
-<a href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html"><span>‹ 上一张</span><b>S06 架构评估与 ATAM</b></a>
-<a class="nx" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>下一张 ›</span><b>S08 信息系统架构与层次式架构</b></a>
+<a href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>‹ 上一张</span><b>S13 嵌入式架构与 FACE</b></a>
+<a class="nx" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>下一张 ›</span><b>S15 信息安全：密码学 · 访问控制 · 安全设备 · 等保</b></a>
 </div>
 </section>
 
@@ -2028,12 +2103,19 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   var refreshMy = null;
   function favs(){ var a = rd(KEY.fav, []); return Object.prototype.toString.call(a) === '[object Array]' ? a : []; }
   function isFav(f){ return favs().indexOf(f) >= 0; }
+  function favAt(){ var o = rd('wb-fav-at', {}); return (o && typeof o === 'object') ? o : {}; }
+  function favDel(){ var o = rd('wb-fav-del', {}); return (o && typeof o === 'object') ? o : {}; }
   function setFav(f, on){
     var a = favs(); var i = a.indexOf(f);
+    var at = favAt(), del = favDel(), now = Date.now();
     if (on && i < 0) a.push(f);
     if (!on && i >= 0) a.splice(i, 1);
     wr(KEY.fav, a);
+    /* v14：收藏的添加 / 删除时间戳，供 Gist 跨设备合并（删除也能同步） */
+    if (on){ at[f] = now; delete del[f]; } else { del[f] = now; delete at[f]; }
+    wr('wb-fav-at', at); wr('wb-fav-del', del);
     paintFav();
+    notify('wbwrite');
   }
   function paintFav(){
     var on = isFav(PAGE);
@@ -2049,7 +2131,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   function toggleFav(f, name){
     var on = !isFav(f);
     setFav(f, on);
-    toast(on ? ('已收藏' + (name ? '「' + name + '」' : '本页') + '（仅保存在本机）') : '已取消收藏');
+    toast(on ? ('已收藏' + (name ? '「' + name + '」' : '本页')) : '已取消收藏');
   }
 
   /* ---------- 阅读进度 / 已读记录 ---------- */
@@ -2070,6 +2152,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     var v = vis(); var old = v[PAGE] || 0;
     if (pct >= old + 1 || (pct >= 99 && old < 100)){ v[PAGE] = pct; wr(KEY.vis, v); }
     wr(KEY.last, {f: PAGE, pct: pct, t: now});
+    notify('wbwrite');
     if (pct >= 85) srsTouch(PAGE);
   }
 
@@ -2085,7 +2168,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     var all = days(), k = dkey(), r = all[k] || {};
     fn(r); all[k] = r; wr(KEY.days, all); notify('wbday'); return r;
   }
-  function checkin(){ var v = touchDay(function(r){ r.c = 1; }); autoSnapshot(); return v; }
+  function checkin(){ var v = touchDay(function(r){ r.c = 1; }); autoSnapshot(); notify('wbwrite'); return v; }
   function streak(){
     var all = days(), k = dkey(), total = 0, best = 0, run = 0;
     Object.keys(all).sort().forEach(function(kk){
@@ -2114,7 +2197,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     }catch(e){}
   }
   setInterval(tick, 10000);
-  if (!IS_INDEX){ touchDay(function(r){ r.p = (r.p || 0) + 1; }); }
+  if (!IS_INDEX){ touchDay(function(r){ r.p = (r.p || 0) + 1; }); notify('wbwrite'); }
 
   /* ---------- 刷题记录 + 错题 ---------- */
   function quizAll(){ var o = rd(KEY.quiz, {}); return (o && typeof o === 'object') ? o : {}; }
@@ -2124,7 +2207,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     e.n = (e.n || 0) + 1; e.r = (e.r || 0) + (ok ? 1 : 0); e.ok = ok ? 1 : 0; e.t = Date.now();
     all[id] = e; wr(KEY.quiz, all);
     touchDay(function(r){ r.q = (r.q || 0) + 1; if (ok) r.qr = (r.qr || 0) + 1; });
-    notify('wbquiz');
+    notify('wbquiz'); notify('wbwrite');
     autoSnapshot();
   }
   function wrongList(){
@@ -2136,7 +2219,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   function dropQuiz(id){
     var all = quizAll(), e = all[id];
     if (!e) return;
-    e.ok = 1; e.t = Date.now(); all[id] = e; wr(KEY.quiz, all); notify('wbquiz');
+    e.ok = 1; e.t = Date.now(); all[id] = e; wr(KEY.quiz, all); notify('wbquiz'); notify('wbwrite');
   }
   function clearWrong(){
     var all = quizAll(), n = 0;
@@ -2144,7 +2227,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
       if (!Object.prototype.hasOwnProperty.call(all, k)) continue;
       if (all[k] && all[k].ok === 0){ all[k].ok = 1; n++; }
     }
-    if (n){ wr(KEY.quiz, all); notify('wbquiz'); }
+    if (n){ wr(KEY.quiz, all); notify('wbquiz'); notify('wbwrite'); }
     return n;
   }
   function stats(){
@@ -2164,7 +2247,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     var all = srs();
     if (all[f]) return;
     all[f] = {s:0, d: Date.now() + 86400000, l: Date.now()};
-    wr(KEY.srs, all); notify('wbsrs');
+    wr(KEY.srs, all); notify('wbsrs'); notify('wbwrite');
   }
   function srsDone(f){
     var all = srs(), e = all[f];
@@ -2172,7 +2255,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     e.s = (e.s || 0) + 1; e.l = Date.now();
     if (e.s >= GAPS.length){ e.m = 1; delete e.d; }
     else { e.d = e.l + GAPS[e.s] * 86400000; delete e.m; }
-    all[f] = e; wr(KEY.srs, all); notify('wbsrs');
+    all[f] = e; wr(KEY.srs, all); notify('wbsrs'); notify('wbwrite');
     return e;
   }
 
@@ -2295,7 +2378,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
       + '<p><b>打卡</b>：点开页面会自动记学习时长（页面可见且有操作时）；每日任务 = 读 1 页 · 练 10 题 · 清到期复习。</p>'
       + '<p><b>复习</b>：读完一页（滚动到 85%）自动排入 1 / 3 / 7 / 15 / 30 天间隔复习，到期在学习台「复习」区出现。</p>'
       + '<p><b>练习</b>：页内「真题演练」与学习台「每日一练 / 错题本」共用一本错题本，做错自动收录。</p>'
-      + '<p>学习时长、打卡、进度、错题、收藏只存在<b>本机浏览器</b>，不上传。换浏览器或清缓存后不同步。</p>'
+      + '<p>学习时长、打卡、进度、错题、收藏默认存在<b>本机浏览器</b>；到「学习档案」连接<b>GitHub 私有 Gist</b> 后可在不同设备间自动合并同步，Token 只存本机。</p>'
       + '<p><b>星条</b>：重要程度对齐希赛 2023 精讲 PPT「课程内容提要」——'
       + '<span class="stars" style="--v:5"></span> 必考 <span class="stars" style="--v:4"></span> 重点 <span class="stars" style="--v:3"></span> 常考 <span class="stars" style="--v:2"></span> 熟悉。</p>'
       + '<p>视频：直接打开本页时点标题即播；在预览面板里点视频行会复制完整路径，粘到访达「前往文件夹」即可。</p>'
@@ -2587,7 +2670,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   });
 
   /* ---------- 学习数据持久化：导出 / 导入 / 每日自动快照 / 诊断 ---------- */
-  var DATA_KEYS = ['wb-days','wb-quiz','wb-srs','wb-fav','wb-visited','wb-last','wb-theme'];
+  var DATA_KEYS = ['wb-days','wb-quiz','wb-srs','wb-fav','wb-fav-at','wb-fav-del','wb-visited','wb-last','wb-theme'];
   function dataPack(){
     var d = {};
     DATA_KEYS.forEach(function(k){ var v = rawGet(k); if (v) d[k] = v; });
@@ -2600,13 +2683,17 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     DATA_KEYS.forEach(function(k){
       if (typeof pack.data[k] === 'string'){ rawSet(k, pack.data[k]); n++; }
     });
-    notify('wbday'); notify('wbquiz'); notify('wbsrs'); notify('wbdata');
+    rawDel('wb-cleared');   /* v14：导入备份视为显式恢复，清掉清空标记 */
+    notify('wbday'); notify('wbquiz'); notify('wbsrs'); notify('wbdata'); notify('wbwrite');
     return n;
   }
   function clearData(){
     DATA_KEYS.forEach(function(k){ rawDel(k); });
+    rawDel('wb-fav-at'); rawDel('wb-fav-del'); rawDel('wb-cleared');
     rawDel('wb-snapshot'); rawDel('wb-snap-day');
-    notify('wbday'); notify('wbquiz'); notify('wbsrs'); notify('wbdata');
+    /* v14：清空时间戳，供 Gist 合并丢弃更早的旧记录（token / gist 连接信息保留） */
+    rawSet('wb-cleared', String(Date.now()));
+    notify('wbday'); notify('wbquiz'); notify('wbsrs'); notify('wbdata'); notify('wbwrite');
   }
   function autoSnapshot(){
     try{
@@ -2636,7 +2723,9 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     return {origin:location.origin || 'file', page:PAGE, storage:ok, error:err,
       keys:DATA_KEYS.map(function(k){ return k + ':' + rawGet(k).length; }),
       pages:(W.PGMETA || []).length, quiz:(W.QB || []).length,
-      snap:rawGet('wb-snapshot').length, ua:navigator.userAgent.slice(0, 100)};
+      snap:rawGet('wb-snapshot').length, cleared:rawGet('wb-cleared').length,
+      sync:(rawGet('wb-gh-token') && rawGet('wb-gh-gist')) ? 'connected' : 'off',
+      ua:navigator.userAgent.slice(0, 100)};
   }
   /* v7：S01 文件名去掉 "+"，把旧名下的已读进度 / 收藏 / 复习队列 / 继续阅读迁移过来 */
   function migrateLegacyFile(){
@@ -2684,6 +2773,443 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
       var v = vis()[f] || 0;
       return v >= 3 ? (v >= 85 ? '已读完' : '已读 ' + v + '%') : '';
     }
+  };
+})();
+
+</script>
+<script id="syncjs">
+
+/* ================= v14：GitHub 私有 Gist 同步 ================= */
+(function(){
+  'use strict';
+  var W = window, D = document;
+  var FILE = 'arch-exam-data.json';
+  var API = 'https://api.github.com';
+  var CFG = {token:'wb-gh-token', gist:'wb-gh-gist', meta:'wb-gh-meta', dirty:'wb-dirty-at'};
+  var SYNC_KEYS = ['wb-visited','wb-days','wb-quiz','wb-srs','wb-fav','wb-fav-at','wb-fav-del','wb-last','wb-cleared'];
+
+  function $(s, r){ return (r || D).querySelector(s); }
+  function rawGet(k){ try{ return localStorage.getItem(k) || ''; }catch(e){ return ''; } }
+  function rawSet(k, v){ try{ localStorage.setItem(k, String(v)); }catch(e){} }
+  function rawDel(k){ try{ localStorage.removeItem(k); }catch(e){} }
+  function parse(v, d){ if (v == null || v === '') return d; try{ return JSON.parse(v); }catch(e){ return d; } }
+  function isObj(o){ return !!o && typeof o === 'object' && Object.prototype.toString.call(o) !== '[object Array]'; }
+  function isArr(o){ return Object.prototype.toString.call(o) === '[object Array]'; }
+  function nnum(v){ return +v || 0; }
+  function pad2(n){ n = +n || 0; return n < 10 ? '0' + n : '' + n; }
+  function dkey(ts){ var d = new Date(ts); return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
+  function fmtTime(ts){
+    if (!ts) return '尚未同步';
+    var d = new Date(ts);
+    return (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日 ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+  }
+  function notifyAll(){
+    try{ D.dispatchEvent(new CustomEvent('wbday')); D.dispatchEvent(new CustomEvent('wbquiz')); D.dispatchEvent(new CustomEvent('wbsrs')); D.dispatchEvent(new CustomEvent('wbdata')); }catch(e){}
+  }
+  function emit(name){ try{ D.dispatchEvent(new CustomEvent(name)); }catch(e){} }
+
+  /* ---------- 合并（纯函数，测试可直接调用） ---------- */
+  function mergeDay(a, b){
+    var out = {}, keys = ['p','q','qr','t','c'], k;
+    a = isObj(a) ? a : {}; b = isObj(b) ? b : {};
+    for (k in a){ if (Object.prototype.hasOwnProperty.call(a, k)) out[k] = a[k]; }
+    for (k in b){ if (Object.prototype.hasOwnProperty.call(b, k)) out[k] = nnum(b[k]); }
+    keys.forEach(function(x){ out[x] = Math.max(nnum(a[x]), nnum(b[x])); });
+    return out;
+  }
+  function mergePayload(A, B){
+    A = A || {}; B = B || {};
+    var ka = isObj(A.keys) ? A.keys : {}, kb = isObj(B.keys) ? B.keys : {};
+    var ua = nnum(A.updatedAt), ub = nnum(B.updatedAt);
+    var cA = nnum(ka['wb-cleared']), cB = nnum(kb['wb-cleared']);
+    var cut = Math.max(cA, cB);
+    var cutDay = cut ? dkey(cut) : '';
+    function sideStale(updated){ return cut > 0 && updated < cut; }
+    var res = {};
+    var f, k, id, e, t;
+
+    /* 阅读进度：取大；清空前的旧侧不参与 */
+    var va = isObj(ka['wb-visited']) ? ka['wb-visited'] : {};
+    var vb = isObj(kb['wb-visited']) ? kb['wb-visited'] : {};
+    var v = {};
+    if (!sideStale(ua)){
+      for (f in va){ if (Object.prototype.hasOwnProperty.call(va, f)) v[f] = nnum(va[f]); }
+    }
+    if (!sideStale(ub)){
+      for (f in vb){ if (Object.prototype.hasOwnProperty.call(vb, f)) v[f] = Math.max(nnum(v[f]), nnum(vb[f])); }
+    }
+    res['wb-visited'] = v;
+
+    /* 逐日记录：逐字段取大 */
+    var da = isObj(ka['wb-days']) ? ka['wb-days'] : {};
+    var db = isObj(kb['wb-days']) ? kb['wb-days'] : {};
+    var days = {};
+    if (!sideStale(ua)){
+      for (k in da){
+        if (!Object.prototype.hasOwnProperty.call(da, k)) continue;
+        if (cut && k < cutDay) continue;
+        days[k] = mergeDay(days[k], da[k]);
+      }
+    }
+    if (!sideStale(ub)){
+      for (k in db){
+        if (!Object.prototype.hasOwnProperty.call(db, k)) continue;
+        if (cut && k < cutDay) continue;
+        days[k] = mergeDay(days[k], db[k]);
+      }
+    }
+    res['wb-days'] = days;
+
+    /* 答题记录：每题取最近一次 t；平手取次数多 */
+    var qa = isObj(ka['wb-quiz']) ? ka['wb-quiz'] : {};
+    var qb = isObj(kb['wb-quiz']) ? kb['wb-quiz'] : {};
+    var quiz = {};
+    function takeQuiz(src, stale){
+      for (id in src){
+        if (!Object.prototype.hasOwnProperty.call(src, id)) continue;
+        e = src[id];
+        if (!isObj(e)) continue;
+        t = nnum(e.t);
+        if (stale || (cut && t <= cut)) continue;
+        var cur = quiz[id];
+        if (!cur || t > nnum(cur.t) || (t === nnum(cur.t) && nnum(e.n) > nnum(cur.n))) quiz[id] = e;
+      }
+    }
+    takeQuiz(qa, sideStale(ua));
+    takeQuiz(qb, sideStale(ub));
+    res['wb-quiz'] = quiz;
+
+    /* 间隔复习：每页取最近一次复习 l，平手取轮次高 */
+    var sa = isObj(ka['wb-srs']) ? ka['wb-srs'] : {};
+    var sb = isObj(kb['wb-srs']) ? kb['wb-srs'] : {};
+    var srs = {};
+    function takeSrs(src, stale){
+      for (f in src){
+        if (!Object.prototype.hasOwnProperty.call(src, f)) continue;
+        e = src[f];
+        if (!isObj(e)) continue;
+        if (stale || (cut && nnum(e.l) <= cut)) continue;
+        var cur = srs[f];
+        if (!cur || nnum(e.l) > nnum(cur.l) || (nnum(e.l) === nnum(cur.l) && nnum(e.s) > nnum(cur.s))) srs[f] = e;
+      }
+    }
+    takeSrs(sa, sideStale(ua));
+    takeSrs(sb, sideStale(ub));
+    res['wb-srs'] = srs;
+
+    /* 继续阅读：取 t 最新 */
+    var la = isObj(ka['wb-last']) ? ka['wb-last'] : null;
+    var lb = isObj(kb['wb-last']) ? kb['wb-last'] : null;
+    var last = null;
+    if (la && !sideStale(ua) && (!cut || nnum(la.t) > cut)) last = la;
+    if (lb && !sideStale(ub) && (!cut || nnum(lb.t) > cut) && (!last || nnum(lb.t) > nnum(last.t))) last = lb;
+    if (last) res['wb-last'] = last;
+
+    /* 收藏：并集 + 添加时间 wb-fav-at / 删除时间 wb-fav-del */
+    var fav = {}, at = {}, del = {};
+    function collectFav(src, stale){
+      var arr = isArr(src['wb-fav']) ? src['wb-fav'] : [];
+      /* 有清空标记时，只认清空之后显式添加的收藏（at > cut）；无清空时用并集 + 时间戳 */
+      if (!stale && !cut) arr.forEach(function(x){ fav[x] = 1; });
+      var a = isObj(src['wb-fav-at']) ? src['wb-fav-at'] : {};
+      var d = isObj(src['wb-fav-del']) ? src['wb-fav-del'] : {};
+      var x, ts;
+      for (x in a){
+        if (!Object.prototype.hasOwnProperty.call(a, x)) continue;
+        ts = nnum(a[x]); if (stale || (cut && ts <= cut)) continue;
+        if (!at[x] || ts > at[x]) at[x] = ts;
+      }
+      for (x in d){
+        if (!Object.prototype.hasOwnProperty.call(d, x)) continue;
+        ts = nnum(d[x]); if (stale || (cut && ts <= cut)) continue;
+        if (!del[x] || ts > del[x]) del[x] = ts;
+      }
+    }
+    collectFav(ka, sideStale(ua));
+    collectFav(kb, sideStale(ub));
+    var outFav = [], outAt = {}, outDel = {}, all = {};
+    for (f in fav){ if (Object.prototype.hasOwnProperty.call(fav, f)) all[f] = 1; }
+    for (f in at){ if (Object.prototype.hasOwnProperty.call(at, f)) all[f] = 1; }
+    for (f in all){
+      if (!Object.prototype.hasOwnProperty.call(all, f)) continue;
+      var addT = nnum(at[f]), delT = nnum(del[f]);
+      var on = (fav[f] || (cut && addT > cut)) && delT <= addT;
+      if (on){
+        outFav.push(f);
+        if (addT) outAt[f] = addT;
+      } else if (delT){
+        outDel[f] = delT;
+      }
+    }
+    outFav.sort();
+    res['wb-fav'] = outFav;
+    res['wb-fav-at'] = outAt;
+    res['wb-fav-del'] = outDel;
+    if (cut) res['wb-cleared'] = cut;
+
+    return {v:1, updatedAt: Math.max(ua, ub), keys: res};
+  }
+
+  /* ---------- 本地 payload ---------- */
+  function localPayload(){
+    var keys = {};
+    SYNC_KEYS.forEach(function(k){
+      var raw = rawGet(k);
+      if (raw === '') return;
+      if (k === 'wb-cleared'){ var n = +raw; if (n) keys[k] = n; return; }
+      var v = parse(raw, undefined);
+      if (v !== undefined) keys[k] = v;
+    });
+    return {v:1, updatedAt: nnum(rawGet(CFG.dirty)), keys: keys};
+  }
+  function applyKeys(keys){
+    SYNC_KEYS.forEach(function(k){
+      var v = keys[k];
+      if (v === undefined || v === null || (k === 'wb-cleared' && !nnum(v))){
+        rawDel(k);
+      } else if (k === 'wb-cleared'){
+        rawSet(k, nnum(v));
+      } else {
+        rawSet(k, JSON.stringify(v));
+      }
+    });
+  }
+  function canonical(p){
+    var keys = (p && p.keys) || {}, out = {};
+    SYNC_KEYS.slice().sort().forEach(function(k){
+      if (keys[k] === undefined || keys[k] === null) return;
+      if (k === 'wb-cleared' && !nnum(keys[k])) return;
+      out[k] = keys[k];
+    });
+    return JSON.stringify(out);
+  }
+
+  /* ---------- 状态 ---------- */
+  var state = {
+    token: rawGet(CFG.token),
+    gist: rawGet(CFG.gist),
+    meta: parse(rawGet(CFG.meta), null),
+    syncing: false, again: false, error: '', dirty: false, lastSync: 0
+  };
+  if (state.meta && state.meta.at) state.lastSync = nnum(state.meta.at);
+  function connected(){ return !!(state.token && state.gist); }
+  function statusText(){
+    if (!connected()) return {t:'未连接', c:''};
+    if (state.syncing) return {t:'同步中…', c:'busy'};
+    if (state.error) return {t:'同步失败', c:'err'};
+    if (state.dirty) return {t:'待同步', c:'busy'};
+    return {t:'已连接', c:'on'};
+  }
+  function setError(msg){ state.error = msg || ''; emit('wbsync'); renderUI(); }
+  function setMeta(ts){
+    state.lastSync = ts;
+    state.meta = {at: ts, gist: state.gist};
+    rawSet(CFG.meta, JSON.stringify(state.meta));
+    rawSet(CFG.dirty, String(ts));
+  }
+
+  /* ---------- API ---------- */
+  function api(method, path, body, tok){
+    var headers = {'Accept':'application/vnd.github+json', 'Authorization':'Bearer ' + (tok || state.token), 'X-GitHub-Api-Version':'2022-11-28'};
+    var opt = {method: method, headers: headers};
+    if (body !== undefined && body !== null){
+      headers['Content-Type'] = 'application/json';
+      opt.body = JSON.stringify(body);
+    }
+    if (typeof W.fetch !== 'function') return Promise.reject(new Error('当前环境不支持 fetch，无法同步'));
+    return W.fetch(API + path, opt).then(function(r){
+      return r.text().then(function(txt){
+        var j = null; try{ j = txt ? JSON.parse(txt) : null; }catch(e){}
+        if (!r.ok){
+          var msg = (j && j.message) || ('HTTP ' + r.status);
+          if (r.status === 401) msg = 'Token 无效或已过期（401）';
+          else if (r.status === 403) msg = '没有权限或触发限流（403）：' + msg;
+          else if (r.status === 404) msg = 'Gist 不存在或 Token 无权访问（404）';
+          var err = new Error(msg); err.status = r.status; throw err;
+        }
+        return j;
+      });
+    });
+  }
+  function parseRemote(g){
+    try{
+      var f = g && g.files && g.files[FILE];
+      if (!f || !f.content) return null;
+      var p = JSON.parse(f.content);
+      return (p && typeof p === 'object') ? p : null;
+    }catch(e){ return null; }
+  }
+  function gistName(){ return '学习记录 · 架构考点（私有）'; }
+
+  /* ---------- 同步主流程：拉取 → 合并 → 写回本机 → 有差异则推送 ---------- */
+  function doSync(){
+    if (!connected()) return Promise.resolve();
+    state.syncing = true; state.error = ''; emit('wbsync'); renderUI();
+    var tokenNow = state.token, gistId = state.gist;
+    return api('GET', '/gists/' + encodeURIComponent(gistId), null, tokenNow).then(function(g){
+      var remote = parseRemote(g) || {v:1, updatedAt:0, keys:{}};
+      var local = localPayload();
+      // 本地时间：若本地从未写过（dirty=0），用当前时间兜底，避免合并后 updatedAt=0
+      if (!local.updatedAt) local.updatedAt = nnum(remote.updatedAt) || 0;
+      var merged = mergePayload(local, remote);
+      var now = Date.now();
+      var needPush = canonical(merged) !== canonical(remote);
+      merged.updatedAt = needPush ? now : (nnum(remote.updatedAt) || now);
+      applyKeys(merged.keys);
+      if (needPush){
+        var payload = {v:1, updatedAt: merged.updatedAt, keys: merged.keys};
+        return api('PATCH', '/gists/' + encodeURIComponent(gistId), {files: (function(){ var o = {}; o[FILE] = {content: JSON.stringify(payload)}; return o; })()}, tokenNow).then(function(){
+          finishOk(merged.updatedAt, needPush);
+        });
+      }
+      finishOk(merged.updatedAt, false);
+    }).catch(function(e){
+      state.syncing = false;
+      state.error = (e && e.message) || String(e);
+      emit('wbsync'); renderUI();
+      if (state.again){ state.again = false; setTimeout(syncNow, 400); }
+      throw e;
+    });
+  }
+  function finishOk(ts, pushed){
+    state.syncing = false; state.dirty = false; state.error = '';
+    setMeta(ts);
+    notifyAll();
+    emit('wbsync'); renderUI();
+    if (state.again){ state.again = false; setTimeout(syncNow, 400); }
+  }
+  function syncNow(){
+    if (!connected()) return Promise.resolve();
+    if (state.syncing){ state.again = true; return Promise.resolve(); }
+    return doSync().catch(function(){});
+  }
+
+  /* ---------- 连接 / 断开 ---------- */
+  function connect(tokenInput){
+    var token = String(tokenInput || '').trim();
+    if (!token){ setError('请先粘贴 GitHub Token'); return Promise.resolve(false); }
+    if (state.syncing) return Promise.resolve(false);
+    state.syncing = true; state.error = ''; emit('wbsync'); renderUI();
+    var found = '';
+    return api('GET', '/user', null, token).then(function(){
+      return api('GET', '/gists?per_page=100', null, token);
+    }).then(function(list){
+      if (isArr(list)){
+        list.forEach(function(g){ if (!found && g && g.files && g.files[FILE]) found = g.id; });
+      }
+      if (found) return found;
+      // 没有现成 Gist：用当前本地数据新建一个私有 Gist
+      var payload = localPayload();
+      payload.updatedAt = payload.updatedAt || Date.now();
+      var body = {description: gistName(), public: false, files: (function(){ var o = {}; o[FILE] = {content: JSON.stringify(payload)}; return o; })()};
+      return api('POST', '/gists', body, token).then(function(g){ return g && g.id; });
+    }).then(function(gid){
+      if (!gid) throw new Error('创建 / 查找 Gist 失败');
+      state.token = token; state.gist = gid;
+      rawSet(CFG.token, token); rawSet(CFG.gist, gid);
+      state.syncing = false;
+      return syncNow().then(function(){ return true; });
+    }).catch(function(e){
+      state.syncing = false;
+      state.error = (e && e.message) || String(e);
+      emit('wbsync'); renderUI();
+      return false;
+    });
+  }
+  function disconnect(){
+    state.token = ''; state.gist = ''; state.meta = null; state.error = ''; state.dirty = false; state.lastSync = 0;
+    rawDel(CFG.token); rawDel(CFG.gist); rawDel(CFG.meta);
+    emit('wbsync'); renderUI();
+  }
+
+  /* ---------- UI（学习档案面板里的卡片；文章页没有卡片时静默跳过） ---------- */
+  function q(s){ return $(s); }
+  function renderUI(){
+    var card = q('#syncCard'); if (!card) return;
+    var st = statusText();
+    var stEl = q('#syncState'); if (stEl){ stEl.textContent = st.t; stEl.className = 'sync-state' + (st.c ? ' ' + st.c : ''); }
+    var form = q('#syncForm'), bar = q('#syncBar'), meta = q('#syncMeta'), log = q('#syncLog');
+    if (form) form.hidden = connected();
+    if (bar) bar.hidden = !connected();
+    if (meta){
+      if (connected()){
+        meta.innerHTML = '私有 Gist <b>' + state.gist.slice(0, 8) + '…</b> · 最后同步 <b>' + fmtTime(state.lastSync) + '</b> · 改动后自动推送（6 秒防抖）';
+      } else {
+        meta.textContent = state.error ? '' : '未连接：学习记录仍只保存在本机浏览器。';
+      }
+    }
+    if (log){
+      log.textContent = state.error ? ('同步失败：' + state.error) : '';
+      log.className = 'sync-log' + (state.error ? ' err' : '');
+    }
+    var inp = q('#syncToken');
+    if (inp && !connected() && state.error && inp.value) inp.placeholder = '请检查 Token 后重试';
+  }
+  function bindUI(){
+    D.addEventListener('click', function(ev){
+      var b = ev.target && ev.target.closest ? ev.target.closest('#syncCard [data-sync]') : null;
+      if (!b) return;
+      ev.preventDefault();
+      var act = b.getAttribute('data-sync');
+      if (act === 'connect'){
+        var inp = q('#syncToken');
+        connect(inp ? inp.value : '').then(function(ok){
+          if (ok && inp) inp.value = '';
+        });
+        return;
+      }
+      if (act === 'now'){ syncNow(); return; }
+      if (act === 'off'){
+        if (b.getAttribute('data-arm') !== '1'){
+          b.setAttribute('data-arm', '1'); b.textContent = '再点一次断开';
+          setTimeout(function(){ if (b.isConnected){ b.removeAttribute('data-arm'); b.textContent = '断开同步'; } }, 4000);
+          return;
+        }
+        b.removeAttribute('data-arm'); b.textContent = '断开同步';
+        disconnect();
+        return;
+      }
+    });
+    D.addEventListener('keydown', function(ev){
+      if (ev.key !== 'Enter') return;
+      var t = ev.target;
+      if (t && t.id === 'syncToken' && q('#syncCard')){
+        ev.preventDefault();
+        connect(t.value).then(function(ok){ if (ok) t.value = ''; });
+      }
+    });
+  }
+
+  /* ---------- 自动同步：本地一写就排 6 秒防抖；回到前台 / 联网 / 定时 再拉一次 ---------- */
+  var pushTimer = null, lastPull = 0;
+  function schedulePush(){
+    rawSet(CFG.dirty, String(Date.now()));
+    state.dirty = true;
+    emit('wbsync'); renderUI();
+    if (!connected()) return;
+    if (pushTimer) clearTimeout(pushTimer);
+    pushTimer = setTimeout(function(){ pushTimer = null; syncNow(); }, 6000);
+  }
+  function autoPull(force){
+    if (!connected() || state.syncing) return;
+    var now = Date.now();
+    if (!force && now - lastPull < 20000) return;
+    lastPull = now;
+    syncNow();
+  }
+  D.addEventListener('wbwrite', function(){ schedulePush(); });
+  D.addEventListener('visibilitychange', function(){ if (D.visibilityState === 'visible') autoPull(false); });
+  W.addEventListener('online', function(){ autoPull(true); });
+  setInterval(function(){ if (D.visibilityState === 'visible') autoPull(false); }, 45000);
+  bindUI();
+  renderUI();
+  if (connected()) setTimeout(function(){ autoPull(true); }, 1200);
+
+  W.SYNC = {
+    status: function(){ return {connected:connected(), syncing:state.syncing, error:state.error, dirty:state.dirty, lastSync:state.lastSync, gist:state.gist ? state.gist.slice(0, 8) : ''}; },
+    connect: connect, syncNow: syncNow, disconnect: disconnect, render: renderUI,
+    merge: mergePayload, local: localPayload, canonical: canonical,
+    keys: SYNC_KEYS.slice()
   };
 })();
 
