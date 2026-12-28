@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
-<title>信息安全：密码学 · 访问控制 · 安全设备 · 等保 · 考点速查卡 | 系统架构设计师</title>
+<title>密码学基础：对称非对称 · 签名 · PKI · 密钥管理 · 考点速查卡 | 系统架构设计师</title>
 <script id="sitehead">(function(){try{var t=localStorage.getItem('wb-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
 <style>
 :root{
@@ -1571,13 +1571,13 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 }
 </style>
 </head>
-<body data-page="20-信息安全基础-考点卡" data-prev="12-可靠性与架构演化-考点卡" data-next="13-信息系统与层次式架构-考点卡" data-nquiz="8" data-nvid="5">
+<body data-page="20-信息安全基础-考点卡" data-prev="38-架构演化-考点卡" data-next="39-访问控制模型-考点卡" data-nquiz="7" data-nvid="3">
 
 <aside class="side" id="side" aria-label="章节目录导航">
   <div class="side-head"><a class="side-brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html"><span class="logo">考</span><b>架构考点</b></a><button class="side-x" id="sideX" type="button" aria-label="关闭导航">✕</button></div>
   <a class="side-home" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html">‹ 回学习台</a>
-  <div class="side-scroll"><div class="side-lab">章节目录 · 18 章 · 24 页</div>
-    <nav class="side-nav side-tree" aria-label="按章节顺序直达"><div class="side-part">核心篇</div><div class="side-ch"><b>01</b><span>软件工程</span></div><a class="sn sub" href="./21-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BC%80%E5%8F%91%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="软件工程：开发模型 · CMMI · 测试 · 复用与再工程"><b>1.1</b><span>软件工程</span></a><a class="sn sub" href="./22-UML%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E6%9E%90-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="UML 九图与结构化分析（DFD / ER）"><b>1.2</b><span>UML与结构化分析</span></a><div class="side-ch"><b>02</b><span>软件架构设计</span></div><a class="sn sub" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构基础与 4+1 视图"><b>2.1</b><span>架构基础</span></a><a class="sn sub" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="软件架构风格"><b>2.2</b><span>架构风格</span></a><a class="sn sub" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="ABSD 基于架构的软件开发"><b>2.3</b><span>ABSD</span></a><a class="sn sub" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="DSSA 特定领域软件架构"><b>2.4</b><span>DSSA</span></a><a class="sn sub" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="质量属性与质量属性场景"><b>2.5</b><span>质量属性</span></a><a class="sn sub" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="架构评估与 ATAM"><b>2.6</b><span>架构评估</span></a><div class="side-part">基础篇</div><a class="sn sub" href="./23-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%80%A7%E8%83%BD-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="计算机系统与性能：存储 · 流水线 · 操作系统"><b>03</b><span>计算机系统基础</span></a><a class="sn sub" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络基础与通信系统架构：OSI · TCP/UDP · 层次化网络"><b>04</b><span>计算机网络</span></a><a class="sn sub" href="./19-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="数据库系统：规范化 · 分布式 · 缓存 · NoSQL"><b>05</b><span>数据库系统</span></a><a class="sn sub" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统分类与系统工程方法：四类系统 · 霍尔三维"><b>06</b><span>系统工程与信息系统基础</span></a><a class="sn sub" href="./24-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="进度计算与经济管理：关键路径 · 数学 · 决策"><b>07</b><span>数学与经济管理</span></a><a class="sn sub" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号"><b>08</b><span>知识产权与标准化</span></a><a class="sn sub" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="嵌入式架构与 FACE"><b>09</b><span>嵌入式系统</span></a><a class="sn sub" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="可靠性设计与架构演化"><b>10</b><span>系统可靠性与架构演化</span></a><a class="sn sub on" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息安全：密码学 · 访问控制 · 安全设备 · 等保"><b>11</b><span>信息安全技术基础</span></a><div class="side-part">案例篇</div><a class="sn sub" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统架构与层次式架构"><b>12</b><span>信息系统与层次式架构</span></a><a class="sn sub" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="云原生架构与 Serverless"><b>13</b><span>云原生架构</span></a><a class="sn sub" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="SOA 与微服务架构"><b>14</b><span>SOA 与微服务架构</span></a><a class="sn sub" href="./16-%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全架构与安全模型"><b>15</b><span>安全架构</span></a><a class="sn sub" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="大数据架构：Lambda 与 Kappa"><b>16</b><span>大数据架构</span></a><a class="sn sub" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="中间件与新技术：云计算 · 物联网 · 区块链 · 大模型"><b>17</b><span>中间件与新技术</span></a><div class="side-part">论文篇</div><a class="sn sub" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="论文与案例作答：四部曲 · 素材抽屉 · 考场时间"><b>18</b><span>论文与案例作答</span></a></nav>
+  <div class="side-scroll"><div class="side-lab">章节目录 · 18 章 · 40 页</div>
+    <nav class="side-nav side-tree" aria-label="按章节顺序直达"><div class="side-part">核心篇</div><div class="side-ch"><b>01</b><span>软件工程</span></div><a class="sn sub" href="./21-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BC%80%E5%8F%91%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="软件工程：开发模型 · CMMI · 测试 · 复用与再工程"><b>1.1</b><span>软件工程</span></a><a class="sn sub" href="./22-UML%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E6%9E%90-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="UML 九图与结构化分析（DFD / ER）"><b>1.2</b><span>UML与结构化分析</span></a><div class="side-ch"><b>02</b><span>软件架构设计</span></div><a class="sn sub" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构基础与 4+1 视图"><b>2.1</b><span>架构基础</span></a><a class="sn sub" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="软件架构风格"><b>2.2</b><span>架构风格</span></a><a class="sn sub" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="ABSD 基于架构的软件开发"><b>2.3</b><span>ABSD</span></a><a class="sn sub" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="DSSA 特定领域软件架构"><b>2.4</b><span>DSSA</span></a><a class="sn sub" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="质量属性与质量属性场景"><b>2.5</b><span>质量属性</span></a><a class="sn sub" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="架构评估与 ATAM"><b>2.6</b><span>架构评估</span></a><div class="side-part">基础篇</div><div class="side-ch"><b>03</b><span>计算机系统基础</span></div><a class="sn sub" href="./30-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A1%AC%E4%BB%B6%E4%B8%8E%E5%AD%98%E5%82%A8-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="计算机硬件与存储：存储层次 · Cache · RAID"><b>3.1</b><span>硬件与存储</span></a><a class="sn sub" href="./23-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%80%A7%E8%83%BD-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="流水线与性能计算：流水线 · 阿姆达尔 · 性能评价"><b>3.2</b><span>流水线与性能</span></a><a class="sn sub" href="./31-%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="操作系统：进程 · PV · 死锁 · 存储管理"><b>3.3</b><span>操作系统</span></a><div class="side-ch"><b>04</b><span>计算机网络</span></div><a class="sn sub" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络基础：OSI · TCP/UDP · 子网划分"><b>4.1</b><span>网络基础</span></a><a class="sn sub" href="./32-%E9%80%9A%E4%BF%A1%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="通信系统架构：LAN/WAN · 5G · 层次化网络"><b>4.2</b><span>通信系统架构</span></a><div class="side-ch"><b>05</b><span>数据库系统</span></div><a class="sn sub" href="./19-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="关系规范化：函数依赖 · 范式 · 模式分解"><b>5.1</b><span>关系规范化</span></a><a class="sn sub" href="./33-%E5%88%86%E5%B8%83%E5%BC%8F%E6%95%B0%E6%8D%AE%E5%BA%93-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="分布式数据库：分片 · 复制 · CAP · 分布式事务"><b>5.2</b><span>分布式数据库</span></a><a class="sn sub" href="./34-%E7%BC%93%E5%AD%98%E4%B8%8E%E4%B8%80%E8%87%B4%E6%80%A7-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="缓存与一致性：读写模式 · 穿透击穿雪崩 · Redis"><b>5.3</b><span>缓存与一致性</span></a><a class="sn sub" href="./35-NoSQL%E4%B8%8E%E5%A4%9A%E6%A8%A1%E5%9E%8B%E6%95%B0%E6%8D%AE%E5%BA%93-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="NoSQL 与多模型数据库：四类 NoSQL · HBase · 选型"><b>5.4</b><span>NoSQL与多模型</span></a><div class="side-ch"><b>06</b><span>系统工程与信息系统基础</span></div><a class="sn sub" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="系统工程方法：霍尔三维 · 生命周期 · 开发方法"><b>6.1</b><span>系统工程方法</span></a><a class="sn sub" href="./36-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E5%88%86%E7%B1%BB-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统分类：TPS/MIS/DSS/ES · ERP/CRM/SCM · BI"><b>6.2</b><span>信息系统分类</span></a><div class="side-ch"><b>07</b><span>数学与经济管理</span></div><a class="sn sub" href="./24-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="关键路径与进度管理：正推逆推 · PERT · 盈亏平衡"><b>7.1</b><span>关键路径与进度</span></a><a class="sn sub" href="./37-%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%BB%8F%E6%B5%8E%E7%AE%A1%E7%90%86-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="数学与经济管理：线性规划 · 决策 · 最小生成树 · 最大流"><b>7.2</b><span>数学与经济管理</span></a><a class="sn sub" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号"><b>08</b><span>知识产权与标准化</span></a><a class="sn sub" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="嵌入式架构与 FACE"><b>09</b><span>嵌入式系统</span></a><div class="side-ch"><b>10</b><span>系统可靠性与架构演化</span></div><a class="sn sub" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="可靠性设计：指标 · 串并联 · 冗余 · 双机容错"><b>10.1</b><span>可靠性设计</span></a><a class="sn sub" href="./38-%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构演化：演化四类 · 六步骤 · 大型网站演化"><b>10.2</b><span>架构演化</span></a><div class="side-ch"><b>11</b><span>信息安全技术基础</span></div><a class="sn sub on" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="密码学基础：对称非对称 · 签名 · PKI · 密钥管理"><b>11.1</b><span>密码学基础</span></a><a class="sn sub" href="./39-%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="访问控制模型：DAC · MAC · RBAC · ABAC"><b>11.2</b><span>访问控制模型</span></a><a class="sn sub" href="./40-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E8%AE%BE%E5%A4%87-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络安全设备：防火墙 · IDS/IPS · WAF · 堡垒机 · VPN"><b>11.3</b><span>网络安全设备</span></a><a class="sn sub" href="./41-%E5%AE%89%E5%85%A8%E7%AD%89%E7%BA%A7%E4%BF%9D%E6%8A%A4-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全等级保护：等保 2.0 五级 · 定级流程 · 技术要求"><b>11.4</b><span>安全等级保护</span></a><div class="side-part">案例篇</div><div class="side-ch"><b>12</b><span>信息系统与层次式架构</span></div><a class="sn sub" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统架构：TOGAF ADM · Zachman · 数字化转型"><b>12.1</b><span>信息系统架构</span></a><a class="sn sub" href="./42-%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="层次式架构：四层职责 · MVC/MVP/MVVM · DAO"><b>12.2</b><span>层次式架构</span></a><div class="side-ch"><b>13</b><span>云原生架构</span></div><a class="sn sub" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="云原生架构：云计算 · 四要素 · 设计原则 · 边缘计算"><b>13.1</b><span>云原生架构</span></a><a class="sn sub" href="./43-Serverless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="Serverless：三形态 · 五特征 · 五代价"><b>13.2</b><span>Serverless</span></a><a class="sn sub" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="SOA 与微服务架构"><b>14</b><span>SOA 与微服务架构</span></a><a class="sn sub" href="./16-%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全架构与安全模型"><b>15</b><span>安全架构</span></a><a class="sn sub" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="大数据架构：Lambda 与 Kappa"><b>16</b><span>大数据架构</span></a><div class="side-ch"><b>17</b><span>中间件与新技术</span></div><a class="sn sub" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="中间件与云计算：五类中间件 · IaaS/PaaS/SaaS · 虚拟化"><b>17.1</b><span>中间件与云计算</span></a><a class="sn sub" href="./44-%E7%89%A9%E8%81%94%E7%BD%91%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="物联网 · 区块链 · 大模型与数字孪生"><b>17.2</b><span>物联网与新技术</span></a><div class="side-part">论文篇</div><div class="side-ch"><b>18</b><span>论文与案例作答</span></div><a class="sn sub" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="论文写作：四部曲 · 段落骨架 · 素材库 · 真题速查"><b>18.1</b><span>论文写作</span></a><a class="sn sub" href="./45-%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94%E4%B8%8E%E8%80%83%E5%9C%BA%E7%AD%96%E7%95%A5-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="案例作答与考场策略：必答骨架 · 选答分布 · 时间分配"><b>18.2</b><span>案例作答</span></a></nav>
     <div class="side-lab">工具</div>
     <a class="side-tool" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#tools">▦ 训练工具</a>
     <a class="side-tool" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?practice=1">✦ 每日一练</a>
@@ -1588,8 +1588,8 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   <div class="readbar" id="readbar" aria-hidden="true"><i></i></div>
   <div class="wrap topin">
     <button class="sidebtn" id="sideToggle" type="button" aria-label="打开学习地图导航">☰</button>
-    <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">11 · 信息安全</span></a>
-    <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="上一张：可靠性设计与架构演化">‹ 可靠性与演化</a><a class="pnl" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：信息系统架构与层次式架构">信息系统与分层 ›</a></nav>
+    <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">11.1 · 密码学基础</span></a>
+    <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./38-%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="上一张：架构演化：演化四类 · 六步骤 · 大型网站演化">‹ 架构演化</a><a class="pnl" href="./39-%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：访问控制模型：DAC · MAC · RBAC · ABAC">访问控制模型 ›</a></nav>
     <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch11" title="练整章：信息安全技术基础 · 8 道选择题">练本章 <i>8</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
   </div>
 </header>
@@ -1597,56 +1597,50 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <main class="wrap" id="top">
 
 <div class="hero">
-<div class="kicker"><b>学习顺序 11</b><span>第4章（+ 第18章设备部分）· V10 全章 + V11 11.4 · 综合知识 + 案例选答</span><i>·</i><span>更新 2026-12-28</span></div>
-<h1>信息安全：密码学 · 访问控制 · 安全设备 · 等保</h1>
-<p class="lead">四块拼图：<b>密码学</b>（加密 / 签名 / 证书）→ <b>访问控制</b>（DAC / MAC / RBAC / ABAC）→ <b>安全设备</b>（防火墙 / IDS / IPS / WAF / 堡垒机 / 网闸）→ <b>等级保护</b>（五级 + 定级五步）。</p>
-<div class="chips"><span class="chip"><b>综合知识</b> 算法选型 / 模型归类 / 设备选型</span><span class="chip"><b>案例选答</b> 传输安全三件套 + 权限设计</span><span class="chip"><b>论文</b> 数据安全支撑段</span><span class="chip">本页 <b>8</b> 道真题</span><span class="chip"><b>8</b> 张记忆卡</span><span class="chip acc"><b>口诀 5 条</b></span><span class="chip acc">已对照 PPT · <b>4</b> 段</span><span class="chip acc"><b>6</b> 个子章节</span></div>
-<div class="heroact"><a class="hjump" href="#sV" title="跳到本页配套视频（本地 5 段）">▶ <b>本地视频</b> V10 10.1–10.4（约 80 分钟）+ V11 11.4 · 5 段</a></div>
+<div class="kicker"><b>学习顺序 11.1</b><span>第4章 · V10 10.2–10.4 · 综合知识 + 案例选答</span><i>·</i><span>更新 2026-12-28</span></div>
+<h1>密码学基础：对称非对称 · 签名 · PKI · 密钥管理</h1>
+<p class="lead">密码学在架构里只干三件事：<b>加密保机密、摘要保完整、签名保「谁做的」</b>。对称快适合大量数据、非对称适合密钥交换与签名；签名用私钥、验签用公钥，顺序是先签名后加密。</p>
+<div class="chips"><span class="chip"><b>综合知识</b> 对称 / 非对称算法选型 / 摘要与签名</span><span class="chip"><b>综合知识</b> 数字证书 / PKI / 密钥管理五环节</span><span class="chip"><b>案例选答</b> 传输安全三件套 + 数据加密存储</span><span class="chip">本页 <b>7</b> 道真题</span><span class="chip"><b>7</b> 张记忆卡</span><span class="chip acc"><b>口诀 4 条</b></span><span class="chip acc">已对照 PPT · <b>4</b> 段</span><span class="chip acc"><b>3</b> 个子章节</span></div>
+<div class="heroact"><a class="hjump" href="#sV" title="跳到本页配套视频（本地 3 段）">▶ <b>本地视频</b> V10 10.2 信息加解密技术 + 10.3 访问控制及数字签名 + 10.4 密钥管理技术 · 3 段</a></div>
 <details class="starhelp"><summary>星条怎么读：对齐希赛 PPT 的重要程度</summary><p class="starleg">标题后的星星 = 该块内容的<b>重要程度</b>，<b>对齐希赛 2023 精讲 PPT</b> 每章「课程内容提要」的星级（PPT ★★★★★=5 / ★★★★=4 / ★★★=3 / ★★=2 / ★=1；半星 = 同主题内再细分）：<span class="stars" style="--v:5" role="img" aria-label="5 星 必考"></span><b>5</b> 必考　<span class="stars" style="--v:4" role="img" aria-label="4 星 重点"></span><b>4</b> 重点　<span class="stars" style="--v:3" role="img" aria-label="3 星 常考"></span><b>3</b> 常考　<span class="stars" style="--v:2" role="img" aria-label="2 星 熟悉"></span><b>2</b> 熟悉　<span class="stars" style="--v:1" role="img" aria-label="1 星 了解"></span><b>1</b> 了解。鼠标悬停星条看精确档位；先吃透 4★ 以上，3★ 常考，2★ 以下先略过。「子章节精学」里每个子章节同样按星标重要程度（不高于所属主题的 PPT 星）。</p></details>
-<details class="tocd"><summary>本页目录 <i>14 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 密码学基础</a><a href="#c2">3 访问控制模型</a><a href="#c3">4 网络安全设备</a><a href="#c4">5 安全等级保护</a><a href="#sP">6 课件精讲（PPT）</a><a href="#sU">7 子章节精学</a><a href="#sM">8 记忆口诀</a><a href="#sQ">9 真题演练</a><a href="#sD">10 真题分布</a><a href="#sF">11 记忆卡片</a><a href="#sC">12 自测清单</a><a href="#sV">13 配套视频</a><a href="#sO">14 关联知识库</a></div></details>
-<div class="kwrow"><span class="kw">对称加密</span><span class="kw">非对称加密</span><span class="kw">RSA</span><span class="kw">AES</span><span class="kw">DES</span><span class="kw">哈希</span><span class="kw">数字签名</span><span class="kw">数字证书</span><span class="kw">PKI</span><span class="kw">密钥管理</span><span class="kw">DAC</span><span class="kw">MAC</span><span class="kw">RBAC</span><span class="kw">ABAC</span><span class="kw">防火墙</span><span class="kw">IDS</span><span class="kw">IPS</span><span class="kw">WAF</span><span class="kw">堡垒机</span><span class="kw">网闸</span><span class="kw">VPN</span><span class="kw">等保2.0</span><span class="kw">定级流程</span></div>
+<details class="tocd"><summary>本页目录 <i>11 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 密码学基础</a><a href="#sP">3 课件精讲（PPT）</a><a href="#sU">4 子章节精学</a><a href="#sM">5 记忆口诀</a><a href="#sQ">6 真题演练</a><a href="#sD">7 真题分布</a><a href="#sF">8 记忆卡片</a><a href="#sC">9 自测清单</a><a href="#sV">10 配套视频</a><a href="#sO">11 关联知识库</a></div></details>
+<div class="kwrow"><span class="kw">对称加密</span><span class="kw">非对称加密</span><span class="kw">RSA</span><span class="kw">AES</span><span class="kw">DES</span><span class="kw">3DES</span><span class="kw">哈希</span><span class="kw">摘要</span><span class="kw">数字签名</span><span class="kw">数字证书</span><span class="kw">PKI</span><span class="kw">CA</span><span class="kw">RA</span><span class="kw">密钥管理</span><span class="kw">RSA</span><span class="kw">ECC</span><span class="kw">流密码</span><span class="kw">分组密码</span></div>
 </div>
 
 <section id="s1">
 <h2><span class="no">1</span>本页考点地图</h2>
 <p class="sub">左边是本页主线，右边是每个考点的抓手；点下方卡片名可直达该节。</p>
-<div class="card figure"><svg class="dg" viewBox="0 0 1000 559" role="img" aria-label="本页考点地图">
+<div class="card figure"><svg class="dg" viewBox="0 0 1000 426" role="img" aria-label="本页考点地图">
 <defs><marker id="mE" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 L7 4 L1 7 z" style="fill:var(--accent)"/></marker></defs>
-<rect x="14" y="246.5" width="190" height="66" rx="14" class="bx-a"/>
-<text x="109" y="274.5" text-anchor="middle" class="t-c" style="font-size:14px">信息安全四块：密码 → 权</text>
-<text x="109" y="294.5" text-anchor="middle" class="t-c" style="font-size:14px">限 → 设备 → 等保</text>
-<path d="M204 279.5 H224 V72.0 H240" class="ln-a" marker-end="url(#mE)"/>
-<rect x="244" y="12" width="742" height="120" rx="12" class="bx"/>
-<text x="260" y="36" class="t-c" style="font-size:14.5px">密码学：对称、非对称、摘要、签名、证书</text>
-<text x="262" y="60" class="t" style="font-size:12.8px">· 对称：同一把密钥，AES / DES 快，适合加密大量数据；密钥分发难</text>
-<text x="262" y="79" class="t" style="font-size:12.8px">· 非对称：一对密钥，RSA / ECC 慢，适合密钥交换与签名</text>
-<text x="262" y="98" class="t" style="font-size:12.8px">· 签名：发送方私钥签摘要、接收方公钥验签 → 完整性 + 不可否认（不保证机密）</text>
-<text x="262" y="117" class="t" style="font-size:12.8px">· PKI：CA、RA、证书库、CRL / OCSP；密钥管理：生成 → 分发 → 存储 → 更新 → 销毁</text>
-<path d="M204 279.5 H224 V204.0 H240" class="ln-a" marker-end="url(#mE)"/>
-<rect x="244" y="144" width="742" height="120" rx="12" class="bx"/>
-<text x="260" y="168" class="t-c" style="font-size:14.5px">访问控制：四种模型</text>
-<text x="262" y="192" class="t" style="font-size:12.8px">· DAC：资源所有者决定（ACL）</text>
-<text x="262" y="211" class="t" style="font-size:12.8px">· MAC：安全标签强制（BLP / Biba 是它的规则实现）</text>
-<text x="262" y="230" class="t" style="font-size:12.8px">· RBAC：角色（最小权限、职责分离、角色继承）</text>
-<text x="262" y="249" class="t" style="font-size:12.8px">· ABAC：属性 + 策略（主体 / 资源 / 操作 / 环境）</text>
-<path d="M204 279.5 H224 V345.5 H240" class="ln-a" marker-end="url(#mE)"/>
-<rect x="244" y="276" width="742" height="139" rx="12" class="bx"/>
-<text x="260" y="300" class="t-c" style="font-size:14.5px">安全设备六件套</text>
-<text x="262" y="324" class="t" style="font-size:12.8px">· 防火墙：五元组过滤，串接在边界</text>
-<text x="262" y="343" class="t" style="font-size:12.8px">· IDS：旁路镜像，只告警；IPS：串接，可阻断</text>
-<text x="262" y="362" class="t" style="font-size:12.8px">· WAF：HTTP 内容，防 SQL 注入 / XSS</text>
-<text x="262" y="381" class="t" style="font-size:12.8px">· 堡垒机：运维唯一入口（4A，录屏审计）；网闸：物理隔离摆渡</text>
-<text x="262" y="400" class="t" style="font-size:12.8px">· VPN：IPSec（网络层、站点互联）vs SSL（应用层、移动办公）</text>
-<path d="M204 279.5 H224 V487.0 H240" class="ln-a" marker-end="url(#mE)"/>
-<rect x="244" y="427" width="742" height="120" rx="12" class="bx"/>
-<text x="260" y="451" class="t-c" style="font-size:14.5px">等级保护 2.0：五级 + 五步</text>
-<text x="262" y="475" class="t" style="font-size:12.8px">· 一级自主保护 → 二级系统审计 → 三级安全标记 → 四级结构化 → 五级访问验证</text>
-<text x="262" y="494" class="t" style="font-size:12.8px">· 定级 → 备案 → 建设整改 → 等级测评 → 监督检查</text>
-<text x="262" y="513" class="t" style="font-size:12.8px">· 技术五方面：物理、通信网络、区域边界、计算环境、管理中心</text>
-<text x="262" y="532" class="t" style="font-size:12.8px">· 管理五方面：制度、机构、人员、建设、运维</text>
+<rect x="14" y="170.0" width="190" height="86" rx="14" class="bx-a"/>
+<text x="109" y="198.0" text-anchor="middle" class="t-c" style="font-size:14px">密码学三件事：加密（机密</text>
+<text x="109" y="218.0" text-anchor="middle" class="t-c" style="font-size:14px">）+ 摘要（完整）+ 签名</text>
+<text x="109" y="238.0" text-anchor="middle" class="t-c" style="font-size:14px">（不可否认）</text>
+<path d="M204 213.0 H224 V62.5 H240" class="ln-a" marker-end="url(#mE)"/>
+<rect x="244" y="12" width="742" height="101" rx="12" class="bx"/>
+<text x="260" y="36" class="t-c" style="font-size:14.5px">对称 vs 非对称</text>
+<text x="262" y="60" class="t" style="font-size:12.8px">· 对称：同一把密钥，AES / DES / 3DES，快，适合加密大量数据；密钥分发难</text>
+<text x="262" y="79" class="t" style="font-size:12.8px">· 非对称：公钥加密、私钥解密（RSA / ECC），慢，适合密钥交换与签名</text>
+<text x="262" y="98" class="t" style="font-size:12.8px">· 流密码按位加密、分组密码按块加密（DES / AES）</text>
+<path d="M204 213.0 H224 V175.5 H240" class="ln-a" marker-end="url(#mE)"/>
+<rect x="244" y="125" width="742" height="101" rx="12" class="bx"/>
+<text x="260" y="149" class="t-c" style="font-size:14.5px">摘要与签名</text>
+<text x="262" y="173" class="t" style="font-size:12.8px">· 摘要：Hash 把任意数据压成定长指纹，单向、抗碰撞（MD5 / SHA）</text>
+<text x="262" y="192" class="t" style="font-size:12.8px">· 签名四步：原文 Hash → 发送方私钥签摘要 → 原文 + 签名 → 接收方公钥验签</text>
+<text x="262" y="211" class="t" style="font-size:12.8px">· 签名保完整性 + 不可否认，不保机密；既签名又加密时先签名后加密</text>
+<path d="M204 213.0 H224 V279.0 H240" class="ln-a" marker-end="url(#mE)"/>
+<rect x="244" y="238" width="742" height="82" rx="12" class="bx"/>
+<text x="260" y="262" class="t-c" style="font-size:14.5px">证书与 PKI</text>
+<text x="262" y="286" class="t" style="font-size:12.8px">· 数字证书绑定「公钥 ↔ 身份」，由 CA 签名；验证证书靠 CA 的签名</text>
+<text x="262" y="305" class="t" style="font-size:12.8px">· PKI：CA 认证中心、RA 注册审批机构（不签发证书）、证书库、CRL / OCSP、密钥备份恢复</text>
+<path d="M204 213.0 H224 V373.0 H240" class="ln-a" marker-end="url(#mE)"/>
+<rect x="244" y="332" width="742" height="82" rx="12" class="bx"/>
+<text x="260" y="356" class="t-c" style="font-size:14.5px">密钥管理五环节</text>
+<text x="262" y="380" class="t" style="font-size:12.8px">· 生成 → 分发 → 存储 → 更新（轮换）→ 销毁</text>
+<text x="262" y="399" class="t" style="font-size:12.8px">· 密钥不能与应用代码同库存放，用 KMS / HSM 管理</text>
 </svg></div>
-<div class="cardnav"><a href="#c1">密码学基础</a><a href="#c2">访问控制模型</a><a href="#c3">网络安全设备</a><a href="#c4">安全等级保护</a></div>
-<div class="callout"><p><b>最容易记混的三组：</b>① 签名用私钥、验签用公钥（与加密方向相反）；既签名又加密时先签名后加密。② IDS 旁路只告警，IPS 串接可阻断。③ 等保是「定级 → 备案 → 整改 → 测评 → 监督」，测评在整改之后。</p></div>
+<div class="cardnav"><a href="#c1">密码学基础</a></div>
+<div class="callout"><p><b>最容易记混：</b>加密用对方的公钥、对方私钥解密；签名用自己的私钥、对方用你的公钥验签——方向相反。只看「保机密」想加密，只看「防篡改 / 不可否认」想签名。</b></p></div>
 </section>
 
 <section id="c1">
@@ -1678,78 +1672,8 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <ul><li><b>综合知识</b>：给场景问该用哪种算法（大量数据 → 对称；密钥交换/签名 → 非对称）；签名用谁的密钥</li><li><b>案例安全题</b>：「如何保证数据在传输中的机密性与完整性」→ 答「TLS 传输加密（对称+数字信封）+ 报文摘要/HMAC + 数字签名」三件套</li><li><b>论文</b>：安全类题目里作为「数据安全」支撑段，写清「加密 + 签名 + 密钥管理」三层</li></ul>
 </div></section>
 
-<section id="c2">
-<h2><span class="no">3</span><span class="ht">访问控制模型</span><span class="stars" style="--v:3" role="img" aria-label="本卡重要程度 3.0 / 5 · 常考" title="本卡重要程度 3.0 / 5 · 常考"></span></h2>
-<div class="md">
-<p class="sec-lead"><b>访问控制回答一个问题：「谁，在什么条件下，能对什么资源做什么」。四种经典模型是四种不同的授权粒度：DAC 看所有者、MAC 看标签、RBAC 看角色、ABAC 看属性。</b></p>
-<div class="callout"><p><b>为什么是这样：</b></p><p>因为组织规模决定了「谁有权决定授权」这件事该由谁做。小系统里资源所有者最清楚该给谁权限（DAC）；军队、涉密场景里个人判断不可靠，必须由系统按密级强制（MAC）；企业里人走岗变太频繁，逐个授权管不过来，于是把权限挂到角色上（RBAC）；到了细粒度、动态条件（时间、地点、设备、风险）的场景，角色也表达不了，就转向属性与策略（ABAC）。<b>演进逻辑是「授权依据从「人」逐步抽象到「属性」」。</b></p></div>
-<h3 id="c2-1">四种模型对比（必背）<span class="stars" style="--v:3" role="img" aria-label="本小节重要程度 3.0 / 5 · 常考" title="本小节重要程度 3.0 / 5 · 常考"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>模型</th><th>授权依据</th><th>谁决定</th><th>优点</th><th>缺点</th><th>典型场景</th></tr></thead><tbody><tr><td><b>DAC</b> 自主访问控制</td><td><b>资源所有者</b>的意愿（ACL）</td><td>用户自己</td><td>灵活、贴近业务</td><td>权限扩散、难审计</td><td>文件系统、共享文件夹</td></tr><tr><td><b>MAC</b> 强制访问控制</td><td><b>安全标签</b>（密级 + 类别）</td><td><b>系统</b>，用户不可改</td><td>强隔离、防越权</td><td>管理成本高、不灵活</td><td>涉密系统、军网</td></tr><tr><td><b>RBAC</b> 基于角色</td><td><b>角色</b>（用户→角色→权限）</td><td>管理员</td><td>易维护、支持最小权限与职责分离</td><td>角色爆炸、难覆盖动态条件</td><td>企业 ERP、后台系统</td></tr><tr><td><b>ABAC</b> 基于属性</td><td><b>主体/资源/环境属性 + 策略</b></td><td>策略引擎</td><td>最细粒度、可动态</td><td>策略复杂、性能开销</td><td>云平台、零信任</td></tr></tbody></table></div>
-<div class="callout"><p>一句话记忆：<b>DAC 靠「主人说了算」，MAC 靠「标签说了算」，RBAC 靠「岗位说了算」，ABAC 靠「条件说了算」。</b></p></div>
-<h3 id="c2-2">RBAC 的三个关键概念（案例常考）<span class="stars" style="--v:3" role="img" aria-label="本小节重要程度 3.0 / 5 · 常考" title="本小节重要程度 3.0 / 5 · 常考"></span></h3>
-<ul><li><b>最小权限</b>：角色只给完成工作必需的权限</li><li><b>职责分离（SoD）</b>：互斥的角色不能给同一个人（如「制单」与「审核」）</li><li><b>角色继承</b>：高级角色继承低级角色权限（RBAC1 层次、RBAC2 约束、RBAC3 合一）</li></ul>
-<h3 id="c2-3">ABAC 的四个属性维度<span class="stars" style="--v:2" role="img" aria-label="本小节重要程度 2.0 / 5 · 熟悉" title="本小节重要程度 2.0 / 5 · 熟悉"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>维度</th><th>例子</th></tr></thead><tbody><tr><td><b>主体属性</b></td><td>部门、职级、岗位、安全等级</td></tr><tr><td><b>资源属性</b></td><td>密级、归属部门、类型</td></tr><tr><td><b>操作属性</b></td><td>读/写/删/审批</td></tr><tr><td><b>环境属性</b></td><td>时间、IP 段、设备、地理位置、风险评分</td></tr></tbody></table></div>
-<div class="callout"><p>零信任的落地就是 ABAC：<b>「不信任网络位置，每次请求都按属性判一次」</b>。这句话能同时应付「访问控制」和「零信任」两个考点。</p></div>
-<h3 id="c2-4">其他模型（知道名字即可）<span class="stars" style="--v:1.5" role="img" aria-label="本小节重要程度 1.5 / 5 · 略看" title="本小节重要程度 1.5 / 5 · 略看"></span></h3>
-<ul><li><b>TBAC</b>（基于任务）：权限随任务流程动态授予，任务结束即回收</li><li><b>UCON</b>（使用控制）：把「义务」「条件」一起纳入，支持持续授权</li><li><b>Chinese Wall</b>（利益冲突）：一旦接触某客户数据，同类竞争对手的数据就锁死（咨询、投行）</li></ul>
-<h3 id="c2-5">对比 / 易混<span class="stars" style="--v:2" role="img" aria-label="本小节重要程度 2.0 / 5 · 熟悉" title="本小节重要程度 2.0 / 5 · 熟悉"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>容易混</th><th>区别</th></tr></thead><tbody><tr><td>DAC vs MAC</td><td>所有者可否自行转授权；MAC 由系统按标签强制，用户无权改</td></tr><tr><td>MAC vs BLP/Biba</td><td>BLP/Biba 是 MAC 的<b>具体规则实现</b>（读写下/上规则），MAC 是模型类别</td></tr><tr><td>RBAC vs ABAC</td><td>角色是<b>静态集合</b>，属性是<b>运行时计算</b>；ABAC 能表达「同一角色但不同时间不同权限」</td></tr><tr><td>认证 vs 授权</td><td>认证答「你是谁」，授权答「你能做什么」，<b>顺序不可颠倒</b></td></tr></tbody></table></div>
-<h3 id="c2-6">真题怎么考</h3>
-<ul><li><b>综合知识</b>：给一段描述判断属于哪种模型（「由资源所有者设置」→ DAC；「按密级强制」→ MAC；「按岗位」→ RBAC；「按时间地点」→ ABAC）</li><li><b>案例安全题</b>：「该系统的权限管理应如何设计」→ 答「RBAC 为主（角色+最小权限+职责分离），动态条件用 ABAC 补充，敏感操作加 MAC 或双人复核」</li><li><b>论文</b>：安全架构类题目可写「授权模型选型理由」</li></ul>
-</div></section>
-
-<section id="c3">
-<h2><span class="no">4</span><span class="ht">网络安全设备</span><span class="stars" style="--v:2.5" role="img" aria-label="本卡重要程度 2.5 / 5 · 次常考" title="本卡重要程度 2.5 / 5 · 次常考"></span></h2>
-<div class="md">
-<p class="sec-lead"><b>安全设备按「它看哪一层、它站在哪」分类：看 IP/端口的站边界（防火墙）、看内容的站应用层（WAF）、只看不动的旁路（IDS）、既看又断的串接（IPS）、管人的进内网（堡垒机）。</b></p>
-<div class="callout"><p><b>为什么是这样：</b></p><p>因为攻击发生在不同层次，防护必须在对应层次拦截：网络层的扫描与端口攻击靠防火墙，HTTP 层的注入与 XSS 靠 WAF，而「发现异常」与「阻断异常」是两个动作——检测要全流量但怕误杀（旁路），阻断要能掐断但怕误判（串接）。所以<b>IDS 和 IPS 的分工不是产品差异，是「敢不敢自动阻断」的风险取舍</b>。</p></div>
-<h3 id="c3-1">六类设备对照（必背）<span class="stars" style="--v:2.5" role="img" aria-label="本小节重要程度 2.5 / 5 · 次常考" title="本小节重要程度 2.5 / 5 · 次常考"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>设备</th><th>工作层次</th><th>部署方式</th><th>主要作用</th><th>一句话</th></tr></thead><tbody><tr><td><b>防火墙</b></td><td>网络层/传输层</td><td><b>串接</b>在边界</td><td>按五元组（源/目的 IP、端口、协议）放行或拒绝</td><td>「谁能进」</td></tr><tr><td><b>IDS</b></td><td>全流量分析</td><td><b>旁路</b>（镜像口）</td><td>检测入侵并<b>告警</b>，不阻断</td><td>「发现了但不动手」</td></tr><tr><td><b>IPS</b></td><td>全流量分析</td><td><b>串接</b></td><td>检测并<b>主动阻断</b></td><td>「发现就掐断」</td></tr><tr><td><b>WAF</b></td><td><b>应用层（HTTP）</b></td><td>串接（反向代理模式）</td><td>防 SQL 注入、XSS、CC 攻击、爬虫</td><td>「专管 Web」</td></tr><tr><td><b>堡垒机</b></td><td>运维通道</td><td>串接（运维唯一入口）</td><td>运维<b>认证、授权、录屏审计</b>（4A）</td><td>「运维必须过它」</td></tr><tr><td><b>网闸</b></td><td>物理隔离</td><td>串接（单向/双向摆渡）</td><td>两个网络<b>无物理连通</b>下做数据交换</td><td>「物理隔断」</td></tr></tbody></table></div>
-<div class="callout"><p>记忆钩子：<b>防火墙看门牌，WAF 看行李，IDS 装摄像头，IPS 装带闸机的摄像头，堡垒机是保安室，网闸是两道墙之间的传递窗。</b></p></div>
-<h3 id="c3-2">部署位置（案例画图题必备）<span class="stars" style="--v:2.5" role="img" aria-label="本小节重要程度 2.5 / 5 · 次常考" title="本小节重要程度 2.5 / 5 · 次常考"></span></h3>
-<pre class="ascii">互联网 → 路由器 → 防火墙 → DMZ（WAF + 对外 Web/邮件服务器）
-                    ↓
-              IPS → 内网核心交换机 → 核心业务区
-                    ↓
-              堡垒机（运维入口）→ 服务器区</pre>
-<p>三条铁律：</p>
-<ol><li><b>对外服务必须放 DMZ</b>，禁止从互联网直连内网核心区</li><li><b>运维必须经堡垒机</b>，禁止直连服务器（不留跳板机就等于没审计）</li><li><b>管理流量与业务流量分离</b>（带外管理网）</li></ol>
-<h3 id="c3-3">VPN 两种（易混）<span class="stars" style="--v:2" role="img" aria-label="本小节重要程度 2.0 / 5 · 熟悉" title="本小节重要程度 2.0 / 5 · 熟悉"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th></th><th>IPSec VPN</th><th>SSL VPN</th></tr></thead><tbody><tr><td>层次</td><td><b>网络层</b></td><td><b>应用层（TLS）</b></td></tr><tr><td>模式</td><td>传输模式（只加密载荷）、<b>隧道模式</b>（整个 IP 包封装）</td><td>浏览器即可接入</td></tr><tr><td>客户端</td><td>需装客户端/网关</td><td><b>无需客户端</b></td></tr><tr><td>场景</td><td><b>站点到站点</b>（分支互联）</td><td><b>移动办公</b>（个人接入）</td></tr></tbody></table></div>
-<h3 id="c3-4">其他常见设备（知道就行）<span class="stars" style="--v:1.5" role="img" aria-label="本小节重要程度 1.5 / 5 · 略看" title="本小节重要程度 1.5 / 5 · 略看"></span></h3>
-<ul><li><b>漏洞扫描器</b>：主动扫描已知漏洞，定期跑，不防实时攻击</li><li><b>蜜罐</b>：诱饵系统，记录攻击手法</li><li><b>抗 DDoS</b>：流量清洗（本地设备或云清洗）</li><li><b>UTM / NGFW</b>：多功能合一（防火墙+IPS+AV+URL 过滤）</li><li><b>DLP</b>：数据防泄漏（识别敏感数据外发）</li><li><b>CASB</b>：云访问安全代理（管 SaaS 使用）</li></ul>
-<h3 id="c3-5">对比 / 易混<span class="stars" style="--v:2" role="img" aria-label="本小节重要程度 2.0 / 5 · 熟悉" title="本小节重要程度 2.0 / 5 · 熟悉"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>容易混</th><th>区别</th></tr></thead><tbody><tr><td>IDS vs IPS</td><td>旁路告警 vs 串接阻断；IDS 不影响业务但也不防护</td></tr><tr><td>防火墙 vs WAF</td><td>五元组 vs HTTP 内容；防火墙挡不住 SQL 注入</td></tr><tr><td>防火墙 vs 网闸</td><td>逻辑隔离（可路由） vs 物理隔离（不可路由）</td></tr><tr><td>堡垒机 vs VPN</td><td>VPN 解决「怎么连进来」，堡垒机解决「进来后干了什么」</td></tr><tr><td>IPSec vs SSL VPN</td><td>站点互联 vs 个人接入</td></tr></tbody></table></div>
-<h3 id="c3-6">真题怎么考</h3>
-<ul><li><b>综合知识</b>：给功能描述选设备（「旁路检测并告警」→ IDS）</li><li><b>案例安全题</b>：「该系统的网络边界如何防护」→ 按「边界防火墙 + DMZ + WAF + IPS + 堡垒机 + 日志审计」六件套答，并说明各自位置</li><li><b>论文</b>：安全架构类题目里作为「边界防护」支撑段</li></ul>
-</div></section>
-
-<section id="c4">
-<h2><span class="no">5</span><span class="ht">安全等级保护</span><span class="stars" style="--v:2.5" role="img" aria-label="本卡重要程度 2.5 / 5 · 次常考" title="本卡重要程度 2.5 / 5 · 次常考"></span></h2>
-<div class="md">
-<p class="sec-lead"><b>等级保护是按「系统被破坏后害到谁、害多深」把系统分成五级，每级配一套强制要求的合规制度。核心不是技术，是分级 + 定级 + 按级建设整改。</b></p>
-<div class="callout"><p><b>为什么是这样：</b></p><p>因为安全投入必须有依据——不能所有系统都按最高标准建（成本承受不了），也不能都按最低（关键系统出不起事）。分级的判据只有两个变量：<b>受侵害的客体</b>（害到公民/组织、社会秩序/公共利益、国家安全）和<b>侵害程度</b>（一般、严重、特别严重）。这两个变量一交叉，级别就定了。所以定级题的答案永远是「先看客体、再看程度」。</p></div>
-<h3 id="c4-1">等保 2.0 的五个等级（必背）<span class="stars" style="--v:2.5" role="img" aria-label="本小节重要程度 2.5 / 5 · 次常考" title="本小节重要程度 2.5 / 5 · 次常考"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>级别</th><th>名称</th><th>定级依据</th><th>监管强度</th></tr></thead><tbody><tr><td><b>一级</b></td><td>用户自主保护级</td><td>害到公民/法人权益，<b>一般</b>损害</td><td>自主保护，不强制测评</td></tr><tr><td><b>二级</b></td><td>系统审计保护级</td><td>害到公民/法人权益，<b>严重</b>损害；或社会秩序，一般损害</td><td><b>备案 + 测评</b>（多数企业系统在这级）</td></tr><tr><td><b>三级</b></td><td>安全标记保护级</td><td>害到<b>社会秩序/公共利益</b>，严重损害</td><td>备案 + <b>每年测评</b> + 强监管</td></tr><tr><td><b>四级</b></td><td>结构化保护级</td><td>害到社会秩序，<b>特别严重</b>；或<b>国家安全</b>，一般损害</td><td>强制监管、更严的技术要求</td></tr><tr><td><b>五级</b></td><td>访问验证保护级</td><td>害到<b>国家安全</b>，严重/特别严重损害</td><td><b>专控</b>，个案管理</td></tr></tbody></table></div>
-<div class="callout"><p>记忆钩子：<b>「自主 → 审计 → 标记 → 结构化 → 访问验证」</b>，五级。三级是绝大多数政府与企业核心系统的落点。</p></div>
-<h3 id="c4-2">定级流程（五步，顺序必背）<span class="stars" style="--v:2.5" role="img" aria-label="本小节重要程度 2.5 / 5 · 次常考" title="本小节重要程度 2.5 / 5 · 次常考"></span></h3>
-<p><b>① 定级 → ② 备案 → ③ 建设整改 → ④ 等级测评 → ⑤ 监督检查</b></p>
-<div class="callout"><p>常见错答：把「测评」放在「建设整改」前面。正确逻辑是<b>先按级别整改到位，再测评验证</b>；测评不合格就回去继续整改，形成循环。</p></div>
-<h3 id="c4-3">技术要求与管理制度（二级以上都要覆盖）<span class="stars" style="--v:2" role="img" aria-label="本小节重要程度 2.0 / 5 · 熟悉" title="本小节重要程度 2.0 / 5 · 熟悉"></span></h3>
-<p><b>技术层面五个方面</b>：安全物理环境、安全通信网络、安全区域边界、安全计算环境、安全管理中心。 <b>管理层面五个方面</b>：安全管理制度、安全管理机构、安全管理人员、安全建设管理、安全运维管理。</p>
-<div class="callout"><p>这个「五分法」是等保 2.0 的骨架，案例题问「等保三级要做哪些工作」，按这十项答即可。</p></div>
-<h3 id="c4-4">与分级保护的区别（易混）<span class="stars" style="--v:2" role="img" aria-label="本小节重要程度 2.0 / 5 · 熟悉" title="本小节重要程度 2.0 / 5 · 熟悉"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th></th><th>等级保护</th><th>涉密分级保护</th></tr></thead><tbody><tr><td>对象</td><td>非涉密系统</td><td><b>涉密</b>系统</td></tr><tr><td>主管</td><td>公安/网信</td><td>保密局</td></tr><tr><td>级别</td><td>五级</td><td><b>秘密 / 机密 / 绝密</b> 三级</td></tr></tbody></table></div>
-<div class="callout"><p>一句话：<b>涉密的走分级保护（保密局），非涉密的走等级保护（公安）</b>，别写混。</p></div>
-<h3 id="c4-5">对比 / 易混<span class="stars" style="--v:2" role="img" aria-label="本小节重要程度 2.0 / 5 · 熟悉" title="本小节重要程度 2.0 / 5 · 熟悉"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>容易混</th><th>区别</th></tr></thead><tbody><tr><td>等保 vs 分级保护</td><td>非涉密 vs 涉密，两套体系两个主管</td></tr><tr><td>定级 vs 测评</td><td>定级是「判几级」，测评是「验是否达标」</td></tr><tr><td>三级 vs 四级</td><td>三级害社会秩序（严重），四级害国家安全或社会秩序特别严重</td></tr><tr><td>等保 vs ISO 27001</td><td>等保是<b>国家强制</b>底线，27001 是<b>自愿认证</b>的体系标准</td></tr></tbody></table></div>
-<h3 id="c4-6">真题怎么考</h3>
-<ul><li><b>综合知识</b>：五级名称与顺序、定级要素、流程排序</li><li><b>案例</b>：问「该系统应定几级、依据是什么」→ 按「客体 + 程度」两句话给结论，再补「三级需每年测评」</li><li><b>论文</b>：作为项目合规背景的一句话（「系统按等保三级建设并通过测评」），很加分</li></ul>
-</div></section>
-
 <section id="sP">
-<h2><span class="no">6</span>课件精讲：希赛 PPT 这一章怎么讲</h2>
+<h2><span class="no">3</span>课件精讲：希赛 PPT 这一章怎么讲</h2>
 <p class="sub">对照希赛《精讲课件》逐页整理：保留原知识卡里的重要内容，下面补上课件强调的口径、数字、例题与答题话术。带「PPT 例题」的是课件原题。</p>
 <div class="md">
 <h4>一、课件主线：第 10 章「信息安全技术基础知识」<span class="stars" style="--v:2" role="img" aria-label="本块重要程度 2.0 / 5 · 熟悉" title="本块重要程度 2.0 / 5 · 熟悉"></span></h4>
@@ -1759,16 +1683,15 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <div class="callout"><p>PPT 课堂例题：① 一个密码系统由明文、密文、加密算法、解密算法、密钥五部分组成，其安全性由（）决定 → <b>密钥</b>。② 利用公开密钥算法加密数据时 → <b>发送方用公开密钥加密，接收方用私有密钥解密</b>。③ 总部与分部传输<b>大量数据</b>、兼顾安全与效率，最合适的加密算法 → <b>RC-5（对称）</b>。</p></div>
 <h4>三、密钥管理、PKI 与数字签名<span class="stars" style="--v:2.5" role="img" aria-label="本块重要程度 2.5 / 5 · 次常考" title="本块重要程度 2.5 / 5 · 次常考"></span></h4>
 <ul><li><b>PKI 公钥基础设施</b>：<b>CA 认证中心</b>（签发证书）、<b>RA 注册审批机构</b>（认证注册信息合法性、批准或拒绝申请，<b>不签发证书</b>）、证书受理点、<b>KMC 密钥管理中心</b>。</li><li><b>数字证书包含</b>：版本信息、唯一序列号、签名算法、发行机构名称（X.500）、有效期（UTC，1950–2049）、所有人名称、<b>所有人的公开密钥</b>、发行者对证书的签名。验证证书真伪靠 <b>CA 的签名</b>。</li><li><b>信息摘要</b>：单向散列函数（<b>不可逆</b>）、固定长度散列值，用于确保<b>完整性</b>（防篡改）；MD5 散列值 128 位、SHA 160 位（SHA 密钥长度较长，安全性高于 MD5）。</li><li><b>数字签名的过程（PPT 图）</b>：发送方先对报文生成<b>信息摘要</b>，再用 <b>A 的私钥</b>对摘要签名；接收方用 <b>A 的公钥</b>验证签名并比对摘要。总结：<b>生成摘要 = 防篡改；对摘要加密（签名）= 防抵赖</b>。</li><li>大附件（2GB）安全邮件系统的经典组合：<b>对称加密传正文（随机密钥 K）+ 非对称加密传密钥 + 信息摘要 + 数字签名</b>，缺一不可。</li></ul>
-<h4>四、访问控制与等级保护<span class="stars" style="--v:2.5" role="img" aria-label="本块重要程度 2.5 / 5 · 次常考" title="本块重要程度 2.5 / 5 · 次常考"></span></h4>
-<ul><li><b>访问控制的目标</b>：① 防止非法用户进入系统；② 阻止合法用户对系统资源的非法使用（越权访问）。<b>三要素</b>：主体 S、客体 O、控制策略 KS。</li><li><b>实现技术（互转关系）</b>：访问控制矩阵 ACM → 按<b>列</b>分解为<b>访问控制列表 ACL</b>、按<b>行</b>分解为<b>能力表</b>；<b>授权关系表</b>对应矩阵中每一个非空元素（安全数据库常用）。</li><li><b>等级保护（GB 17859-1999）五级</b>：用户自主保护级 → 系统审计保护级 → 安全标记保护级 → 结构化保护级 → 访问验证保护级；破坏后果逐级从「公民法人权益损害」→「社会秩序和公共利益严重损害」→「国家安全特别严重损害」。</li><li><b>PPT 课堂例题</b>：① 保证信息不泄露给未授权用户、实体或过程的是（）→ <b>机密性</b>；保证对信息传播及内容具有控制能力的是（）→ <b>可控性</b>。② 军用不对外公开的信息系统，安全等级至少属于（）→ <b>三级及三级以上</b>。</li></ul>
-<div class="callout"><p>与安全设备（防火墙 / IDS / IPS / VPN / 网闸）及 BLP、Biba、WPDRRC 等模型配套的内容见下一页 S11《安全架构》。</p></div>
+<h4>四、PPT 课堂例题（信息安全 5 要素）<span class="stars" style="--v:1.5" role="img" aria-label="本块重要程度 1.5 / 5 · 略看" title="本块重要程度 1.5 / 5 · 略看"></span></h4>
+<ul><li>保证信息不泄露给未授权用户、实体或过程的是（）→ <b>机密性</b>；保证对信息传播及内容具有控制能力的是（）→ <b>可控性</b>。</li></ul>
 </div>
 </section>
 
 <section id="sU">
-<h2><span class="no">7</span>子章节精学：知识点 · 考点 · 举例 · 口诀 · 宫殿</h2>
-<p class="sub">把本页正文与课件精讲重新拆成 <b>6 个</b>子章节（过细、过简单的条目按关联性合并），每个子章节配上 <b>星级</b> + <b>知识点 / 考点 / 举例 / 口诀 / 宫殿</b> 五样东西。本页记忆宫殿：<b>保密局大楼</b>——一楼密码机（对称 / 非对称）→ 二楼公证处（摘要 / 签名 / 证书 / PKI）→ 三楼钥匙柜（密钥管理）→ 四楼门禁厅（访问控制四模型）→ 五楼值班室（六类安全设备 + VPN）→ 顶楼五级台阶（等保）。</p>
-<div class="ujump"><a href="#u1"><span class="un">1</span>对称 vs 非对称加密<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="#u2"><span class="un">2</span>摘要、数字签名、数字证书与 PKI<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="#u3"><span class="un">3</span>密钥管理五环节<span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span></a><a href="#u4"><span class="un">4</span>访问控制四模型 + RBAC / ABAC<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="#u5"><span class="un">5</span>六类安全设备、部署位置与 VPN<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a><a href="#u6"><span class="un">6</span>等保 2.0 五级、定级流程、分级保护<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a></div>
+<h2><span class="no">4</span>子章节精学：知识点 · 考点 · 举例 · 口诀 · 宫殿</h2>
+<p class="sub">把本页正文与课件精讲重新拆成 <b>3 个</b>子章节（过细、过简单的条目按关联性合并），每个子章节配上 <b>星级</b> + <b>知识点 / 考点 / 举例 / 口诀 / 宫殿</b> 五样东西。本页记忆宫殿：<b>保密局大楼·密码室</b>——一楼密码机（对称 / 非对称）→ 二楼公证处（摘要 / 签名 / 证书 / PKI）→ 密钥管理五环节。</p>
+<div class="ujump"><a href="#u1"><span class="un">1</span>对称 vs 非对称加密<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="#u2"><span class="un">2</span>摘要、数字签名、数字证书与 PKI<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="#u3"><span class="un">3</span>密钥管理五环节<span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span></a></div>
 <div class="ugrid">
 <article class="ucard">
 <h3 id="u1"><span class="un">1</span> <span class="ut">对称 vs 非对称加密</span><span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span><a class="usrc" href="#c1-1">正文 c1-1 ↑</a></h3>
@@ -1800,132 +1723,91 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <div class="ub ub-pl"><span class="uk">宫殿</span><div class="uv">【三楼钥匙柜】五个抽屉按顺序贴：产生、存储、分发、使用、销毁；柜顶贴一张「不硬编码、定期换」的告示。</div></div>
 </div>
 </article>
-<article class="ucard">
-<h3 id="u4"><span class="un">4</span> <span class="ut">访问控制四模型 + RBAC / ABAC</span><span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span><a class="usrc" href="#c2-1">正文 c2-1 ↑</a></h3>
-<div class="ug">
-<div class="ub ub-kp"><span class="uk">知识点</span><div class="uv"><b>DAC 自主</b>（所有者决定授权）、<b>MAC 强制</b>（按安全标签 / 密级，BLP / Biba 是代表）、<b>RBAC 角色</b>（用户 → 角色 → 权限，关注「最小权限、职责分离」）、<b>ABAC 属性</b>（主体 / 客体 / 环境 / 操作四类属性，按策略动态判定）。</div></div>
-<div class="ub ub-ex"><span class="uk">考点</span><div class="uv">必考「哪个模型按标签」「哪个模型通过角色授权」「ABAC 的四类属性」；案例问「如何做到细粒度权限」，答 RBAC + ABAC 组合。</div></div>
-<div class="ub ub-eg"><span class="uk">举例</span><div class="uv">DAC 像房门钥匙归房主，想给谁给谁；MAC 像涉密单位按「绝密 / 机密 / 秘密」贴标签，保安只认标签；RBAC 像公司按岗位发卡（财务卡只能进财务）；ABAC 像门口保安看多项条件：你是谁、带什么、几点来、要干什么。</div></div>
-<div class="ub ub-mn"><span class="uk">口诀</span><div class="uv">DAC 所有者、MAC 标签、RBAC 角色、ABAC 属性</div></div>
-<div class="ub ub-pl"><span class="uk">宫殿</span><div class="uv">【四楼门禁厅】四扇不同的门：第一扇挂房主钥匙（DAC）、第二扇贴红黄蓝密级标签（MAC）、第三扇门禁刷卡显示「角色：财务」（RBAC）、第四扇门口站个保安翻四本册子：主体、客体、环境、操作（ABAC）。</div></div>
-</div>
-</article>
-<article class="ucard">
-<h3 id="u5"><span class="un">5</span> <span class="ut">六类安全设备、部署位置与 VPN</span><span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span><a class="usrc" href="#c3-1">正文 c3-1 ↑</a></h3>
-<div class="ug">
-<div class="ub ub-kp"><span class="uk">知识点</span><div class="uv">常见设备：<b>防火墙</b>（五元组包过滤 / 状态检测 / 应用代理）、<b>IDS</b>（<b>旁路</b>部署、只告警不阻断）、<b>IPS</b>（<b>串接</b>、实时阻断）、<b>WAF</b>（看 HTTP / SQL 注入 / XSS）、<b>VPN</b>（加密隧道）、<b>堡垒机</b>（运维审计）、<b>网闸 / 防病毒网关</b>。<b>VPN 两种</b>：<b>IPSec VPN</b>（网络层、站点到站点）、<b>SSL VPN</b>（应用层 / 传输层、移动用户浏览器接入）。</div></div>
-<div class="ub ub-ex"><span class="uk">考点</span><div class="uv">必考「IDS 与 IPS 的区别（旁路 vs 串接）」「WAF 防什么」「SSL VPN 与 IPSec VPN 用在哪」；案例画部署图：边界防火墙 → DMZ → IDS 旁路镜像 → WAF 串联网站。</div></div>
-<div class="ub ub-eg"><span class="uk">举例</span><div class="uv">IDS 像路口摄像头：看到违章只能录像（告警）；IPS 像收费闸机：不合规直接拦下（阻断）；WAF 专门盯网站表单里的 SQL 注入；堡垒机是运维人员进机房的唯一打卡通道。</div></div>
-<div class="ub ub-mn"><span class="uk">口诀</span><div class="uv">IDS 旁路告警，IPS 串接阻断；防火墙五元组，WAF 看 HTTP；IPSec 站点到站点，SSL 给移动用户</div></div>
-<div class="ub ub-pl"><span class="uk">宫殿</span><div class="uv">【五楼值班室】一墙屏幕：摄像头（IDS，挂「旁路」）与闸机（IPS，挂「串接」）并排；网站大门前一个专门检查表单的 WAF 保安；后面一排围墙挂着五元组筛子（防火墙）；侧门一条加密隧道（VPN）分两个入口：IPSec 车行道、SSL 人行道。</div></div>
-</div>
-</article>
-<article class="ucard">
-<h3 id="u6"><span class="un">6</span> <span class="ut">等保 2.0 五级、定级流程、分级保护</span><span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span><a class="usrc" href="#c4-1">正文 c4-1 ↑</a></h3>
-<div class="ug">
-<div class="ub ub-kp"><span class="uk">知识点</span><div class="uv">五级：一级<b>用户自主保护</b>、二级<b>系统审计保护</b>、三级<b>安全标记保护</b>、四级<b>结构化保护</b>、五级<b>访问验证保护</b>。定级流程：<b>确定定级对象 → 初步确定等级 → 专家评审 → 主管部门核准 → 备案</b>。等保（分等级保护）面向非涉密，<b>分级保护</b>面向涉密系统。</div></div>
-<div class="ub ub-ex"><span class="uk">考点</span><div class="uv">选择题必考五个等级名称与顺序、定级流程排序、「等保 vs 分保谁管涉密」；案例问「系统上线前要做哪些合规」→ 等保定级备案 + 测评 + 整改。</div></div>
-<div class="ub ub-eg"><span class="uk">举例</span><div class="uv">五级像酒店星级：一星自助（自己管自己）、二星有监控录像（审计）、三星房间贴安全标签（标记）、四星结构化分隔（隔离保护）、五星前台层层验证身份（访问验证）。</div></div>
-<div class="ub ub-mn"><span class="uk">口诀</span><div class="uv">自主、审计、标记、结构化、访问验证；定级五步：对象、初定、评审、核准、备案</div></div>
-<div class="ub ub-pl"><span class="uk">宫殿</span><div class="uv">【顶楼五级台阶】从下往上刻：自主、审计、标记、结构化、访问验证；台阶尽头的登记台贴着五步流程：对象、初定、评审、核准、备案；台旁两块牌子：等保管非涉密、分保管涉密。</div></div>
-</div>
-</article>
 </div>
 </section>
 
 <section id="sM">
-<h2><span class="no">8</span>记忆口诀（5 条）</h2>
+<h2><span class="no">5</span>记忆口诀（4 条）</h2>
 <p class="sub">每条口诀对应上面某一节；先出声读三遍，再闭眼回想它展开的是哪几条。</p>
 <div class="mnemo-grid">
 <div class="mnemo"><span class="seal">一</span><div><p class="line">对称一把快，非对称两把慢；大量数据对称，交换签名非对称</p><small>对称密钥分发难；非对称适合密钥交换与签名。</small></div></div>
-<div class="mnemo"><span class="seal">二</span><div><p class="line">签名用私钥，验签用公钥；先签名后加密</p><small>签名保完整 + 不可否认，不保机密；防篡改靠摘要，防抵赖靠私钥签名。</small></div></div>
-<div class="mnemo"><span class="seal">三</span><div><p class="line">DAC 所有者、MAC 标签、RBAC 角色、ABAC 属性</p><small>按「谁决定授权」四选一。</small></div></div>
-<div class="mnemo"><span class="seal">四</span><div><p class="line">IDS 旁路告警，IPS 串接阻断；防火墙五元组，WAF 看 HTTP</p><small>设备选型题就看这一句。</small></div></div>
-<div class="mnemo"><span class="seal">五</span><div><p class="line">等保五级：自主、审计、标记、结构化、访问验证</p><small>定级五步：定级、备案、整改、测评、监督。</small></div></div>
+<div class="mnemo"><span class="seal">二</span><div><p class="line">签名用私钥，验签用公钥；先签名后加密</p><small>签名保完整 + 不可否认，不保机密。</small></div></div>
+<div class="mnemo"><span class="seal">三</span><div><p class="line">证书绑定公钥与身份，CA 签名来担保</p><small>验证证书真伪 = 验证 CA 的签名。</small></div></div>
+<div class="mnemo"><span class="seal">四</span><div><p class="line">密钥五环节：生成、分发、存储、更新、销毁</p><small>密钥不放代码库，用 KMS / HSM。</small></div></div>
 </div>
 </section>
 
 <section id="sQ">
-<h2><span class="no">9</span>真题演练（8 题）</h2>
+<h2><span class="no">6</span>真题演练（7 题）</h2>
 <p class="sub">点选项即判对错、出解析。全部来自本地真题库（2020下–2026上，共 9 套）；2025下、2026上为考生回忆版，题干可能不完整。</p>
-<div class="scorebar"><span id="score">已答 0/8 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
+<div class="scorebar"><span id="score">已答 0/7 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
 <div id="quiz"></div>
 <p class="figcap" style="margin-top:10px">口径说明：只选与本页考点直接相关的综合知识题；多问题只取其中一题；已避开 07 / 08 两页用过的题；2024下 65–69 题干为来源重构版（已标「来源重构」）；2024上 64 / 68 / 73 / 75 原库缺解析或缺选项，未收录。</p>
 </section>
 
 <section id="sD">
-<h2><span class="no">10</span>真题分布（综合 · 案例 · 论文）</h2>
+<h2><span class="no">7</span>真题分布（综合 · 案例 · 论文）</h2>
 <p class="sub">综合知识按本页关键词从 9 套真题里命中的题数；案例 / 论文按题目与材料关键词自动匹配，用来判断「这一章在案例和论文里怎么考」。</p>
-<div class="tbl"><table class="small"><thead><tr><th>年份</th><th>本页相关综合知识题数</th></tr></thead><tbody><tr><td><b>2021下</b></td><td>2</td></tr><tr><td><b>2022下</b></td><td>1</td></tr><tr><td><b>2023下</b></td><td>1</td></tr><tr><td><b>2024上</b></td><td>1</td></tr><tr><td><b>2025上</b></td><td>1</td></tr><tr><td><b>2026上</b></td><td>2</td></tr></tbody></table></div>
+<div class="tbl"><table class="small"><thead><tr><th>年份</th><th>本页相关综合知识题数</th></tr></thead><tbody><tr><td><b>2021下</b></td><td>2</td></tr><tr><td><b>2022下</b></td><td>1</td></tr><tr><td><b>2023下</b></td><td>1</td></tr><tr><td><b>2025上</b></td><td>1</td></tr><tr><td><b>2026上</b></td><td>2</td></tr></tbody></table></div>
 <h3>案例怎么考</h3><ul class="qlist"><li><span class="yr">2020下</span>软件架构设计与评估（试题一）</li><li><span class="yr">2020下</span>Web系统架构 — SSM框架与工业检测（试题五）</li><li><span class="yr">2022下</span>系统开发（结构化分析：数据流图、ER图、数据字典）（试题二）</li><li><span class="yr">2022下</span>数据库（同步和异步、缓存分片、布隆过滤器）（试题四）</li><li><span class="yr">2023下</span>Web系统架构（JWT认证与Web安全）（试题二）</li><li><span class="yr">2024下</span>质量属性（试题一）</li><li><span class="yr">2024下</span>软件开发（试题五）</li><li><span class="yr">2025下</span>质量属性场景分析 — AES-256加密与性能权衡（试题一）</li></ul>
 <h3>论文怎么考</h3><ul class="qlist"><li><span class="yr">2021下</span>论系统安全架构设计及其应用</li></ul>
 </section>
 
 <section id="sF">
-<h2><span class="no">11</span>记忆卡片（8 张）：点一下翻面</h2>
+<h2><span class="no">8</span>记忆卡片（7 张）：点一下翻面</h2>
 <p class="sub">正面是问题，点开看答案。每天 3 分钟过一遍，答不上的回看对应小节。</p>
-<div class="scorebar"><button class="btn solid" type="button" id="flipAll">全部翻开</button><button class="btn" type="button" id="flipNone">全部盖住</button><button class="btn" type="button" id="shuffle">打乱顺序</button><span id="fcstat">0 / 8 已翻看</span></div>
+<div class="scorebar"><button class="btn solid" type="button" id="flipAll">全部翻开</button><button class="btn" type="button" id="flipNone">全部盖住</button><button class="btn" type="button" id="shuffle">打乱顺序</button><span id="fcstat">0 / 7 已翻看</span></div>
 <div id="cards"></div>
 </section>
 
 <section id="sC">
-<h2><span class="no">12</span>自测清单：能做到才算过</h2>
+<h2><span class="no">9</span>自测清单：能做到才算过</h2>
 <div class="card"><div class="bar"><i id="bar"></i></div>
 <p class="figcap" id="chkhint">勾选进度自动保存在本机浏览器</p>
-<ul class="chk-list"><li><input type="checkbox" class="chk" id="k1" data-k="k1"><label for="k1">能一张表对比对称 / 非对称加密，并说出「大量数据用对称、密钥交换和签名用非对称」</label></li><li><input type="checkbox" class="chk" id="k2" data-k="k2"><label for="k2">能默画数字签名四步、说出签名保证与不保证什么、签名与加密的顺序</label></li><li><input type="checkbox" class="chk" id="k3" data-k="k3"><label for="k3">能说出 PKI 组成与密钥管理五环节</label></li><li><input type="checkbox" class="chk" id="k4" data-k="k4"><label for="k4">能按「谁决定授权」区分 DAC / MAC / RBAC / ABAC，并说出 RBAC 三概念</label></li><li><input type="checkbox" class="chk" id="k5" data-k="k5"><label for="k5">能按功能描述选出防火墙 / IDS / IPS / WAF / 堡垒机 / 网闸 / IPSec / SSL VPN</label></li><li><input type="checkbox" class="chk" id="k6" data-k="k6"><label for="k6">能默写等保五级、定级五步、技术与管理各五方面</label></li><li><input type="checkbox" class="chk" id="k7" data-k="k7"><label for="k7">本页真题正确率 ≥ 85%</label></li></ul></div>
+<ul class="chk-list"><li><input type="checkbox" class="chk" id="k1" data-k="k1"><label for="k1">能一张表对比对称 / 非对称加密，并说出「大量数据用对称、密钥交换和签名用非对称」</label></li><li><input type="checkbox" class="chk" id="k2" data-k="k2"><label for="k2">能默画数字签名四步、说出签名保证与不保证什么、签名与加密的顺序</label></li><li><input type="checkbox" class="chk" id="k3" data-k="k3"><label for="k3">能说出 PKI 组成与密钥管理五环节</label></li><li><input type="checkbox" class="chk" id="k4" data-k="k4"><label for="k4">能说出常见算法（AES / DES / RSA / ECC / SHA）归对称还是非对称</label></li><li><input type="checkbox" class="chk" id="k5" data-k="k5"><label for="k5">本页真题正确率 ≥ 85%</label></li></ul></div>
 </section>
 
 <section id="sV">
-<h2><span class="no">13</span>配套视频：本地路径 · 共 5 段</h2>
+<h2><span class="no">10</span>配套视频：本地路径 · 共 3 段</h2>
 <p class="sub">对应本机的希赛精讲视频，根目录 <code>~/Downloads/软考视频课程/</code>（页面里的链接是相对路径 <code>../../../Downloads/软考视频课程/</code>，从 <code>09-考点图解/</code> 往上 3 级）。在浏览器 / Obsidian 里直接打开本页时，点任意一行即用默认播放器播放该视频；点行尾 <button class="vcp vcp-demo" type="button" tabindex="-1" aria-hidden="true"></button> 可复制完整路径。若是在 WorkBuddy 预览面板里（本地服务加载，浏览器不允许打开本地文件），点视频行会自动复制完整路径并提示，把路径粘到访达「前往文件夹」即可播放。</p>
 <div class="vgroups">
 <div class="vgroup">
-<div class="vgh"><span class="vch">V10</span><b class="vcn">10. 信息安全技术基础知识</b><span class="vr">10.1–10.4 信息安全基础 / 加解密 / 访问控制 / 密钥</span><span class="vn">约 80 分钟</span><span class="vcount">4 段</span><a class="vdir" href="../../../Downloads/软考视频课程/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识" title="打开文件夹：/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识">打开文件夹 ↗</a></div>
+<div class="vgh"><span class="vch">V10</span><b class="vcn">10. 信息安全技术基础知识</b><span class="vr">10.2–10.4 信息加解密技术 / 访问控制及数字签名 / 密钥管理</span><span class="vn">约 55 分钟</span><span class="vcount">3 段</span><a class="vdir" href="../../../Downloads/软考视频课程/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识" title="打开文件夹：/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识">打开文件夹 ↗</a></div>
 <div class="vpath">~/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/</div>
 <ol class="vlist">
-<li><a class="vrow" href="../../../Downloads/软考视频课程/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/%5B230%5D10.1.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[230]10.1. 信息安全基础知识.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[230]10.1. 信息安全基础知识.mp4"><span class="vno">#230</span><span class="vsec">10.1</span><span class="vt">信息安全基础知识</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[230]10.1. 信息安全基础知识.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[230]10.1. 信息安全基础知识.mp4"></button></li>
 <li><a class="vrow" href="../../../Downloads/软考视频课程/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/%5B231%5D10.2.%20%E4%BF%A1%E6%81%AF%E5%8A%A0%E8%A7%A3%E5%AF%86%E6%8A%80%E6%9C%AF.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[231]10.2. 信息加解密技术.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[231]10.2. 信息加解密技术.mp4"><span class="vno">#231</span><span class="vsec">10.2</span><span class="vt">信息加解密技术</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[231]10.2. 信息加解密技术.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[231]10.2. 信息加解密技术.mp4"></button></li>
 <li><a class="vrow" href="../../../Downloads/软考视频课程/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/%5B232%5D10.3.%20%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E5%8F%8A%E6%95%B0%E5%AD%97%E7%AD%BE%E5%90%8D%E6%8A%80%E6%9C%AF.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[232]10.3. 访问控制及数字签名技术.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[232]10.3. 访问控制及数字签名技术.mp4"><span class="vno">#232</span><span class="vsec">10.3</span><span class="vt">访问控制及数字签名技术</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[232]10.3. 访问控制及数字签名技术.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[232]10.3. 访问控制及数字签名技术.mp4"></button></li>
 <li><a class="vrow" href="../../../Downloads/软考视频课程/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/10.%20%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/%5B233%5D10.4.%20%E5%AF%86%E9%92%A5%E7%AE%A1%E7%90%86%E6%8A%80%E6%9C%AF.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[233]10.4. 密钥管理技术.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[233]10.4. 密钥管理技术.mp4"><span class="vno">#233</span><span class="vsec">10.4</span><span class="vt">密钥管理技术</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[233]10.4. 密钥管理技术.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/10. 信息安全技术基础知识/10. 信息安全技术基础知识/[233]10.4. 密钥管理技术.mp4"></button></li>
-</ol>
-</div>
-<div class="vgroup">
-<div class="vgh"><span class="vch">V11</span><b class="vcn">11. 安全架构设计理论与实践</b><span class="vr">11.4 网络安全体系架构</span><span class="vcount">1 段</span><a class="vdir" href="../../../Downloads/软考视频课程/11.%20%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E8%B7%B5/11.%20%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E8%B7%B5/" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/11. 安全架构设计理论与实践/11. 安全架构设计理论与实践" title="打开文件夹：/Users/wangqiwei/Downloads/软考视频课程/11. 安全架构设计理论与实践/11. 安全架构设计理论与实践">打开文件夹 ↗</a></div>
-<div class="vpath">~/Downloads/软考视频课程/11. 安全架构设计理论与实践/11. 安全架构设计理论与实践/</div>
-<ol class="vlist">
-<li><a class="vrow" href="../../../Downloads/软考视频课程/11.%20%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E8%B7%B5/11.%20%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E8%B7%B5/%5B238%5D11.4.%20%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%BD%93%E7%B3%BB%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/11. 安全架构设计理论与实践/11. 安全架构设计理论与实践/[238]11.4. 网络安全体系架构设计.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/11. 安全架构设计理论与实践/11. 安全架构设计理论与实践/[238]11.4. 网络安全体系架构设计.mp4"><span class="vno">#238</span><span class="vsec">11.4</span><span class="vt">网络安全体系架构设计</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/11. 安全架构设计理论与实践/11. 安全架构设计理论与实践/[238]11.4. 网络安全体系架构设计.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/11. 安全架构设计理论与实践/11. 安全架构设计理论与实践/[238]11.4. 网络安全体系架构设计.mp4"></button></li>
 </ol>
 </div>
 </div>
 </section>
 
 <section id="sO">
-<h2><span class="no">14</span>关联 Obsidian 知识库</h2>
+<h2><span class="no">11</span>关联 Obsidian 知识库</h2>
 <p class="sub">点下面的卡片直接跳到知识库里对应的笔记（需要先打开 Obsidian）。</p>
 <div class="links">
 <a class="ob" href="https://lujaywang.github.io/"><b>密码学基础 · 知识卡</b><span>对称 / 非对称、摘要与签名、PKI、密钥管理</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>访问控制模型 · 知识卡</b><span>DAC / MAC / RBAC / ABAC、RBAC 三概念、ABAC 四属性</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>网络安全设备 · 知识卡</b><span>六类设备、部署位置、IPSec vs SSL VPN</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>安全等级保护 · 知识卡</b><span>五级、定级五步、技术 / 管理五方面</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>V10 信息安全基础 · 章笔记</b><span>10.1–10.4 与档位</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>V10 测评题</b><span>加密与访问控制小节自检</span><span class="go">在 Obsidian 打开 →</span></a>
+<a class="ob" href="https://lujaywang.github.io/"><b>V10 信息安全基础 · 章笔记</b><span>10.2–10.4 必看段</span><span class="go">在 Obsidian 打开 →</span></a>
+<a class="ob" href="https://lujaywang.github.io/"><b>V10 测评题</b><span>加密与签名小节自测</span><span class="go">在 Obsidian 打开 →</span></a>
+<a class="ob" href="https://lujaywang.github.io/"><b>访问控制模型 · 知识卡（下一站）</b><span>S41 的 DAC/MAC/RBAC/ABAC</span><span class="go">在 Obsidian 打开 →</span></a>
 <a class="ob" href="https://lujaywang.github.io/"><b>备考总览</b><span>W13 任务与自测节点</span><span class="go">在 Obsidian 打开 →</span></a>
 </div>
 <div class="pager">
-<a href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>‹ 上一张</span><b>10 可靠性设计与架构演化</b></a>
-<a class="nx" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>下一张 ›</span><b>12 信息系统架构与层次式架构</b></a>
+<a href="./38-%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>‹ 上一张</span><b>10.2 架构演化：演化四类 · 六步骤 · 大型网站演化</b></a>
+<a class="nx" href="./39-%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>下一张 ›</span><b>11.2 访问控制模型：DAC · MAC · RBAC · ABAC</b></a>
 </div>
 </section>
 
-<footer>内容来源：Obsidian 知识卡（M3-M7-基础与专题/密码学基础、M3-M7-基础与专题/访问控制模型、M3-M7-基础与专题/网络安全设备、M3-M7-基础与专题/安全等级保护）；真题来源：本地真题库 2020下–2026上 共 9 套 / 750 题。2025下、2026上为考生回忆版，题干可能不完整；2024下 65–69 为来源重构版；案例 / 论文列表按关键词自动匹配，仅供定位考法。<br>返回 <a href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html">总目录与检索</a> · 由知识卡与真题库自动生成，随知识库同步。</footer>
+<footer>内容来源：Obsidian 知识卡（M3-M7-基础与专题/密码学基础）；真题来源：本地真题库 2020下–2026上 共 9 套 / 750 题。2025下、2026上为考生回忆版，题干可能不完整；2024下 65–69 为来源重构版；案例 / 论文列表按关键词自动匹配，仅供定位考法。<br>返回 <a href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html">总目录与检索</a> · 由知识卡与真题库自动生成，随知识库同步。</footer>
 
 </main>
 
 <script>
 (function(){
   var PAGE = '20-信息安全基础-考点卡';
-  var QUIZ = [{"src":"2021下 · 综合知识 · 第67题","stem":"某Web网站向CA申请了数字证书。用户登录过程中可通过验证（）确认该数字证书的有效性。","opts":["CA的签名","网站的签名","会话密钥","DES密码"],"a":0,"exp":"数字证书由CA（证书颁发机构）签发，CA使用自己的私钥对证书进行签名。用户通过验证CA的签名（使用CA的公钥）来确认证书的真实性和有效性。","i":"12118df3"},{"src":"2021下 · 综合知识 · 第68题","stem":"验证数字证书的目的是（）。","opts":["向网站确认自己的身份","获取访问网站的权限","和网站进行双向认证","验证该网站的真伪"],"a":3,"exp":"验证网站的数字证书主要目的是确认网站的身份真伪，防止用户访问到假冒网站（如钓鱼网站），保护用户信息安全。","i":"eeb2c77b"},{"src":"2022下 · 综合知识 · 第65题","stem":"以下WiFi认证方式中，( )使用了AES加密算法，安全性更高。","opts":["开放式","WPA","WPA2","WEP"],"a":2,"exp":"WPA2采用AES（Advanced Encryption Standard）加密算法和CCMP协议，安全性最高。WEP使用RC4加密算法，已被证明存在严重安全漏洞。WPA作为过渡方案使用TKIP协议（仍基于RC4），安全性优于WEP但不如WPA2。开放式无加密认证。","i":"356cfb96"},{"src":"2023下 · 综合知识 · 第23题","stem":"下列属于非对称加密算法的是（ ）。","opts":["AES","DES","RSA","3DES"],"a":2,"exp":"RSA（Rivest-Shamir-Adleman）是最著名的非对称（公钥）加密算法，使用公钥加密、私钥解密（或私钥签名、公钥验证）。AES、DES、3DES 均为对称加密算法（加解密使用同一密钥）。","i":"15b639fe"},{"src":"2024上 · 综合知识 · 第62题","stem":"基于任务的访问控制(TBAC)模型由()组成。","opts":["工作流、授权结构体、受托人集、许可集","任务列表、授权结构体、受托人集、许可集","任务列表、访问控制列表、受托人集、许可集","工作流、授权结构体、代理人集、许可集"],"a":1,"exp":"原库无解析：按教材对应章节与选项表述判断。","i":"b7b149ed"},{"src":"2025上 · 综合知识 · 第70题","stem":"对敏感数据进行加密后存储保证了该数据的 ()","opts":["机密性","完整性","可用性","抗抵赖性"],"a":0,"exp":"加密,是机密性。","i":"b05fe7dc"},{"src":"2026上 · 综合知识 · 第16题","stem":"3DES使用2把秘钥对报文做3次DES加密，其秘钥长度为（）。","opts":["168位","56位","224位","112位"],"a":3,"exp":"双密钥3DES的有效密钥长度为112位。","i":"0c73410e"},{"src":"2026上 · 综合知识 · 第40题","stem":"数字签名应用了（）。","opts":["对称密钥加密技术与数字摘要技术","非对称密钥加密技术与数字摘要技术","对称密钥加密技术与异常检测技术","对称密钥加密技术与非对称密钥加密技术"],"a":1,"exp":"数字签名通常对摘要使用非对称私钥运算，因此结合非对称密码和数字摘要。","i":"09a70605"}];
-  var CARDS = [{"q":"对称加密与非对称加密的核心区别？","a":"对称：同一把密钥，代表 AES / DES，快，适合加密大量数据，但密钥分发难；非对称：一对密钥（公钥加密、私钥解密），代表 RSA / ECC，慢，适合密钥交换与数字签名。"},{"q":"数字签名的四步流程？","a":"① 发送方对原文做 Hash 得摘要 ② 用发送方私钥加密摘要得签名 ③ 原文 + 签名发送 ④ 接收方用发送方公钥解出摘要，再对收到的原文做 Hash 比对。"},{"q":"数字签名保证什么、不保证什么？","a":"保证完整性（改了比对不上）与不可否认性（只有他的私钥能签）；不保证机密性（原文仍是明文，需再加密）。"},{"q":"PKI 的组成与证书的作用？","a":"CA、RA、证书库、CRL / OCSP、密钥备份与恢复；证书绑定「公钥 ↔ 身份」，由 CA 签名，防中间人。"},{"q":"密钥管理的五个环节？","a":"生成 → 分发 → 存储 → 更新（轮换）→ 销毁；密钥不能与应用代码同库存放，要用 KMS / HSM。"},{"q":"DAC、MAC、RBAC、ABAC 的授权依据？","a":"DAC：资源所有者意愿（ACL）；MAC：安全标签（系统强制）；RBAC：角色；ABAC：主体 / 资源 / 操作 / 环境属性 + 策略。"},{"q":"IDS、IPS、WAF、堡垒机、网闸各一句话？","a":"IDS 旁路镜像只告警；IPS 串接检测并阻断；WAF 看 HTTP 内容防注入 / XSS；堡垒机是运维唯一入口（认证、授权、录屏审计）；网闸做物理隔离下的数据摆渡。"},{"q":"等保 2.0 五级名称与定级五步？","a":"一级用户自主保护级、二级系统审计保护级、三级安全标记保护级、四级结构化保护级、五级访问验证保护级；定级 → 备案 → 建设整改 → 等级测评 → 监督检查。"}];
+  var QUIZ = [{"src":"2021下 · 综合知识 · 第67题","stem":"某Web网站向CA申请了数字证书。用户登录过程中可通过验证（）确认该数字证书的有效性。","opts":["CA的签名","网站的签名","会话密钥","DES密码"],"a":0,"exp":"数字证书由CA（证书颁发机构）签发，CA使用自己的私钥对证书进行签名。用户通过验证CA的签名（使用CA的公钥）来确认证书的真实性和有效性。","i":"12118df3"},{"src":"2021下 · 综合知识 · 第68题","stem":"验证数字证书的目的是（）。","opts":["向网站确认自己的身份","获取访问网站的权限","和网站进行双向认证","验证该网站的真伪"],"a":3,"exp":"验证网站的数字证书主要目的是确认网站的身份真伪，防止用户访问到假冒网站（如钓鱼网站），保护用户信息安全。","i":"eeb2c77b"},{"src":"2022下 · 综合知识 · 第65题","stem":"以下WiFi认证方式中，( )使用了AES加密算法，安全性更高。","opts":["开放式","WPA","WPA2","WEP"],"a":2,"exp":"WPA2采用AES（Advanced Encryption Standard）加密算法和CCMP协议，安全性最高。WEP使用RC4加密算法，已被证明存在严重安全漏洞。WPA作为过渡方案使用TKIP协议（仍基于RC4），安全性优于WEP但不如WPA2。开放式无加密认证。","i":"356cfb96"},{"src":"2023下 · 综合知识 · 第23题","stem":"下列属于非对称加密算法的是（ ）。","opts":["AES","DES","RSA","3DES"],"a":2,"exp":"RSA（Rivest-Shamir-Adleman）是最著名的非对称（公钥）加密算法，使用公钥加密、私钥解密（或私钥签名、公钥验证）。AES、DES、3DES 均为对称加密算法（加解密使用同一密钥）。","i":"15b639fe"},{"src":"2025上 · 综合知识 · 第70题","stem":"对敏感数据进行加密后存储保证了该数据的 ()","opts":["机密性","完整性","可用性","抗抵赖性"],"a":0,"exp":"加密,是机密性。","i":"b05fe7dc"},{"src":"2026上 · 综合知识 · 第16题","stem":"3DES使用2把秘钥对报文做3次DES加密，其秘钥长度为（）。","opts":["168位","56位","224位","112位"],"a":3,"exp":"双密钥3DES的有效密钥长度为112位。","i":"0c73410e"},{"src":"2026上 · 综合知识 · 第40题","stem":"数字签名应用了（）。","opts":["对称密钥加密技术与数字摘要技术","非对称密钥加密技术与数字摘要技术","对称密钥加密技术与异常检测技术","对称密钥加密技术与非对称密钥加密技术"],"a":1,"exp":"数字签名通常对摘要使用非对称私钥运算，因此结合非对称密码和数字摘要。","i":"09a70605"}];
+  var CARDS = [{"q":"对称加密与非对称加密的核心区别？","a":"对称：同一把密钥，代表 AES / DES，快，适合加密大量数据，但密钥分发难；非对称：一对密钥（公钥加密、私钥解密），代表 RSA / ECC，慢，适合密钥交换与数字签名。"},{"q":"数字签名的四步流程？","a":"① 发送方对原文做 Hash 得摘要 ② 用发送方私钥加密摘要得签名 ③ 原文 + 签名发送 ④ 接收方用发送方公钥解出摘要，再对收到的原文做 Hash 比对。"},{"q":"数字签名保证什么、不保证什么？","a":"保证完整性（改了比对不上）与不可否认性（只有他的私钥能签）；不保证机密性（原文仍是明文，需再加密）。"},{"q":"PKI 的组成与证书的作用？","a":"CA、RA、证书库、CRL / OCSP、密钥备份与恢复；证书绑定「公钥 ↔ 身份」，由 CA 签名，防中间人。"},{"q":"密钥管理的五个环节？","a":"生成 → 分发 → 存储 → 更新（轮换）→ 销毁；密钥不能与应用代码同库存放，要用 KMS / HSM。"},{"q":"流密码与分组密码的区别？","a":"流密码逐位 / 逐字节加密（RC4），速度快但易受相关攻击；分组密码按固定块加密（DES 64 位、AES 128 位），需工作模式（ECB / CBC / CTR）。"},{"q":"为什么「先签名后加密」？","a":"先签名再加密：接收方能解密后验签，且签名对密文不可见；先加密后签名会让接收方无法验证原文（没有明文）且可能被替换签名。"}];
 
   var quizEl = document.getElementById('quiz');
   if (quizEl && QUIZ.length){

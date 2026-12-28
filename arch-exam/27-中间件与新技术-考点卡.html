@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
-<title>中间件与新技术：云计算 · 物联网 · 区块链 · 大模型 · 考点速查卡 | 系统架构设计师</title>
+<title>中间件与云计算：五类中间件 · IaaS/PaaS/SaaS · 虚拟化 · 考点速查卡 | 系统架构设计师</title>
 <script id="sitehead">(function(){try{var t=localStorage.getItem('wb-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
 <style>
 :root{
@@ -1571,13 +1571,13 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 }
 </style>
 </head>
-<body data-page="27-中间件与新技术-考点卡" data-prev="17-大数据架构-考点卡" data-next="29-论文与案例作答-考点卡" data-nquiz="13" data-nvid="8">
+<body data-page="27-中间件与新技术-考点卡" data-prev="17-大数据架构-考点卡" data-next="44-物联网区块链与大模型-考点卡" data-nquiz="6" data-nvid="8">
 
 <aside class="side" id="side" aria-label="章节目录导航">
   <div class="side-head"><a class="side-brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html"><span class="logo">考</span><b>架构考点</b></a><button class="side-x" id="sideX" type="button" aria-label="关闭导航">✕</button></div>
   <a class="side-home" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html">‹ 回学习台</a>
-  <div class="side-scroll"><div class="side-lab">章节目录 · 18 章 · 24 页</div>
-    <nav class="side-nav side-tree" aria-label="按章节顺序直达"><div class="side-part">核心篇</div><div class="side-ch"><b>01</b><span>软件工程</span></div><a class="sn sub" href="./21-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BC%80%E5%8F%91%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="软件工程：开发模型 · CMMI · 测试 · 复用与再工程"><b>1.1</b><span>软件工程</span></a><a class="sn sub" href="./22-UML%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E6%9E%90-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="UML 九图与结构化分析（DFD / ER）"><b>1.2</b><span>UML与结构化分析</span></a><div class="side-ch"><b>02</b><span>软件架构设计</span></div><a class="sn sub" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构基础与 4+1 视图"><b>2.1</b><span>架构基础</span></a><a class="sn sub" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="软件架构风格"><b>2.2</b><span>架构风格</span></a><a class="sn sub" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="ABSD 基于架构的软件开发"><b>2.3</b><span>ABSD</span></a><a class="sn sub" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="DSSA 特定领域软件架构"><b>2.4</b><span>DSSA</span></a><a class="sn sub" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="质量属性与质量属性场景"><b>2.5</b><span>质量属性</span></a><a class="sn sub" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="架构评估与 ATAM"><b>2.6</b><span>架构评估</span></a><div class="side-part">基础篇</div><a class="sn sub" href="./23-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%80%A7%E8%83%BD-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="计算机系统与性能：存储 · 流水线 · 操作系统"><b>03</b><span>计算机系统基础</span></a><a class="sn sub" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络基础与通信系统架构：OSI · TCP/UDP · 层次化网络"><b>04</b><span>计算机网络</span></a><a class="sn sub" href="./19-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="数据库系统：规范化 · 分布式 · 缓存 · NoSQL"><b>05</b><span>数据库系统</span></a><a class="sn sub" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统分类与系统工程方法：四类系统 · 霍尔三维"><b>06</b><span>系统工程与信息系统基础</span></a><a class="sn sub" href="./24-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="进度计算与经济管理：关键路径 · 数学 · 决策"><b>07</b><span>数学与经济管理</span></a><a class="sn sub" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号"><b>08</b><span>知识产权与标准化</span></a><a class="sn sub" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="嵌入式架构与 FACE"><b>09</b><span>嵌入式系统</span></a><a class="sn sub" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="可靠性设计与架构演化"><b>10</b><span>系统可靠性与架构演化</span></a><a class="sn sub" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息安全：密码学 · 访问控制 · 安全设备 · 等保"><b>11</b><span>信息安全技术基础</span></a><div class="side-part">案例篇</div><a class="sn sub" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统架构与层次式架构"><b>12</b><span>信息系统与层次式架构</span></a><a class="sn sub" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="云原生架构与 Serverless"><b>13</b><span>云原生架构</span></a><a class="sn sub" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="SOA 与微服务架构"><b>14</b><span>SOA 与微服务架构</span></a><a class="sn sub" href="./16-%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全架构与安全模型"><b>15</b><span>安全架构</span></a><a class="sn sub" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="大数据架构：Lambda 与 Kappa"><b>16</b><span>大数据架构</span></a><a class="sn sub on" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="中间件与新技术：云计算 · 物联网 · 区块链 · 大模型"><b>17</b><span>中间件与新技术</span></a><div class="side-part">论文篇</div><a class="sn sub" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="论文与案例作答：四部曲 · 素材抽屉 · 考场时间"><b>18</b><span>论文与案例作答</span></a></nav>
+  <div class="side-scroll"><div class="side-lab">章节目录 · 18 章 · 40 页</div>
+    <nav class="side-nav side-tree" aria-label="按章节顺序直达"><div class="side-part">核心篇</div><div class="side-ch"><b>01</b><span>软件工程</span></div><a class="sn sub" href="./21-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BC%80%E5%8F%91%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="软件工程：开发模型 · CMMI · 测试 · 复用与再工程"><b>1.1</b><span>软件工程</span></a><a class="sn sub" href="./22-UML%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E6%9E%90-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="UML 九图与结构化分析（DFD / ER）"><b>1.2</b><span>UML与结构化分析</span></a><div class="side-ch"><b>02</b><span>软件架构设计</span></div><a class="sn sub" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构基础与 4+1 视图"><b>2.1</b><span>架构基础</span></a><a class="sn sub" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="软件架构风格"><b>2.2</b><span>架构风格</span></a><a class="sn sub" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="ABSD 基于架构的软件开发"><b>2.3</b><span>ABSD</span></a><a class="sn sub" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="DSSA 特定领域软件架构"><b>2.4</b><span>DSSA</span></a><a class="sn sub" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="质量属性与质量属性场景"><b>2.5</b><span>质量属性</span></a><a class="sn sub" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="架构评估与 ATAM"><b>2.6</b><span>架构评估</span></a><div class="side-part">基础篇</div><div class="side-ch"><b>03</b><span>计算机系统基础</span></div><a class="sn sub" href="./30-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A1%AC%E4%BB%B6%E4%B8%8E%E5%AD%98%E5%82%A8-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="计算机硬件与存储：存储层次 · Cache · RAID"><b>3.1</b><span>硬件与存储</span></a><a class="sn sub" href="./23-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%80%A7%E8%83%BD-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="流水线与性能计算：流水线 · 阿姆达尔 · 性能评价"><b>3.2</b><span>流水线与性能</span></a><a class="sn sub" href="./31-%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="操作系统：进程 · PV · 死锁 · 存储管理"><b>3.3</b><span>操作系统</span></a><div class="side-ch"><b>04</b><span>计算机网络</span></div><a class="sn sub" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络基础：OSI · TCP/UDP · 子网划分"><b>4.1</b><span>网络基础</span></a><a class="sn sub" href="./32-%E9%80%9A%E4%BF%A1%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="通信系统架构：LAN/WAN · 5G · 层次化网络"><b>4.2</b><span>通信系统架构</span></a><div class="side-ch"><b>05</b><span>数据库系统</span></div><a class="sn sub" href="./19-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="关系规范化：函数依赖 · 范式 · 模式分解"><b>5.1</b><span>关系规范化</span></a><a class="sn sub" href="./33-%E5%88%86%E5%B8%83%E5%BC%8F%E6%95%B0%E6%8D%AE%E5%BA%93-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="分布式数据库：分片 · 复制 · CAP · 分布式事务"><b>5.2</b><span>分布式数据库</span></a><a class="sn sub" href="./34-%E7%BC%93%E5%AD%98%E4%B8%8E%E4%B8%80%E8%87%B4%E6%80%A7-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="缓存与一致性：读写模式 · 穿透击穿雪崩 · Redis"><b>5.3</b><span>缓存与一致性</span></a><a class="sn sub" href="./35-NoSQL%E4%B8%8E%E5%A4%9A%E6%A8%A1%E5%9E%8B%E6%95%B0%E6%8D%AE%E5%BA%93-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="NoSQL 与多模型数据库：四类 NoSQL · HBase · 选型"><b>5.4</b><span>NoSQL与多模型</span></a><div class="side-ch"><b>06</b><span>系统工程与信息系统基础</span></div><a class="sn sub" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="系统工程方法：霍尔三维 · 生命周期 · 开发方法"><b>6.1</b><span>系统工程方法</span></a><a class="sn sub" href="./36-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E5%88%86%E7%B1%BB-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统分类：TPS/MIS/DSS/ES · ERP/CRM/SCM · BI"><b>6.2</b><span>信息系统分类</span></a><div class="side-ch"><b>07</b><span>数学与经济管理</span></div><a class="sn sub" href="./24-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="关键路径与进度管理：正推逆推 · PERT · 盈亏平衡"><b>7.1</b><span>关键路径与进度</span></a><a class="sn sub" href="./37-%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%BB%8F%E6%B5%8E%E7%AE%A1%E7%90%86-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="数学与经济管理：线性规划 · 决策 · 最小生成树 · 最大流"><b>7.2</b><span>数学与经济管理</span></a><a class="sn sub" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号"><b>08</b><span>知识产权与标准化</span></a><a class="sn sub" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="嵌入式架构与 FACE"><b>09</b><span>嵌入式系统</span></a><div class="side-ch"><b>10</b><span>系统可靠性与架构演化</span></div><a class="sn sub" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="可靠性设计：指标 · 串并联 · 冗余 · 双机容错"><b>10.1</b><span>可靠性设计</span></a><a class="sn sub" href="./38-%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构演化：演化四类 · 六步骤 · 大型网站演化"><b>10.2</b><span>架构演化</span></a><div class="side-ch"><b>11</b><span>信息安全技术基础</span></div><a class="sn sub" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="密码学基础：对称非对称 · 签名 · PKI · 密钥管理"><b>11.1</b><span>密码学基础</span></a><a class="sn sub" href="./39-%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="访问控制模型：DAC · MAC · RBAC · ABAC"><b>11.2</b><span>访问控制模型</span></a><a class="sn sub" href="./40-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E8%AE%BE%E5%A4%87-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络安全设备：防火墙 · IDS/IPS · WAF · 堡垒机 · VPN"><b>11.3</b><span>网络安全设备</span></a><a class="sn sub" href="./41-%E5%AE%89%E5%85%A8%E7%AD%89%E7%BA%A7%E4%BF%9D%E6%8A%A4-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全等级保护：等保 2.0 五级 · 定级流程 · 技术要求"><b>11.4</b><span>安全等级保护</span></a><div class="side-part">案例篇</div><div class="side-ch"><b>12</b><span>信息系统与层次式架构</span></div><a class="sn sub" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统架构：TOGAF ADM · Zachman · 数字化转型"><b>12.1</b><span>信息系统架构</span></a><a class="sn sub" href="./42-%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="层次式架构：四层职责 · MVC/MVP/MVVM · DAO"><b>12.2</b><span>层次式架构</span></a><div class="side-ch"><b>13</b><span>云原生架构</span></div><a class="sn sub" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="云原生架构：云计算 · 四要素 · 设计原则 · 边缘计算"><b>13.1</b><span>云原生架构</span></a><a class="sn sub" href="./43-Serverless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="Serverless：三形态 · 五特征 · 五代价"><b>13.2</b><span>Serverless</span></a><a class="sn sub" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="SOA 与微服务架构"><b>14</b><span>SOA 与微服务架构</span></a><a class="sn sub" href="./16-%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全架构与安全模型"><b>15</b><span>安全架构</span></a><a class="sn sub" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="大数据架构：Lambda 与 Kappa"><b>16</b><span>大数据架构</span></a><div class="side-ch"><b>17</b><span>中间件与新技术</span></div><a class="sn sub on" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="中间件与云计算：五类中间件 · IaaS/PaaS/SaaS · 虚拟化"><b>17.1</b><span>中间件与云计算</span></a><a class="sn sub" href="./44-%E7%89%A9%E8%81%94%E7%BD%91%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="物联网 · 区块链 · 大模型与数字孪生"><b>17.2</b><span>物联网与新技术</span></a><div class="side-part">论文篇</div><div class="side-ch"><b>18</b><span>论文与案例作答</span></div><a class="sn sub" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="论文写作：四部曲 · 段落骨架 · 素材库 · 真题速查"><b>18.1</b><span>论文写作</span></a><a class="sn sub" href="./45-%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94%E4%B8%8E%E8%80%83%E5%9C%BA%E7%AD%96%E7%95%A5-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="案例作答与考场策略：必答骨架 · 选答分布 · 时间分配"><b>18.2</b><span>案例作答</span></a></nav>
     <div class="side-lab">工具</div>
     <a class="side-tool" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#tools">▦ 训练工具</a>
     <a class="side-tool" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?practice=1">✦ 每日一练</a>
@@ -1588,8 +1588,8 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   <div class="readbar" id="readbar" aria-hidden="true"><i></i></div>
   <div class="wrap topin">
     <button class="sidebtn" id="sideToggle" type="button" aria-label="打开学习地图导航">☰</button>
-    <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">17 · 中间件与新技术</span></a>
-    <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="上一张：大数据架构：Lambda 与 Kappa">‹ 大数据架构</a><a class="pnl" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：论文与案例作答：四部曲 · 素材抽屉 · 考场时间">论文与案例作答 ›</a></nav>
+    <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">17.1 · 中间件与云计算</span></a>
+    <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="上一张：大数据架构：Lambda 与 Kappa">‹ 大数据架构</a><a class="pnl" href="./44-%E7%89%A9%E8%81%94%E7%BD%91%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：物联网 · 区块链 · 大模型与数字孪生">物联网与新技术 ›</a></nav>
     <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch17" title="练整章：中间件与新技术 · 13 道选择题">练本章 <i>13</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
   </div>
 </header>
@@ -1597,56 +1597,51 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <main class="wrap" id="top">
 
 <div class="hero">
-<div class="kicker"><b>学习顺序 17</b><span>第14章 + 第19章 19.x · V07 中间件 + V08 云计算 · 综合知识 2–4 题 + 论文素材</span><i>·</i><span>更新 2026-12-28</span></div>
-<h1>中间件与新技术：云计算 · 物联网 · 区块链 · 大模型</h1>
-<p class="lead">两块拼图：<b>中间件与云</b>是「老架构词」（五类中间件 + IaaS/PaaS/SaaS + 虚拟化 + Serverless），<b>物联网 / 区块链 / 大模型 / 数字孪生</b>是「新概念词」（概念辨析题为主，考前过一遍即可）。</p>
-<div class="chips"><span class="chip"><b>综合知识</b> 中间件分类 / 云服务模式 / 区块链特征 / RAG 与微调</span><span class="chip"><b>案例选答</b> 物联网与区块链、云平台选型</span><span class="chip"><b>论文</b> 区块链 / 边缘计算 / Serverless 可选题</span><span class="chip">本页 <b>13</b> 道真题</span><span class="chip"><b>10</b> 张记忆卡</span><span class="chip acc"><b>口诀 8 条</b></span><span class="chip acc">已对照 PPT · <b>5</b> 段</span><span class="chip acc"><b>5</b> 个子章节</span></div>
-<div class="heroact"><a class="hjump" href="#sV" title="跳到本页配套视频（本地 8 段）">▶ <b>本地视频</b> V07 中间件 + V08 云计算 / 云原生 + V02 2.25–2.26（分散在 3 章，无独立视频章） · 8 段</a></div>
+<div class="kicker"><b>学习顺序 17.1</b><span>第14章 + 第19章 · V07 7.14–7.18 + V08 8.19–8.21 · 综合知识 2–3 题</span><i>·</i><span>更新 2026-12-28</span></div>
+<h1>中间件与云计算：五类中间件 · IaaS/PaaS/SaaS · 虚拟化</h1>
+<p class="lead">两块老架构词：<b>中间件</b>（库、调、消、事、对五类，屏蔽异构差异）+ <b>云计算</b>（IaaS / PaaS / SaaS 三模式、NIST 五特征、虚拟化与容器、Serverless 定位）。本质是「屏蔽下层差异、向上提供统一接口」的两次实现。</p>
+<div class="chips"><span class="chip"><b>综合知识</b> 中间件分类 / 云服务模式 / 虚拟化</span><span class="chip"><b>综合知识</b> NIST 五特征 / 容器 vs VM</span><span class="chip"><b>案例</b> 云平台选型与中间件选型</span><span class="chip">本页 <b>6</b> 道真题</span><span class="chip"><b>7</b> 张记忆卡</span><span class="chip acc"><b>口诀 5 条</b></span><span class="chip acc">已对照 PPT · <b>4</b> 段</span><span class="chip acc"><b>2</b> 个子章节</span></div>
+<div class="heroact"><a class="hjump" href="#sV" title="跳到本页配套视频（本地 8 段）">▶ <b>本地视频</b> V07 7.14–7.18 构件复用与中间件 + V08 8.19–8.21 云计算 / 云原生 · 8 段</a></div>
 <details class="starhelp"><summary>星条怎么读：对齐希赛 PPT 的重要程度</summary><p class="starleg">标题后的星星 = 该块内容的<b>重要程度</b>，<b>对齐希赛 2023 精讲 PPT</b> 每章「课程内容提要」的星级（PPT ★★★★★=5 / ★★★★=4 / ★★★=3 / ★★=2 / ★=1；半星 = 同主题内再细分）：<span class="stars" style="--v:5" role="img" aria-label="5 星 必考"></span><b>5</b> 必考　<span class="stars" style="--v:4" role="img" aria-label="4 星 重点"></span><b>4</b> 重点　<span class="stars" style="--v:3" role="img" aria-label="3 星 常考"></span><b>3</b> 常考　<span class="stars" style="--v:2" role="img" aria-label="2 星 熟悉"></span><b>2</b> 熟悉　<span class="stars" style="--v:1" role="img" aria-label="1 星 了解"></span><b>1</b> 了解。鼠标悬停星条看精确档位；先吃透 4★ 以上，3★ 常考，2★ 以下先略过。「子章节精学」里每个子章节同样按星标重要程度（不高于所属主题的 PPT 星）。</p></details>
-<details class="tocd"><summary>本页目录 <i>13 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 中间件与云计算</a><a href="#c2">3 物联网与区块链</a><a href="#c3">4 大模型与数字孪生</a><a href="#sP">5 课件精讲（PPT）</a><a href="#sU">6 子章节精学</a><a href="#sM">7 记忆口诀</a><a href="#sQ">8 真题演练</a><a href="#sD">9 真题分布</a><a href="#sF">10 记忆卡片</a><a href="#sC">11 自测清单</a><a href="#sV">12 配套视频</a><a href="#sO">13 关联知识库</a></div></details>
-<div class="kwrow"><span class="kw">中间件</span><span class="kw">ODBC</span><span class="kw">JDBC</span><span class="kw">消息中间件</span><span class="kw">MOM</span><span class="kw">Kafka</span><span class="kw">事务中间件</span><span class="kw">CORBA</span><span class="kw">EJB</span><span class="kw">IaaS</span><span class="kw">PaaS</span><span class="kw">SaaS</span><span class="kw">NIST五特征</span><span class="kw">虚拟化</span><span class="kw">容器</span><span class="kw">Docker</span><span class="kw">Kubernetes</span><span class="kw">Serverless</span><span class="kw">FaaS</span><span class="kw">BaaS</span><span class="kw">物联网</span><span class="kw">感知层</span><span class="kw">网络层</span><span class="kw">应用层</span><span class="kw">RFID</span><span class="kw">NB-IoT</span><span class="kw">LoRa</span><span class="kw">区块链</span><span class="kw">共识机制</span><span class="kw">PoW</span><span class="kw">PoS</span><span class="kw">PBFT</span><span class="kw">智能合约</span><span class="kw">联盟链</span><span class="kw">大模型</span><span class="kw">微调</span><span class="kw">RAG</span><span class="kw">AIGC</span><span class="kw">数字孪生</span></div>
+<details class="tocd"><summary>本页目录 <i>11 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 中间件与云计算</a><a href="#sP">3 课件精讲（PPT）</a><a href="#sU">4 子章节精学</a><a href="#sM">5 记忆口诀</a><a href="#sQ">6 真题演练</a><a href="#sD">7 真题分布</a><a href="#sF">8 记忆卡片</a><a href="#sC">9 自测清单</a><a href="#sV">10 配套视频</a><a href="#sO">11 关联知识库</a></div></details>
+<div class="kwrow"><span class="kw">中间件</span><span class="kw">ODBC</span><span class="kw">JDBC</span><span class="kw">消息中间件</span><span class="kw">MOM</span><span class="kw">Kafka</span><span class="kw">事务中间件</span><span class="kw">CORBA</span><span class="kw">EJB</span><span class="kw">RPC</span><span class="kw">IaaS</span><span class="kw">PaaS</span><span class="kw">SaaS</span><span class="kw">NIST五特征</span><span class="kw">虚拟化</span><span class="kw">容器</span><span class="kw">Docker</span><span class="kw">Kubernetes</span><span class="kw">Serverless</span><span class="kw">FaaS</span><span class="kw">BaaS</span></div>
 </div>
 
 <section id="s1">
 <h2><span class="no">1</span>本页考点地图</h2>
 <p class="sub">左边是本页主线，右边是每个考点的抓手；点下方卡片名可直达该节。</p>
-<div class="card figure"><svg class="dg" viewBox="0 0 1000 540" role="img" aria-label="本页考点地图">
+<div class="card figure"><svg class="dg" viewBox="0 0 1000 464" role="img" aria-label="本页考点地图">
 <defs><marker id="mE" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 L7 4 L1 7 z" style="fill:var(--accent)"/></marker></defs>
-<rect x="14" y="227.0" width="190" height="86" rx="14" class="bx-a"/>
-<text x="109" y="255.0" text-anchor="middle" class="t-c" style="font-size:14px">中间件与新技术：老词（中</text>
-<text x="109" y="275.0" text-anchor="middle" class="t-c" style="font-size:14px">间件 / 云）+ 新词（物联</text>
-<text x="109" y="295.0" text-anchor="middle" class="t-c" style="font-size:14px">网 / 区块链 / 大模型）</text>
-<path d="M204 270.0 H224 V72.0 H240" class="ln-a" marker-end="url(#mE)"/>
+<rect x="14" y="199.0" width="190" height="66" rx="14" class="bx-a"/>
+<text x="109" y="227.0" text-anchor="middle" class="t-c" style="font-size:14px">中间件与云：都是「屏蔽差</text>
+<text x="109" y="247.0" text-anchor="middle" class="t-c" style="font-size:14px">异、提供统一接口」</text>
+<path d="M204 232.0 H224 V72.0 H240" class="ln-a" marker-end="url(#mE)"/>
 <rect x="244" y="12" width="742" height="120" rx="12" class="bx"/>
-<text x="260" y="36" class="t-c" style="font-size:14.5px">中间件五大类：「库、调、消、事、对」</text>
-<text x="262" y="60" class="t" style="font-size:12.8px">· 数据库访问：ODBC / JDBC（屏蔽数据库差异，让应用与数据库解耦）</text>
-<text x="262" y="79" class="t" style="font-size:12.8px">· 远程调用：RMI / gRPC / Dubbo（跨进程调用像本地方法）</text>
-<text x="262" y="98" class="t" style="font-size:12.8px">· 消息：MOM（Kafka / RabbitMQ）——异步通信、解耦、削峰</text>
+<text x="260" y="36" class="t-c" style="font-size:14.5px">中间件五大类</text>
+<text x="262" y="60" class="t" style="font-size:12.8px">· 数据库访问：ODBC / JDBC（屏蔽数据库差异）</text>
+<text x="262" y="79" class="t" style="font-size:12.8px">· 远程调用：RMI / gRPC / Dubbo（跨进程像本地调用）</text>
+<text x="262" y="98" class="t" style="font-size:12.8px">· 消息：MOM（Kafka / RabbitMQ）——异步、解耦、削峰</text>
 <text x="262" y="117" class="t" style="font-size:12.8px">· 事务：TPM（Tuxedo）；分布式对象：CORBA / EJB</text>
-<path d="M204 270.0 H224 V204.0 H240" class="ln-a" marker-end="url(#mE)"/>
-<rect x="244" y="144" width="742" height="120" rx="12" class="bx"/>
-<text x="260" y="168" class="t-c" style="font-size:14.5px">云计算：服务模式 · 部署模式 · 虚拟化</text>
-<text x="262" y="192" class="t" style="font-size:12.8px">· IaaS 给地皮、PaaS 给毛坯房、SaaS 给精装房（管得越少，抽象越高）</text>
-<text x="262" y="211" class="t" style="font-size:12.8px">· 部署模式：公有云 / 私有云 / 混合云 / 社区云</text>
-<text x="262" y="230" class="t" style="font-size:12.8px">· NIST 五特征：按需自助服务、广泛网络访问、资源池化、快速弹性、可计量服务</text>
-<text x="262" y="249" class="t" style="font-size:12.8px">· 虚拟化：全虚拟化 / 半虚拟化 / 硬件辅助 / OS 级容器；容器 vs VM；Serverless = FaaS + BaaS + 冷启动</text>
-<path d="M204 270.0 H224 V336.0 H240" class="ln-a" marker-end="url(#mE)"/>
-<rect x="244" y="276" width="742" height="120" rx="12" class="bx"/>
-<text x="260" y="300" class="t-c" style="font-size:14.5px">物联网与区块链</text>
-<text x="262" y="324" class="t" style="font-size:12.8px">· 物联网三层：感知层（RFID / 传感器）→ 网络层（NB-IoT / LoRa）→ 应用层（四层口径加「平台层」）</text>
-<text x="262" y="343" class="t" style="font-size:12.8px">· 区块链五特征：去中心化、不可篡改、可追溯、伪匿名、共识信任</text>
-<text x="262" y="362" class="t" style="font-size:12.8px">· 技术组成：共识机制（PoW / PoS / PBFT）+ 密码学（哈希 / 非对称 / 签名）+ 链式账本 + P2P / 智能合约</text>
-<text x="262" y="381" class="t" style="font-size:12.8px">· 企业场景一律联盟链：性能、隐私、合规 vs 公有链</text>
-<path d="M204 270.0 H224 V468.0 H240" class="ln-a" marker-end="url(#mE)"/>
-<rect x="244" y="408" width="742" height="120" rx="12" class="bx"/>
-<text x="260" y="432" class="t-c" style="font-size:14.5px">大模型与数字孪生</text>
-<text x="262" y="456" class="t" style="font-size:12.8px">· 微调改能力与风格（参数变）；RAG 补知识与事实（参数不变，靠检索）</text>
-<text x="262" y="475" class="t" style="font-size:12.8px">· 治幻觉：RAG 给依据 + 约束输出格式 + 人工校验（不是靠更大的模型）</text>
-<text x="262" y="494" class="t" style="font-size:12.8px">· AIGC 进架构 = 概率性服务依赖：超时降级 / 成本限流 / 输出校验 / 数据不出域</text>
-<text x="262" y="513" class="t" style="font-size:12.8px">· 数字孪生四级成熟度：以虚代实 → 以虚映实 → 以虚预实 → 以虚控实</text>
+<path d="M204 232.0 H224 V194.5 H240" class="ln-a" marker-end="url(#mE)"/>
+<rect x="244" y="144" width="742" height="101" rx="12" class="bx"/>
+<text x="260" y="168" class="t-c" style="font-size:14.5px">云计算三服务模式</text>
+<text x="262" y="192" class="t" style="font-size:12.8px">· IaaS 给地皮（计算 / 存储 / 网络）、PaaS 给毛坯房（中间件 / 数据库 / 运行环境）、SaaS 给精装房（软件</text>
+<text x="262" y="211" class="t" style="font-size:12.8px">直接用）</text>
+<text x="262" y="230" class="t" style="font-size:12.8px">· 部署模式：公有云 / 私有云 / 混合云 / 社区云</text>
+<path d="M204 232.0 H224 V307.5 H240" class="ln-a" marker-end="url(#mE)"/>
+<rect x="244" y="257" width="742" height="101" rx="12" class="bx"/>
+<text x="260" y="281" class="t-c" style="font-size:14.5px">NIST 五特征与虚拟化</text>
+<text x="262" y="305" class="t" style="font-size:12.8px">· 按需自助服务、广泛网络访问、资源池化、快速弹性、可计量服务</text>
+<text x="262" y="324" class="t" style="font-size:12.8px">· 虚拟化：全虚拟化 / 半虚拟化 / 硬件辅助 / OS 级容器</text>
+<text x="262" y="343" class="t" style="font-size:12.8px">· 容器共享内核秒级启动；VM 独立内核分钟启动</text>
+<path d="M204 232.0 H224 V411.0 H240" class="ln-a" marker-end="url(#mE)"/>
+<rect x="244" y="370" width="742" height="82" rx="12" class="bx"/>
+<text x="260" y="394" class="t-c" style="font-size:14.5px">Serverless 定位</text>
+<text x="262" y="418" class="t" style="font-size:12.8px">· FaaS + BaaS + Serverless 容器；免运维、弹性到 0、事件驱动、按执行计费</text>
+<text x="262" y="437" class="t" style="font-size:12.8px">· 代价：冷启动、时长上限、无状态、并发限制、厂商锁定</text>
 </svg></div>
-<div class="cardnav"><a href="#c1">中间件与云计算</a><a href="#c2">物联网与区块链</a><a href="#c3">大模型与数字孪生</a></div>
-<div class="callout"><p><b>两个最容易混的点：</b>① 「实现异构系统异步通信与解耦」→ <b>消息中间件（MOM）</b>，「屏蔽数据库差异」→ <b>数据库访问中间件</b>；② <b>微调 vs RAG</b>：问「如何让模型回答企业内部文档」→ 优先 <b>RAG</b>（成本低、可更新、可溯源），微调是改能力与风格。数字孪生没有实时数据同步就只是三维动画。</p></div>
+<div class="cardnav"><a href="#c1">中间件与云计算</a></div>
+<div class="callout"><p><b>两个高频点：</b>① 「异构系统异步通信与解耦」→ <b>消息中间件（MOM）</b>；「屏蔽数据库差异」→ <b>数据库访问中间件</b>。② 容器 vs 虚拟机：容器共享宿主机内核、秒级启动、隔离弱；虚拟机独立内核、分钟级启动、隔离强。</p></div>
 </section>
 
 <section id="c1">
@@ -1673,60 +1668,12 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <ol><li>中间件分类匹配（给需求选中间件类型）</li><li>IaaS/PaaS/SaaS 判断（「用户只需管理应用与数据」→ PaaS）</li><li>云计算五特征</li><li>容器与虚拟机的区别</li><li>Serverless 的适用场景与代价</li></ol>
 </div></section>
 
-<section id="c2">
-<h2><span class="no">3</span><span class="ht">物联网与区块链</span><span class="stars" style="--v:2" role="img" aria-label="本卡重要程度 2.0 / 5 · 熟悉" title="本卡重要程度 2.0 / 5 · 熟悉"></span></h2>
-<div class="md">
-<p class="sec-lead"><b>物联网把「物」变成数据源，区块链把「信任」变成算法。 前者解决「感知与连接」，后者解决「多方协作时谁说了算」——两者都是「把物理世界与业务系统接起来」的技术，但一个管采集，一个管记账。</b></p>
-<div class="callout"><p><b>为什么是这样：</b></p><p>因为物联网的价值不在设备，在<b>数据从端到云的完整链路</b>（感知 → 传输 → 处理 → 应用），任何一层断裂都无价值。而区块链的价值不在「链」，在<b>在互不信任的多方之间建立一致账本</b>——它用「分布式共识 + 密码学 + 链式结构」替代了「中心机构的背书」。理解这两句，所有相关选择题都能推出来。</p></div>
-<h3 id="c2-1">一、物联网三层架构（必背，考试只认这三层）<span class="stars" style="--v:2" role="img" aria-label="本小节重要程度 2.0 / 5 · 熟悉" title="本小节重要程度 2.0 / 5 · 熟悉"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>层</th><th>职责</th><th>关键技术</th></tr></thead><tbody><tr><td><b>感知层</b></td><td>采集物理世界数据</td><td>传感器、RFID、二维码、摄像头、GPS</td></tr><tr><td><b>网络层</b></td><td>传输数据</td><td>移动网（4G/5G）、NB-IoT、LoRa、ZigBee、以太网</td></tr><tr><td><b>应用层</b></td><td>处理与业务呈现</td><td>云平台、大数据分析、行业应用</td></tr></tbody></table></div>
-<div class="callout"><p>教材另有<b>四层口径</b>：感知层、网络层、<b>平台层（支撑层）</b>、应用层。<b>答题时三层最稳，若题目出现「平台层」就按四层答。</b> <b>易错</b>：<b>RFID 在感知层，不在网络层</b>；<b>NB-IoT / LoRa 在网络层</b>（它们是传输技术，不是传感器）。</p></div>
-<p><b>物联网的关键特征</b>：全面感知、可靠传输、智能处理。</p>
-<h3 id="c2-2">二、区块链：五个特征（必背）<span class="stars" style="--v:2" role="img" aria-label="本小节重要程度 2.0 / 5 · 熟悉" title="本小节重要程度 2.0 / 5 · 熟悉"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>特征</th><th>含义</th></tr></thead><tbody><tr><td><b>去中心化</b></td><td>无中心机构，节点对等，任一节点故障不影响系统</td></tr><tr><td><b>不可篡改</b></td><td>区块以哈希链相连，改一个块需重算后续所有块</td></tr><tr><td><b>可追溯</b></td><td>每一笔交易都有时间戳与链条路径</td></tr><tr><td><b>公开透明（可审计）</b></td><td>账本对参与方可见（公有链完全公开）</td></tr><tr><td><b>集体维护 / 共识</b></td><td>由多数节点共识确认，非单方记账</td></tr></tbody></table></div>
-<div class="callout"><p><b>区块链 ≠ 比特币</b>：比特币是区块链的<b>第一个应用</b>。同理<b>区块链 ≠ 分布式数据库</b>——前者是多<b>方</b>互不信任下的共识，后者是<b>单一主体</b>内的数据分布。</p></div>
-<p><b>三种类型：</b></p>
-<div class="tbl"><table class="small"><thead><tr><th>类型</th><th>准入</th><th>典型场景</th></tr></thead><tbody><tr><td><b>公有链</b></td><td>任何人可参与</td><td>加密货币</td></tr><tr><td><b>联盟链</b></td><td><b>需授权，多机构共同维护</b></td><td><b>企业级应用主流</b>（供应链、金融）</td></tr><tr><td><b>私有链</b></td><td>单一组织内部</td><td>内部审计、存证</td></tr></tbody></table></div>
-<div class="callout"><p><b>企业场景几乎一律答联盟链</b>——这是案例/论文里最容易被追问的点：「为什么不用公有链？」→ 因为<b>性能、隐私与合规</b>要求。</p></div>
-<h3 id="c2-3">三、区块链的核心技术组成（四块）<span class="stars" style="--v:1.5" role="img" aria-label="本小节重要程度 1.5 / 5 · 略看" title="本小节重要程度 1.5 / 5 · 略看"></span></h3>
-<ol><li><b>分布式账本</b>（每个节点存全量或部分账本）</li><li><b>共识机制</b>（PoW 工作量证明、PoS 权益证明、PBFT 拜占庭容错、Raft）</li><li><b>密码学</b>（哈希函数保证完整性、数字签名保证不可抵赖）</li><li><b>智能合约</b>（代码化的自动执行条款）</li></ol>
-<div class="callout"><p><b>共识机制对比（会考）</b>：<b>PoW 安全但极耗能、TPS 低</b>；<b>PoS 省能但易致富者更富</b>；<b>PBFT 高 TPS、适合联盟链，但节点数受限</b>（通常几十个）。</p></div>
-<h3 id="c2-4">四、区块链与已有架构的关系（论文可用）<span class="stars" style="--v:1.5" role="img" aria-label="本小节重要程度 1.5 / 5 · 略看" title="本小节重要程度 1.5 / 5 · 略看"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>传统方案</th><th>区块链方案</th><th>差异根源</th></tr></thead><tbody><tr><td>中心数据库 + 对账</td><td>共享账本</td><td>消除对账成本，但牺牲性能与灵活性</td></tr><tr><td>中心机构背书</td><td>算法背书</td><td>信任从「机构」转为「数学」</td></tr><tr><td>单方写入</td><td>多方共识写入</td><td>写入延迟上升（TPS 下降）</td></tr></tbody></table></div>
-<div class="callout"><p><b>论文里的正确用法</b>：不要吹「上链解决一切」，要写<b>「仅在需要多方互信且对账成本高的环节引入区块链，与既有中心化系统并存」</b>——这是评审最认可的工程判断。</p></div>
-<h3 id="c2-5">五、其他未来技术速览（可能各考 1 题）<span class="stars" style="--v:1.5" role="img" aria-label="本小节重要程度 1.5 / 5 · 略看" title="本小节重要程度 1.5 / 5 · 略看"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>技术</th><th>一句话</th></tr></thead><tbody><tr><td><b>数字孪生</b></td><td>物理实体的<b>虚拟镜像</b>，靠实时数据同步，用于仿真、预测、优化</td></tr><tr><td><b>边缘计算</b></td><td>把算力下沉到靠近数据源处，<b>降延迟、省带宽</b>；与云协同（云边协同）</td></tr><tr><td><b>5G 三场景</b></td><td><b>eMBB</b>（大带宽）、<b>URLLC</b>（低时延高可靠）、<b>mMTC</b>（海量连接）</td></tr><tr><td><b>RFID vs 二维码</b></td><td>RFID 无线电、可非接触批量读、可写入；二维码光学、成本极低、只读</td></tr></tbody></table></div>
-<h3 id="c2-6">真题怎么考</h3>
-<ol><li>物联网三层架构的职责与归属（RFID 在哪层）</li><li>区块链五特征判断</li><li>公有链/联盟链/私有链的场景选择</li><li>共识机制的特点对比</li><li>数字孪生、边缘计算的概念判断</li></ol>
-</div></section>
-
-<section id="c3">
-<h2><span class="no">4</span><span class="ht">大模型与数字孪生</span><span class="stars" style="--v:2" role="img" aria-label="本卡重要程度 2.0 / 5 · 熟悉" title="本卡重要程度 2.0 / 5 · 熟悉"></span></h2>
-<div class="md">
-<p class="sec-lead"><b>大模型是「用海量数据预训练出通用能力，再用少量数据适配具体任务」的范式；数字孪生是「物理实体的实时虚拟镜像」。前者改变软件的构建方式，后者改变系统的观测方式。</b></p>
-<div class="callout"><p><b>为什么是这样：</b></p><p>因为大模型的能力来自<b>规模</b>（参数、数据、算力三者同步放大后出现「涌现」），所以它的工程重心从「训练」转向「<b>推理部署与适配</b>」；而数字孪生的价值来自<b>同步精度</b>（模型与实体的数据延迟），所以它的工程重心在「<b>数据采集与模型校准</b>」，不在建模本身。</p></div>
-<h3 id="c3-1">一、大模型关键概念（选择题为主）<span class="stars" style="--v:2" role="img" aria-label="本小节重要程度 2.0 / 5 · 熟悉" title="本小节重要程度 2.0 / 5 · 熟悉"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>概念</th><th>含义</th></tr></thead><tbody><tr><td><b>预训练（Pre-training）</b></td><td>在海量通用语料上自监督学习，获得通用语言能力</td></tr><tr><td><b>微调（Fine-tuning）</b></td><td>用领域数据调整参数，适配具体任务</td></tr><tr><td><b>SFT（指令微调）</b></td><td>用「指令-回答」对训练，让模型学会听指令</td></tr><tr><td><b>RLHF</b></td><td>基于人类反馈的强化学习，对齐人类偏好</td></tr><tr><td><b>Prompt Engineering</b></td><td>不改参数，靠设计输入提示提升效果</td></tr><tr><td><b>RAG（检索增强生成）</b></td><td><b>先检索知识库再生成</b>，解决幻觉与知识时效</td></tr><tr><td><b>幻觉（Hallucination）</b></td><td>模型生成看似合理但事实错误的内容</td></tr><tr><td><b>LoRA / PEFT</b></td><td>低秩适配等<b>参数高效微调</b>，只训少量参数</td></tr><tr><td><b>量化（Quantization）</b></td><td>降低参数精度（FP16→INT8/INT4）以减小体积、加速推理</td></tr><tr><td><b>蒸馏（Distillation）</b></td><td>大模型教小模型，压缩能力</td></tr><tr><td><b>MoE（混合专家）</b></td><td>每次只激活部分专家网络，<b>参数多但计算省</b></td></tr><tr><td><b>上下文窗口</b></td><td>单次能处理的 token 上限，决定「记忆长度」</td></tr></tbody></table></div>
-<div class="callout"><p><b>最高频的概念辨析</b>： - <b>微调 vs RAG</b>：微调改<b>能力与风格</b>（参数变了），RAG 补<b>知识与事实</b>（参数没变，靠检索）。<b>问「如何让模型回答企业内部文档的问题」→ RAG 优先</b>（成本低、可更新、可溯源）。 - <b>微调 vs 提示工程</b>：能靠提示解决就不微调（成本差一个数量级）。 - <b>幻觉的根治手段</b>：RAG（给依据）+ 约束输出格式 + 人工校验，<b>不是靠「更大的模型」</b>。</p></div>
-<h3 id="c3-2">二、AIGC 与落地形态<span class="stars" style="--v:1.5" role="img" aria-label="本小节重要程度 1.5 / 5 · 略看" title="本小节重要程度 1.5 / 5 · 略看"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>形态</th><th>说明</th></tr></thead><tbody><tr><td><b>AIGC</b></td><td>AI 生成内容（文本、图像、代码、音视频）</td></tr><tr><td><b>Agent（智能体）</b></td><td>大模型 + 工具调用 + 规划，能自主完成任务链</td></tr><tr><td><b>多模态</b></td><td>统一处理文本/图像/音频</td></tr><tr><td><b>MaaS（模型即服务）</b></td><td>按 API 调用计费，模型不落地到本地</td></tr></tbody></table></div>
-<div class="callout"><p><b>架构视角的关键判断</b>：大模型在系统里的位置是<b>「一个新的、概率性的服务依赖」</b>——所以架构上必须考虑：<b>超时与降级、成本与限流、输出不可信（需校验）、隐私（数据不出域）</b>。这四点是论文里写「AI 集成」的得分点，比吹参数规模有用得多。</p></div>
-<h3 id="c3-3">三、数字孪生的四要素<span class="stars" style="--v:1.5" role="img" aria-label="本小节重要程度 1.5 / 5 · 略看" title="本小节重要程度 1.5 / 5 · 略看"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>要素</th><th>说明</th></tr></thead><tbody><tr><td><b>物理实体</b></td><td>真实对象（设备、产线、城市）</td></tr><tr><td><b>虚拟模型</b></td><td>实体的数字化镜像（几何 + 物理 + 行为 + 规则）</td></tr><tr><td><b>数据连接</b></td><td>实时双向数据通道（传感器 → 模型 → 指令回传）</td></tr><tr><td><b>服务/应用</b></td><td>仿真预测、状态监控、优化决策</td></tr></tbody></table></div>
-<div class="callout"><p><b>数字孪生 ≠ 三维建模</b>：建模只是「虚拟模型」的一部分，<b>没有实时数据同步的三维模型不是孪生，只是动画。</b> 这句话是概念判断题的标准判据。 <b>四级成熟度</b>（常考序）：<b>以虚代实</b>（仿真）→ <b>以虚映实</b>（监控）→ <b>以虚预实</b>（预测）→ <b>以虚控实</b>（闭环控制）。</p></div>
-<h3 id="c3-4">四、与其他技术的关系（一句话串联）<span class="stars" style="--v:1.5" role="img" aria-label="本小节重要程度 1.5 / 5 · 略看" title="本小节重要程度 1.5 / 5 · 略看"></span></h3>
-<ul><li>数字孪生 ← 依赖 <b>物联网</b>（采集）+ <b>大数据</b>（存储与训练）+ <b>AI/大模型</b>（预测与推理）+ <b>边缘计算</b>（低延迟闭环）</li><li>大模型 ← 依赖 <b>云计算</b>（训练算力）+ <b>向量数据库</b>（RAG 检索，见 <a class="wl" href="https://lujaywang.github.io/">NoSQL与多模型数据库</a>）</li></ul>
-<div class="callout"><p>这四个箭头的方向，就是案例题问「数字孪生需要哪些技术支撑」的标准答案结构。</p></div>
-<h3 id="c3-5">真题怎么考</h3>
-<ol><li>概念判断（RAG、微调、幻觉、MoE）</li><li>「让模型掌握企业内部知识，最优方案」→ RAG</li><li>数字孪生四要素与四级成熟度</li><li>大模型在系统中的非功能风险（延迟、成本、可靠性）</li></ol>
-</div></section>
-
 <section id="sP">
-<h2><span class="no">5</span>课件精讲：希赛 PPT 这一章怎么讲</h2>
+<h2><span class="no">3</span>课件精讲：希赛 PPT 这一章怎么讲</h2>
 <p class="sub">对照希赛《精讲课件》逐页整理：保留原知识卡里的重要内容，下面补上课件强调的口径、数字、例题与答题话术。带「PPT 例题」的是课件原题。</p>
 <div class="md">
 <h4>一、课件定位：中间件在旧版第 7 章，新技术散在各章<span class="stars" style="--v:2" role="img" aria-label="本块重要程度 2.0 / 5 · 熟悉" title="本块重要程度 2.0 / 5 · 熟悉"></span></h4>
-<ul><li>2023 精讲课件<b>没有单独的「中间件与新技术」章</b>：中间件在<b>第 7 章「构件与中间件技术」（★）</b>里（中间件概念 + 优点 + 分类三页）；云计算 / 云原生在<b>第 8 章案例架构</b>、物联网在<b>第 5 章计算机网络</b>、区块链在<b>第 11 章安全架构</b>、Serverless 只在云原生「架构模式」里点名。</li><li>因此本页的课件精讲 = <b>中间件三张原表</b>（这一块课件讲得最实）+ 其余新技术按「课件出现处的口径」汇总，避免与 S10（云原生）/ S21（网络）/ S11（安全）重复展开。</li></ul>
+<ul><li>2023 精讲课件<b>没有单独的「中间件与新技术」章</b>：中间件在<b>第 7 章「构件与中间件技术」（★）</b>里（中间件概念 + 优点 + 分类三页）；云计算 / 云原生在<b>第 8 章案例架构</b>、物联网在<b>第 5 章计算机网络</b>、区块链在<b>第 11 章安全架构</b>、Serverless 只在云原生「架构模式」里点名。</li><li>因此本页的课件精讲 = <b>中间件三张原表</b>（这一块课件讲得最实）+ 其余新技术按「课件出现处的口径」汇总，避免与 S46（云原生）/ S28（网络）/ S11（安全）重复展开。</li></ul>
 <h4>二、中间件：定义与定位（第 7 章原话）<span class="stars" style="--v:3" role="img" aria-label="本块重要程度 3.0 / 5 · 常考" title="本块重要程度 3.0 / 5 · 常考"></span></h4>
 <ul><li><b>中间件是一类构件</b>，也是<b>一类系统软件</b>；它位于<b>应用程序</b>与<b>操作系统 / 硬件平台</b>之间，向下屏蔽异构平台差异、向上提供通用服务。</li><li>三个作用十二个字：<b>简化结构、屏蔽差异、利于复用</b>（应用只写业务，系统级共性交给中间件）。</li><li>与「构件」的关系：构件是组装单元、可独立部署、由第三方组装；中间件是<b>为构件提供运行支撑的共性服务层</b>，两者都服务于<b>软件复用</b>。</li></ul>
 <h4>三、采用中间件技术的七点优点（课件原表）<span class="stars" style="--v:2.5" role="img" aria-label="本块重要程度 2.5 / 5 · 次常考" title="本块重要程度 2.5 / 5 · 次常考"></span></h4>
@@ -1734,16 +1681,13 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <h4>四、中间件分类（课件原表，九个都认得出）<span class="stars" style="--v:3" role="img" aria-label="本块重要程度 3.0 / 5 · 常考" title="本块重要程度 3.0 / 5 · 常考"></span></h4>
 <div class="tbl"><table class="small"><thead><tr><th>类别</th><th>课件给的定位 / 例子</th></tr></thead><tbody><tr><td>通信处理（消息）中间件</td><td><b>可靠、高效、实时、跨平台通信</b>；如 eLink、<b>MQSeries</b>（对应现在的 Kafka / RocketMQ）</td></tr><tr><td>事务处理（交易）中间件</td><td><b>事务分发、负载均衡</b>；如 <b>Tuxedo</b></td></tr><tr><td>数据存取管理中间件</td><td>虚拟缓冲存取、格式转换、解压等（对应 ODBC / JDBC）</td></tr><tr><td>Web 服务器中间件</td><td>负载均衡、缓存、安全性等功能</td></tr><tr><td>安全中间件</td><td>加密、认证等</td></tr><tr><td>跨平台和架构中间件</td><td>解决跨平台问题，如 <b>CORBA</b></td></tr><tr><td>专用平台中间件</td><td>为特定应用领域设计领域参考模式，建立相应架构</td></tr><tr><td>网络中间件</td><td>网管、接入、网络测试、虚拟缓冲等</td></tr></tbody></table></div>
 <div class="callout"><p><b>判别技巧：</b> 题干出现「消息队列 / 异步可靠通信」→ 通信处理（消息）中间件；出现「交易分发、负载均衡、保证事务」→ 事务处理中间件；出现「屏蔽数据库差异、统一 SQL 接口」→ 数据存取管理中间件；出现「屏蔽 OS / 硬件 / 语言差异、跨平台调用」→ 跨平台和架构中间件（CORBA）。</p></div>
-<h4>五、其它新技术的「课件口径」速记（细节见 S10 / S11 / S21）<span class="stars" style="--v:1.5" role="img" aria-label="本块重要程度 1.5 / 5 · 略看" title="本块重要程度 1.5 / 5 · 略看"></span></h4>
-<ul><li><b>云计算（第 8 章）</b>：定义 = 集合大量计算设备和资源、<b>对用户屏蔽底层差异</b>的分布式处理架构，<b>用户与提供服务的资源相分离</b>；优点 = 超大规模、虚拟化、高可靠性、高可伸缩性、按需服务、成本低；<b>IaaS &lt; PaaS &lt; SaaS</b>（封装程度递增）；部署 = 公有云 / 私有云 / 混合云；五层 = 应用层、管理层、用户访问层、平台层、资源层。</li><li><b>云原生（第 8 章）</b>：以<b>容器、微服务、DevOps</b> 等为基础的云技术产品体系；<b>四要素 = 容器 + 微服务 + DevOps + 持续交付</b>；七原则含<b>零信任</b>；七模式含<b>服务网格 Mesh、Serverless、存储计算分离、分布式事务</b>；三反模式（庞大单体、硬拆微服务、缺乏自动化）。</li><li><b>物联网（第 5 章）</b>：三层 = <b>感知层</b>（二维码、RFID、摄像头、传感器）→ <b>网络层</b>（传递与处理信息）→ <b>应用层</b>（信息处理与人机交互）；<b>RFID = 标签 + 阅读器 + 天线</b>。</li><li><b>区块链（第 11 章）</b>：去中心化、开放性、自治性、安全（改数据需改 51% 节点）、匿名性；共识 <b>PoW（比特币）/ PoS / DPoS</b>；每块含「本块哈希 + 前块哈希」的<b>哈希链</b>防篡改。</li></ul>
-<div class="callout"><p><b>本页取舍说明：</b> 课件（2023 精讲）未涉及 <b>大模型 / AIGC / 数字孪生 / 边缘计算 / BaaS / FaaS 细节</b>，这些属近年新增考点，本页原有知识卡（RAG、微调、数字孪生三要素、边缘计算 vs 云）<b>全部保留</b>，且综合知识以「概念辨析」为主，别因课件没讲就删。</p></div>
 </div>
 </section>
 
 <section id="sU">
-<h2><span class="no">6</span>子章节精学：知识点 · 考点 · 举例 · 口诀 · 宫殿</h2>
-<p class="sub">把本页正文与课件精讲重新拆成 <b>5 个</b>子章节（过细、过简单的条目按关联性合并），每个子章节配上 <b>星级</b> + <b>知识点 / 考点 / 举例 / 口诀 / 宫殿</b> 五样东西。本页记忆宫殿：<b>未来科技馆</b>——一楼管廊（中间件）→ 二楼云层（三服务 / 五特征 / 虚拟化）→ 三楼感知与网络层（物联网）→ 四楼账本厅（区块链）→ 五楼智能厅（大模型 / AIGC / 数字孪生）。</p>
-<div class="ujump"><a href="#u1"><span class="un">1</span>中间件：定义、七优点、九分类<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="#u2"><span class="un">2</span>云计算三服务、五特征、虚拟化与容器<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a><a href="#u3"><span class="un">3</span>物联网三层架构与 RFID<span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span></a><a href="#u4"><span class="un">4</span>区块链五特征与核心技术<span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span></a><a href="#u5"><span class="un">5</span>大模型、AIGC 与数字孪生<span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span></a></div>
+<h2><span class="no">4</span>子章节精学：知识点 · 考点 · 举例 · 口诀 · 宫殿</h2>
+<p class="sub">把本页正文与课件精讲重新拆成 <b>2 个</b>子章节（过细、过简单的条目按关联性合并），每个子章节配上 <b>星级</b> + <b>知识点 / 考点 / 举例 / 口诀 / 宫殿</b> 五样东西。本页记忆宫殿：<b>未来科技馆·管廊</b>——一楼管廊（中间件定义、七优点、九分类）→ 二楼云层（三服务 / 五特征 / 虚拟化与容器）。</p>
+<div class="ujump"><a href="#u1"><span class="un">1</span>中间件：定义、七优点、九分类<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="#u2"><span class="un">2</span>云计算三服务、五特征、虚拟化与容器<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a></div>
 <div class="ugrid">
 <article class="ucard">
 <h3 id="u1"><span class="un">1</span> <span class="ut">中间件：定义、七优点、九分类</span><span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span><a class="usrc" href="#c1-1">正文 c1-1 ↑</a></h3>
@@ -1765,99 +1709,68 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <div class="ub ub-pl"><span class="uk">宫殿</span><div class="uv">【二楼云层】大厅三间样板房：空房间（IaaS）、带水电毛坯（PaaS）、摆好家具的精装（SaaS）；墙上一块五角星牌：按需、宽带、池化、弹性、计量；走廊两排房子：一排集装箱小屋共用一个大厨房（容器），一排独栋套房各自开伙（VM）。</div></div>
 </div>
 </article>
-<article class="ucard">
-<h3 id="u3"><span class="un">3</span> <span class="ut">物联网三层架构与 RFID</span><span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span><a class="usrc" href="#c2-1">正文 c2-1 ↑</a></h3>
-<div class="ug">
-<div class="ub ub-kp"><span class="uk">知识点</span><div class="uv"><b>感知层</b>（传感器、<b>RFID</b>、二维码、摄像头、GPS）→ <b>网络层</b>（移动网、<b>NB-IoT、LoRa</b>、ZigBee、以太网）→ <b>应用层</b>（云平台、大数据分析、行业应用）；教材另有四层口径（多一个<b>平台层 / 支撑层</b>）。关键特征：<b>全面感知、可靠传输、智能处理</b>。<b>RFID</b> 靠射频识别标签，在感知层，不在网络层。</div></div>
-<div class="ub ub-ex"><span class="uk">考点</span><div class="uv">必考「RFID 属于哪层」「NB-IoT / LoRa 属于哪层」「物联网三层各举一例」「四层时多了哪层（平台层）」；「物联网就是传感器网络」是错项。</div></div>
-<div class="ub ub-eg"><span class="uk">举例</span><div class="uv">智能手环测心率：贴着皮肤兜一圈的传感器和 RFID 是感知（感）、把数据经 NB-IoT 传出去是网络（传）、云端算睡眠分数给你看是应用（用）——「感、传、用」。</div></div>
-<div class="ub ub-mn"><span class="uk">口诀</span><div class="uv">感、网、用：感知层采数（RFID）、网络层传数（NB-IoT）、应用层用数</div></div>
-<div class="ub ub-pl"><span class="uk">宫殿</span><div class="uv">【三楼感知与网络层】三楼门口先过一道「感知闸」：传感器、RFID 标签、二维码、摄像头挂在墙上；穿过闸机是一条「网络走廊」，写着 NB-IoT、LoRa、ZigBee；走廊尽头「应用大厅」，屏幕上放着云平台和各行业应用；大厅侧门挂着「平台层（四层口径）」。</div></div>
-</div>
-</article>
-<article class="ucard">
-<h3 id="u4"><span class="un">4</span> <span class="ut">区块链五特征与核心技术</span><span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span><a class="usrc" href="#c2-2">正文 c2-2 ↑</a></h3>
-<div class="ug">
-<div class="ub ub-kp"><span class="uk">知识点</span><div class="uv">五个特征：<b>去中心化、不可篡改、可追溯、开放 / 伪匿名、共识信任</b>。四块核心技术：<b>分布式账本（哈希链 / 区块 + 链）、密码学（非对称加密 + 数字签名 / 哈希）、共识机制（PoW、PoS、DPoS、PBFT）、智能合约</b>。每个区块含前一区块哈希、时间戳、交易 Merkle 根；<b>默克尔树</b>用于快速校验。</div></div>
-<div class="ub ub-ex"><span class="uk">考点</span><div class="uv">必考「区块里有什么」「改了一个区块会怎样（后面全对不上 = 不可篡改）」「PoW / PoS 的区别」「区块链适合什么场景（多方互不信任、需要共同记账）」。</div></div>
-<div class="ub ub-eg"><span class="uk">举例</span><div class="uv">像一群人共同记一本账：每人手里都有一模一样的一本（去中心），每页末尾写上上一页内容的指纹（哈希链）；想改一页，后面每一页的指纹全对不上，且大多数人手里还是原版——改不了。</div></div>
-<div class="ub ub-mn"><span class="uk">口诀</span><div class="uv">区块链五特征：去中、不可改、可追溯、伪匿名、共识信任；四技术：账本、密码、共识、合约</div></div>
-<div class="ub ub-pl"><span class="uk">宫殿</span><div class="uv">【四楼账本厅】大厅挂满一模一样的账本（每人一本）；每本每页下沿印着一串指纹（哈希），页与页用锁链扣起来（链）；墙上五个大词：去中、不可改、可追溯、伪匿名、共识信任；四根柱子：分布式账本、密码学、共识机制、智能合约；角落一棵倒挂的「默克尔树」。</div></div>
-</div>
-</article>
-<article class="ucard">
-<h3 id="u5"><span class="un">5</span> <span class="ut">大模型、AIGC 与数字孪生</span><span class="stars" style="--v:2" role="img" aria-label="本子章节重要程度 2.0 / 5 · 熟悉" title="本子章节重要程度 2.0 / 5 · 熟悉"></span><a class="usrc" href="#c3-1">正文 c3-1 ↑</a></h3>
-<div class="ug">
-<div class="ub ub-kp"><span class="uk">知识点</span><div class="uv"><b>大模型</b>：Transformer 架构、预训练 + 微调（SFT）、<b>RAG（检索增强生成）</b>补知识、<b>幻觉与校验</b>；<b>AIGC</b>：用生成式模型产出文本 / 图像 / 视频 / 代码；<b>数字孪生</b>：物理实体的虚拟映射，四步：<b>数字化 → 映射 → 预测 → 控制</b>（建模、实时数据、仿真、反馈）；<b>边缘计算 / 5G / 物联网</b>是它的数据管道。</div></div>
-<div class="ub ub-ex"><span class="uk">考点</span><div class="uv">新增考点，选择题为主：「微调改能力、RAG 补知识」「大模型幻觉怎么缓解（RAG + 校验）」「数字孪生的四个阶段」；案例若问「数字孪生怎么落地」，答「传感器采集 → 模型映射 → 仿真预测 → 反馈控制」。</div></div>
-<div class="ub ub-eg"><span class="uk">举例</span><div class="uv">大模型像博学但会「编」的实习生：先学完整个图书馆（预训练），再按岗位培训（微调）；遇到没背过的资料就让它先查手册再回答（RAG），别让他瞎编（幻觉校验）。数字孪生像给一座桥建一个「双胞胎模型」：实时同步数据、模拟车流、预测裂缝、再回头提醒限流。</div></div>
-<div class="ub ub-mn"><span class="uk">口诀</span><div class="uv">微调改能力，RAG 补知识，幻觉靠校验；数字孪生四级：代、映、预、控</div></div>
-<div class="ub ub-pl"><span class="uk">宫殿</span><div class="uv">【五楼智能厅】左边一台巨型「大模型」机柜：上面插着「Transformer」插头，旁边一条「微调调音台」，墙上贴着「幻觉请校验」；右边一个玻璃罩里是一辆实体小火车的双胞胎虚拟车，四个工位依次写着「代、映、预、控」；远处有一块「AIGC 画板」。</div></div>
-</div>
-</article>
 </div>
 </section>
 
 <section id="sM">
-<h2><span class="no">7</span>记忆口诀（8 条）</h2>
+<h2><span class="no">5</span>记忆口诀（5 条）</h2>
 <p class="sub">每条口诀对应上面某一节；先出声读三遍，再闭眼回想它展开的是哪几条。</p>
 <div class="mnemo-grid">
 <div class="mnemo"><span class="seal">一</span><div><p class="line">中间件五类：库、调、消、事、对</p><small>数据库访问 / 远程调用 / 消息 / 事务 / 分布式对象。</small></div></div>
 <div class="mnemo"><span class="seal">二</span><div><p class="line">异构异步解耦找消息，屏蔽数据库差异找数据库访问中间件</p><small>两条最常考的「给场景选中间件」。</small></div></div>
 <div class="mnemo"><span class="seal">三</span><div><p class="line">IaaS 给地皮、PaaS 给毛坯房、SaaS 给精装房</p><small>NIST 五特征：自助、宽带、池化、弹性、计量。</small></div></div>
 <div class="mnemo"><span class="seal">四</span><div><p class="line">容器共享内核秒级起，VM 独立内核分钟起</p><small>容器隔离弱、镜像小，适合云原生弹性。</small></div></div>
-<div class="mnemo"><span class="seal">五</span><div><p class="line">物联网三层：感知（RFID）、网络（NB-IoT / LoRa）、应用</p><small>四层口径在感知与网络之间多一个平台层。</small></div></div>
-<div class="mnemo"><span class="seal">六</span><div><p class="line">区块链五特征：去中、不可改、可追溯、伪匿名、共识信任</p><small>企业一律联盟链；PoW 耗能低 TPS、PBFT 高 TPS 适合联盟链。</small></div></div>
-<div class="mnemo"><span class="seal">七</span><div><p class="line">微调改能力，RAG 补知识，幻觉靠 RAG + 校验</p><small>AIGC 是概率性依赖：超时降级、成本限流、输出校验、数据不出域。</small></div></div>
-<div class="mnemo"><span class="seal">八</span><div><p class="line">数字孪生四级：代、映、预、控</p><small>以虚代实（仿真）→ 以虚映实（监控）→ 以虚预实（预测）→ 以虚控实（闭环控制）。</small></div></div>
+<div class="mnemo"><span class="seal">五</span><div><p class="line">Serverless 三形态：FaaS、BaaS、Serverless 容器</p><small>五代价：冷启动、时长、无状态、并发、锁定。</small></div></div>
 </div>
 </section>
 
 <section id="sQ">
-<h2><span class="no">8</span>真题演练（13 题）</h2>
+<h2><span class="no">6</span>真题演练（6 题）</h2>
 <p class="sub">点选项即判对错、出解析。全部来自本地真题库（2020下–2026上，共 9 套）；2025下、2026上为考生回忆版，题干可能不完整。</p>
-<div class="scorebar"><span id="score">已答 0/13 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
+<div class="scorebar"><span id="score">已答 0/6 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
 <div id="quiz"></div>
 <p class="figcap" style="margin-top:10px">口径说明：只选与本页考点直接相关的综合知识题；多问题只取其中一题；已避开 07 / 08 两页用过的题；2024下 65–69 题干为来源重构版（已标「来源重构」）；2024上 64 / 68 / 73 / 75 原库缺解析或缺选项，未收录。</p>
 </section>
 
 <section id="sD">
-<h2><span class="no">9</span>真题分布（综合 · 案例 · 论文）</h2>
+<h2><span class="no">7</span>真题分布（综合 · 案例 · 论文）</h2>
 <p class="sub">综合知识按本页关键词从 9 套真题里命中的题数；案例 / 论文按题目与材料关键词自动匹配，用来判断「这一章在案例和论文里怎么考」。</p>
-<div class="tbl"><table class="small"><thead><tr><th>年份</th><th>本页相关综合知识题数</th></tr></thead><tbody><tr><td><b>2020下</b></td><td>4</td></tr><tr><td><b>2022下</b></td><td>2</td></tr><tr><td><b>2023下</b></td><td>1</td></tr><tr><td><b>2024上</b></td><td>4</td></tr><tr><td><b>2025上</b></td><td>2</td></tr></tbody></table></div>
-<h3>案例怎么考</h3><ul class="qlist"><li><span class="yr">2021下</span>Web应用 — 云平台智能家居（试题五）</li><li><span class="yr">2022下</span>嵌入式系统（宇航装备架构、故障检测与诊断）（试题三）</li><li><span class="yr">2022下</span>Web应用（MQTT协议、边缘计算、云计算）（试题五）</li><li><span class="yr">2025上</span>架构评估 — 在线大模型训练平台（试题一）</li><li><span class="yr">2025上</span>区块链（试题五）</li><li><span class="yr">2026上</span>智慧养老家居系统（物联网分层架构 + 时序数据库）（试题1）</li><li><span class="yr">2026上</span>智能安防 AIoT（感知 / 边缘 / AI 决策 / 应用四层）（试题4）</li></ul>
-<h3>论文怎么考</h3><ul class="qlist"><li><span class="yr">2020下</span>论云原生架构及其应用</li><li><span class="yr">2022下</span>论区块链技术及应用</li><li><span class="yr">2023下</span>论边缘计算及其应用</li><li><span class="yr">2024上</span>论大数据Lambda架构及其应用</li><li><span class="yr">2025上</span>论多模型数据库及应用</li><li><span class="yr">2025下</span>论无服务器架构（Serverless）</li><li><span class="yr">2025下</span>论基于云原生数据库的企业信息系统架构</li></ul>
+<div class="tbl"><table class="small"><thead><tr><th>年份</th><th>本页相关综合知识题数</th></tr></thead><tbody><tr><td><b>2020下</b></td><td>3</td></tr><tr><td><b>2022下</b></td><td>2</td></tr><tr><td><b>2024上</b></td><td>1</td></tr></tbody></table></div>
+<h3>案例怎么考</h3><ul class="qlist"><li><span class="yr">2021下</span>Web应用 — 云平台智能家居（试题五）</li><li><span class="yr">2022下</span>嵌入式系统（宇航装备架构、故障检测与诊断）（试题三）</li><li><span class="yr">2022下</span>Web应用（MQTT协议、边缘计算、云计算）（试题五）</li></ul>
+<h3>论文怎么考</h3><ul class="qlist"><li><span class="yr">2020下</span>论云原生架构及其应用</li><li><span class="yr">2021下</span>论微服务架构及其应用</li><li><span class="yr">2023下</span>论边缘计算及其应用</li><li><span class="yr">2025下</span>论无服务器架构（Serverless）</li><li><span class="yr">2025下</span>论基于云原生数据库的企业信息系统架构</li></ul>
 </section>
 
 <section id="sF">
-<h2><span class="no">10</span>记忆卡片（10 张）：点一下翻面</h2>
+<h2><span class="no">8</span>记忆卡片（7 张）：点一下翻面</h2>
 <p class="sub">正面是问题，点开看答案。每天 3 分钟过一遍，答不上的回看对应小节。</p>
-<div class="scorebar"><button class="btn solid" type="button" id="flipAll">全部翻开</button><button class="btn" type="button" id="flipNone">全部盖住</button><button class="btn" type="button" id="shuffle">打乱顺序</button><span id="fcstat">0 / 10 已翻看</span></div>
+<div class="scorebar"><button class="btn solid" type="button" id="flipAll">全部翻开</button><button class="btn" type="button" id="flipNone">全部盖住</button><button class="btn" type="button" id="shuffle">打乱顺序</button><span id="fcstat">0 / 7 已翻看</span></div>
 <div id="cards"></div>
 </section>
 
 <section id="sC">
-<h2><span class="no">11</span>自测清单：能做到才算过</h2>
+<h2><span class="no">9</span>自测清单：能做到才算过</h2>
 <div class="card"><div class="bar"><i id="bar"></i></div>
 <p class="figcap" id="chkhint">勾选进度自动保存在本机浏览器</p>
-<ul class="chk-list"><li><input type="checkbox" class="chk" id="k1" data-k="k1"><label for="k1">能按「库、调、消、事、对」说出五类中间件及代表产品</label></li><li><input type="checkbox" class="chk" id="k2" data-k="k2"><label for="k2">能区分 IaaS / PaaS / SaaS，并说出 NIST 五特征与四种部署模式</label></li><li><input type="checkbox" class="chk" id="k3" data-k="k3"><label for="k3">能对比容器与虚拟机，说出 Serverless 的形态与代价（冷启动）</label></li><li><input type="checkbox" class="chk" id="k4" data-k="k4"><label for="k4">能默写物联网三层及四层口径差异，并说出 RFID / NB-IoT 的层次归属</label></li><li><input type="checkbox" class="chk" id="k5" data-k="k5"><label for="k5">能说出区块链五特征、技术组成与三种共识机制的取舍</label></li><li><input type="checkbox" class="chk" id="k6" data-k="k6"><label for="k6">能说清微调与 RAG 的区别、幻觉的治理手段、AIGC 进架构的四点考量</label></li><li><input type="checkbox" class="chk" id="k7" data-k="k7"><label for="k7">能默写数字孪生四要素与四级成熟度顺序</label></li><li><input type="checkbox" class="chk" id="k8" data-k="k8"><label for="k8">本页真题正确率 ≥ 80%</label></li></ul></div>
+<ul class="chk-list"><li><input type="checkbox" class="chk" id="k1" data-k="k1"><label for="k1">能按「库、调、消、事、对」说出五类中间件及代表产品</label></li><li><input type="checkbox" class="chk" id="k2" data-k="k2"><label for="k2">能区分 IaaS / PaaS / SaaS，并说出 NIST 五特征与四种部署模式</label></li><li><input type="checkbox" class="chk" id="k3" data-k="k3"><label for="k3">能对比容器与虚拟机，说出 Serverless 的形态与代价（冷启动）</label></li><li><input type="checkbox" class="chk" id="k4" data-k="k4"><label for="k4">能说出虚拟化四种类型与各自代表</label></li><li><input type="checkbox" class="chk" id="k5" data-k="k5"><label for="k5">本页真题正确率 ≥ 80%</label></li></ul></div>
 </section>
 
 <section id="sV">
-<h2><span class="no">12</span>配套视频：本地路径 · 共 8 段</h2>
+<h2><span class="no">10</span>配套视频：本地路径 · 共 8 段</h2>
 <p class="sub">对应本机的希赛精讲视频，根目录 <code>~/Downloads/软考视频课程/</code>（页面里的链接是相对路径 <code>../../../Downloads/软考视频课程/</code>，从 <code>09-考点图解/</code> 往上 3 级）。在浏览器 / Obsidian 里直接打开本页时，点任意一行即用默认播放器播放该视频；点行尾 <button class="vcp vcp-demo" type="button" tabindex="-1" aria-hidden="true"></button> 可复制完整路径。若是在 WorkBuddy 预览面板里（本地服务加载，浏览器不允许打开本地文件），点视频行会自动复制完整路径并提示，把路径粘到访达「前往文件夹」即可播放。</p>
 <div class="vgroups">
 <div class="vgroup">
-<div class="vgh"><span class="vch">V07</span><b class="vcn">7. 软件架构设计</b><span class="vr">7.16–7.18 构件、中间件与构件标准</span><span class="vcount">3 段</span><a class="vdir" href="../../../Downloads/软考视频课程/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计" title="打开文件夹：/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计">打开文件夹 ↗</a></div>
+<div class="vgh"><span class="vch">V07</span><b class="vcn">7. 软件架构设计</b><span class="vr">7.14–7.18 软件复用 / 构件复用 / 中间件 / 构件标准</span><span class="vn">约 40 分钟</span><span class="vcount">5 段</span><a class="vdir" href="../../../Downloads/软考视频课程/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计" title="打开文件夹：/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计">打开文件夹 ↗</a></div>
 <div class="vpath">~/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/</div>
 <ol class="vlist">
+<li><a class="vrow" href="../../../Downloads/软考视频课程/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/%5B168%5D7.14.%20%E8%BD%AF%E4%BB%B6%E5%A4%8D%E7%94%A8.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[168]7.14. 软件复用.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[168]7.14. 软件复用.mp4"><span class="vno">#168</span><span class="vsec">7.14</span><span class="vt">软件复用</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[168]7.14. 软件复用.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[168]7.14. 软件复用.mp4"></button></li>
+<li><a class="vrow" href="../../../Downloads/软考视频课程/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/%5B169%5D7.15.%20%E6%9E%84%E4%BB%B6%E7%9A%84%E5%A4%8D%E7%94%A8.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[169]7.15. 构件的复用.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[169]7.15. 构件的复用.mp4"><span class="vno">#169</span><span class="vsec">7.15</span><span class="vt">构件的复用</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[169]7.15. 构件的复用.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[169]7.15. 构件的复用.mp4"></button></li>
 <li><a class="vrow" href="../../../Downloads/软考视频课程/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/%5B170%5D7.16.%20%E6%9E%84%E4%BB%B6%E4%B8%8E%E4%B8%AD%E9%97%B4%E4%BB%B6%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[170]7.16. 构件与中间件的基本概念.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[170]7.16. 构件与中间件的基本概念.mp4"><span class="vno">#170</span><span class="vsec">7.16</span><span class="vt">构件与中间件的基本概念</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[170]7.16. 构件与中间件的基本概念.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[170]7.16. 构件与中间件的基本概念.mp4"></button></li>
 <li><a class="vrow" href="../../../Downloads/软考视频课程/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/%5B171%5D7.17.%20%E4%B8%AD%E9%97%B4%E4%BB%B6.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[171]7.17. 中间件.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[171]7.17. 中间件.mp4"><span class="vno">#171</span><span class="vsec">7.17</span><span class="vt">中间件</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[171]7.17. 中间件.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[171]7.17. 中间件.mp4"></button></li>
 <li><a class="vrow" href="../../../Downloads/软考视频课程/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/7.%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/%5B172%5D7.18.%20%E6%9E%84%E4%BB%B6%E6%A0%87%E5%87%86.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[172]7.18. 构件标准.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[172]7.18. 构件标准.mp4"><span class="vno">#172</span><span class="vsec">7.18</span><span class="vt">构件标准</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[172]7.18. 构件标准.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/7. 软件架构设计/7. 软件架构设计/[172]7.18. 构件标准.mp4"></button></li>
 </ol>
 </div>
 <div class="vgroup">
-<div class="vgh"><span class="vch">V08</span><b class="vcn">8. 案例特训专题【架构设计】</b><span class="vr">8.19–8.21 云计算概念 / 云计算架构 / 云原生架构</span><span class="vcount">3 段</span><a class="vdir" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】" title="打开文件夹：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】">打开文件夹 ↗</a></div>
+<div class="vgh"><span class="vch">V08</span><b class="vcn">8. 案例特训专题【架构设计】</b><span class="vr">8.19–8.21 云计算概念 / 云计算架构 / 云原生架构</span><span class="vn">约 25 分钟</span><span class="vcount">3 段</span><a class="vdir" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】" title="打开文件夹：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】">打开文件夹 ↗</a></div>
 <div class="vpath">~/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/</div>
 <ol class="vlist">
 <li><a class="vrow" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/%5B191%5D8.19.%20%E4%BA%91%E8%AE%A1%E7%AE%97%E6%A6%82%E5%BF%B5%E3%80%81%E4%BC%98%E7%82%B9%E5%8F%8A%E5%88%86%E7%B1%BB.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[191]8.19. 云计算概念、优点及分类.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[191]8.19. 云计算概念、优点及分类.mp4"><span class="vno">#191</span><span class="vsec">8.19</span><span class="vt">云计算概念、优点及分类</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[191]8.19. 云计算概念、优点及分类.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[191]8.19. 云计算概念、优点及分类.mp4"></button></li>
@@ -1865,43 +1778,34 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <li><a class="vrow" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/%5B193%5D8.21.%20%E4%BA%91%E5%8E%9F%E7%94%9F%E6%9E%B6%E6%9E%84.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[193]8.21. 云原生架构.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[193]8.21. 云原生架构.mp4"><span class="vno">#193</span><span class="vsec">8.21</span><span class="vt">云原生架构</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[193]8.21. 云原生架构.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[193]8.21. 云原生架构.mp4"></button></li>
 </ol>
 </div>
-<div class="vgroup">
-<div class="vgh"><span class="vch">V02</span><b class="vcn">2. 系统工程与信息系统基础</b><span class="vr">2.25–2.26 BI / 数据湖</span><span class="vcount">2 段</span><a class="vdir" href="../../../Downloads/软考视频课程/2.%20%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E4%B8%8E%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/2.%20%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E4%B8%8E%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/2. 系统工程与信息系统基础/2. 系统工程与信息系统基础" title="打开文件夹：/Users/wangqiwei/Downloads/软考视频课程/2. 系统工程与信息系统基础/2. 系统工程与信息系统基础">打开文件夹 ↗</a></div>
-<div class="vpath">~/Downloads/软考视频课程/2. 系统工程与信息系统基础/2. 系统工程与信息系统基础/</div>
-<ol class="vlist">
-<li><a class="vrow" href="../../../Downloads/软考视频课程/2.%20%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E4%B8%8E%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/2.%20%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E4%B8%8E%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/%5B32%5D2.25.%20BI.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/2. 系统工程与信息系统基础/2. 系统工程与信息系统基础/[32]2.25. BI.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/2. 系统工程与信息系统基础/2. 系统工程与信息系统基础/[32]2.25. BI.mp4"><span class="vno">#32</span><span class="vsec">2.25</span><span class="vt">BI</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/2. 系统工程与信息系统基础/2. 系统工程与信息系统基础/[32]2.25. BI.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/2. 系统工程与信息系统基础/2. 系统工程与信息系统基础/[32]2.25. BI.mp4"></button></li>
-<li><a class="vrow" href="../../../Downloads/软考视频课程/2.%20%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E4%B8%8E%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/2.%20%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E4%B8%8E%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/%5B33%5D2.26.%20%E6%95%B0%E6%8D%AE%E6%B9%96.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/2. 系统工程与信息系统基础/2. 系统工程与信息系统基础/[33]2.26. 数据湖.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/2. 系统工程与信息系统基础/2. 系统工程与信息系统基础/[33]2.26. 数据湖.mp4"><span class="vno">#33</span><span class="vsec">2.26</span><span class="vt">数据湖</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/2. 系统工程与信息系统基础/2. 系统工程与信息系统基础/[33]2.26. 数据湖.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/2. 系统工程与信息系统基础/2. 系统工程与信息系统基础/[33]2.26. 数据湖.mp4"></button></li>
-</ol>
-</div>
 </div>
 </section>
 
 <section id="sO">
-<h2><span class="no">13</span>关联 Obsidian 知识库</h2>
+<h2><span class="no">11</span>关联 Obsidian 知识库</h2>
 <p class="sub">点下面的卡片直接跳到知识库里对应的笔记（需要先打开 Obsidian）。</p>
 <div class="links">
 <a class="ob" href="https://lujaywang.github.io/"><b>中间件与云计算 · 知识卡</b><span>五类中间件、三种云模式、NIST 五特征、虚拟化、Serverless</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>物联网与区块链 · 知识卡</b><span>物联网三层、区块链五特征、共识机制、联盟链</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>大模型与数字孪生 · 知识卡</b><span>微调 vs RAG、AIGC 架构、数字孪生四要素与四级</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>V07 软件架构设计 · 章笔记</b><span>中间件相关节次</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>V08 案例架构设计 · 章笔记</b><span>云计算与云原生案例</span><span class="go">在 Obsidian 打开 →</span></a>
+<a class="ob" href="https://lujaywang.github.io/"><b>V07 软件架构设计 · 章笔记</b><span>7.14–7.18 中间件相关节次</span><span class="go">在 Obsidian 打开 →</span></a>
+<a class="ob" href="https://lujaywang.github.io/"><b>V08 案例架构设计 · 章笔记</b><span>8.19–8.21 云计算与云原生</span><span class="go">在 Obsidian 打开 →</span></a>
+<a class="ob" href="https://lujaywang.github.io/"><b>云原生架构 · 知识卡（相关）</b><span>S46 的云原生四要素与边缘计算</span><span class="go">在 Obsidian 打开 →</span></a>
 <a class="ob" href="https://lujaywang.github.io/"><b>备考总览</b><span>W16 任务与自测节点</span><span class="go">在 Obsidian 打开 →</span></a>
 </div>
 <div class="pager">
 <a href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>‹ 上一张</span><b>16 大数据架构：Lambda 与 Kappa</b></a>
-<a class="nx" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>下一张 ›</span><b>18 论文与案例作答：四部曲 · 素材抽屉 · 考场时间</b></a>
+<a class="nx" href="./44-%E7%89%A9%E8%81%94%E7%BD%91%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>下一张 ›</span><b>17.2 物联网 · 区块链 · 大模型与数字孪生</b></a>
 </div>
 </section>
 
-<footer>内容来源：Obsidian 知识卡（M3-M7-基础与专题/中间件与云计算、M3-M7-基础与专题/物联网与区块链、M3-M7-基础与专题/大模型与数字孪生）；真题来源：本地真题库 2020下–2026上 共 9 套 / 750 题。2025下、2026上为考生回忆版，题干可能不完整；2024下 65–69 为来源重构版；案例 / 论文列表按关键词自动匹配，仅供定位考法。<br>返回 <a href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html">总目录与检索</a> · 由知识卡与真题库自动生成，随知识库同步。</footer>
+<footer>内容来源：Obsidian 知识卡（M3-M7-基础与专题/中间件与云计算）；真题来源：本地真题库 2020下–2026上 共 9 套 / 750 题。2025下、2026上为考生回忆版，题干可能不完整；2024下 65–69 为来源重构版；案例 / 论文列表按关键词自动匹配，仅供定位考法。<br>返回 <a href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html">总目录与检索</a> · 由知识卡与真题库自动生成，随知识库同步。</footer>
 
 </main>
 
 <script>
 (function(){
   var PAGE = '27-中间件与新技术-考点卡';
-  var QUIZ = [{"src":"2020下 · 综合知识 · 第13题","stem":"以下关于区块链应用系统中\"挖矿\"行为的描述中，错误的是（）。","opts":["矿工\"挖矿\"取得区块链的记账权，同时获得代币奖励","\"挖矿\"本质上是在尝试计算一个Hash碰撞","\"挖矿\"是一种工作量证明机制","可以防止比特币的双花攻击"],"a":3,"exp":"ABC均正确。双花攻击的解决方法是通过时间戳，不是通过\"挖矿\"行为。每笔交易都有时间记录，通过时间戳保证交易记录的真实性。","i":"bb2d937f"},{"src":"2020下 · 综合知识 · 第36题","stem":"中间件的基本功能包括：为客户端和服务器之间提供（ ）。","opts":["连接和通信","应用程序接口","通信协议支持","数据交换标准"],"a":0,"exp":"中间件的基本功能之一是负责客户机与服务器之间的连接和通信。","i":"7d1a84e1"},{"src":"2020下 · 综合知识 · 第37题","stem":"中间件的基本功能包括：提供（ ）保证交易的一致性。","opts":["安全控制机制","交易管理机制","标准消息格式","数据映射机制"],"a":1,"exp":"中间件的基本功能之一是提供交易管理机制，保证交易的一致性。","i":"4d1d5ba1"},{"src":"2020下 · 综合知识 · 第38题","stem":"中间件的基本功能包括：提供应用的（ ）。","opts":["基础硬件平台","操作系统服务","网络和数据库","负载均衡和高可用性"],"a":3,"exp":"中间件的基本功能之一是提供应用的负载均衡和高可用性。","i":"2dc68ee6"},{"src":"2022下 · 综合知识 · 第1题","stem":"云计算服务体系结构如下图所示，图中①、②、③分别与 SaaS PaaS IaaS 相对应，图中①、②、③应为( )","opts":["应用层、基础设施层、平台层","应用层、平台层、基础设施层","平台层、应用层、基础设施层","平台层、基础设施层、应用层"],"a":1,"exp":"SaaS（Software as a Service，软件即服务）对应应用层，PaaS（Platform as a Service，平台即服务）对应平台层，IaaS（Infrastructure as a Service，基础设施即服务）对应基础设施层。自上而下依次为应用层、平台层、基础设施层。","i":"99759d4b"},{"src":"2022下 · 综合知识 · 第27题","stem":"在分布式系统中，中间件通常提供两种不同类型的支持，即( )","opts":["数据支持和交互支持","交互支持和提供公共服务","数据支持和提供公共服务","安全支持和提供公共服务"],"a":1,"exp":"在分布式系统中，中间件提供两种类型的支持：交互支持（提供分布式系统中各组件之间通信和协作的机制，如远程过程调用、消息传递等）和提供公共服务（提供命名服务、安全服务、事务管理等通用功能）。","i":"8eedd8d5"},{"src":"2023下 · 综合知识 · 第57题","stem":"关于区块链，不包含（ ）。","opts":["私有链","公有链","行业链","联盟链"],"a":2,"exp":"区块链按准入机制分为三类：公有链（Public Blockchain，完全开放，如比特币/以太坊）、私有链（Private Blockchain，权限控制，仅内部使用）、联盟链（Consortium Blockchain，多机构联合，半开放）。\"行业链\"不是区块链的标准分类。","i":"2aac88fe"},{"src":"2024上 · 综合知识 · 第5题","stem":"在数字孪生生态系统中，包括描述、诊断、预测、决策四个方面。","opts":["数据互动层","模型构建层","仿真分析层","共性应用层"],"a":3,"exp":"原库无解析：按教材对应章节与选项表述判断。","i":"cf75a2f2"},{"src":"2024上 · 综合知识 · 第6题","stem":"物联网应用一般分为三层，分别为()。","opts":["感知层、网络传输层和操作系统层","应用层、中间件和操作系统层","感知层、协议层和应用层","感知层、网络传输层和应用层"],"a":3,"exp":"原库无解析：按教材对应章节与选项表述判断。","i":"9464d51f"},{"src":"2024上 · 综合知识 · 第61题","stem":"下面不属于云计算之虚拟化技术的是()","opts":["KVM","Xen","Hyper-V","LVS"],"a":3,"exp":"原库无解析：按教材对应章节与选项表述判断。","i":"107852eb"},{"src":"2024上 · 综合知识 · 第65题","stem":"数字孪生（Digital Twin）是指充分利用物理模型和物联网传感器采集的全生命周期的运行历史等数据，集成多学科、多物理量、多尺度、多概率的仿真过程，在虚拟空间中完成映射，从而反映相对应的实体的全生命周期过程。关于数字孪生，下列说法中不正确的是（ ）。","opts":["数字孪生需要在物理实体和虚拟模型之间建立实时连接","数字孪生可以用于预测性维护和性能优化","数字孪生的应用已在工业界达成广泛共识","数字孪生可以完全替代物理实体进行所有测试验证"],"a":3,"exp":"数字孪生技术虽然能够创建物理实体的虚拟副本，用于模拟、分析和优化，但不能完全替代物理实体进行所有测试验证。某些物理环境下的极端条件、材料疲劳等现象仍需物理实体的实际测试来验证。选项A、B、C的描述均正确，数字孪生的应用价值和应用共识已在工业界广泛建立。","i":"dae2c5e8"},{"src":"2025上 · 综合知识 · 第24题","stem":"大模型的生成代码架构是什么","opts":["Knowledge Map","Data Flow","Rule Base System","Transformer"],"a":3,"exp":"当前所有主流大模型 (如 GPT、Codex、Llama 等) 的生成能力均基于 Transformer 架构实现。 A. Knowledge Map (知识图谱): 用于结构化知识表示 (如实体关系),可辅助模型理解语义,但非生成架构本身。 B. Data Flow (数据流): 描述程序中数据的流动方向 (如变量依赖关系),是程序执行过程的抽象,而非生成模型架构。 C. Rule Base System (规则库系统): 基于预定义规则 (如 if-then 逻辑) 生成输出,属于传统符号主义 AI。","i":"f8bbc1e6"},{"src":"2025上 · 综合知识 · 第50题","stem":"在工业大模型的分层架构中,() 处于基础层和应用层中间?","opts":["交互层","中间层","网络层","数据层"],"a":1,"exp":"工业大模型的分层是一个系统工程视角下的概念,通常可以划分为以下几个关键层次: 基础层提供「粮草」(数据) 和「道路」(网络、算力)。 中间层锻造「大脑」(模型) 并提供「兵工厂」(平台) 来训练、部署和管理它。 应用层是「战场」,让「大脑」在具体的工业场景中解决实际问题,创造价值。 交互层是「指挥所」和「通信器」,实现高效的人机协同。","i":"39b2f0b2"}];
-  var CARDS = [{"q":"中间件五大类各是什么、代表产品是什么？","a":"数据库访问（ODBC / JDBC）、远程调用（RMI / gRPC / Dubbo）、面向消息（Kafka / RabbitMQ）、事务（Tuxedo）、分布式对象（CORBA / EJB）。"},{"q":"「异构系统之间异步通信与解耦」应选哪类中间件？","a":"消息中间件（MOM）：通过消息队列异步传递，生产者和消费者解耦，还能削峰填谷。"},{"q":"IaaS / PaaS / SaaS 的边界怎么分？","a":"IaaS 提供基础设施（计算、存储、网络）；PaaS 提供平台（中间件、数据库、运行环境）；SaaS 提供可直接使用的软件。IaaS 地皮、PaaS 毛坯房、SaaS 精装房。"},{"q":"云计算的 NIST 五个基本特征？","a":"按需自助服务、广泛的网络访问、资源池化、快速弹性伸缩、可计量的服务。"},{"q":"容器与虚拟机的区别？","a":"容器共享宿主机内核（OS 级虚拟化），秒级启动、镜像小、隔离弱、密度高；虚拟机有独立内核（全虚拟化），分钟级启动、镜像大、隔离强。"},{"q":"物联网三层架构及四层口径的差异？","a":"三层：感知层（RFID、传感器）、网络层（NB-IoT、LoRa、通信网）、应用层；四层口径在感知层与网络层之间增加平台层（支撑层）。RFID 在感知层，NB-IoT / LoRa 在网络层。"},{"q":"区块链的五个特征与三种共识机制对比？","a":"特征：去中心化、不可篡改、可追溯、伪匿名、共识信任。PoW 安全但耗能、TPS 低；PoS 省能但易集中；PBFT 高 TPS、适合联盟链但节点数受限。"},{"q":"为什么企业场景大多选联盟链？","a":"公有链性能低、隐私与合规难满足；私有链信任范围小；联盟链在准入控制、性能与隐私间平衡，多方互信需求与合规可控。"},{"q":"微调与 RAG 的区别？什么场景优先 RAG？","a":"微调更新参数，改变模型能力与风格；RAG 不改参数，靠检索外部知识补充事实并给依据。回答企业文档类问题、要求可溯源与低更新成本时优先 RAG。"},{"q":"数字孪生的四要素与四级成熟度？","a":"四要素：物理实体、虚拟模型、数据连接、服务（应用）；成熟度：以虚代实（仿真）→ 以虚映实（监控）→ 以虚预实（预测）→ 以虚控实（闭环控制）。"}];
+  var QUIZ = [{"src":"2020下 · 综合知识 · 第36题","stem":"中间件的基本功能包括：为客户端和服务器之间提供（ ）。","opts":["连接和通信","应用程序接口","通信协议支持","数据交换标准"],"a":0,"exp":"中间件的基本功能之一是负责客户机与服务器之间的连接和通信。","i":"7d1a84e1"},{"src":"2020下 · 综合知识 · 第37题","stem":"中间件的基本功能包括：提供（ ）保证交易的一致性。","opts":["安全控制机制","交易管理机制","标准消息格式","数据映射机制"],"a":1,"exp":"中间件的基本功能之一是提供交易管理机制，保证交易的一致性。","i":"4d1d5ba1"},{"src":"2020下 · 综合知识 · 第38题","stem":"中间件的基本功能包括：提供应用的（ ）。","opts":["基础硬件平台","操作系统服务","网络和数据库","负载均衡和高可用性"],"a":3,"exp":"中间件的基本功能之一是提供应用的负载均衡和高可用性。","i":"2dc68ee6"},{"src":"2022下 · 综合知识 · 第1题","stem":"云计算服务体系结构如下图所示，图中①、②、③分别与 SaaS PaaS IaaS 相对应，图中①、②、③应为( )","opts":["应用层、基础设施层、平台层","应用层、平台层、基础设施层","平台层、应用层、基础设施层","平台层、基础设施层、应用层"],"a":1,"exp":"SaaS（Software as a Service，软件即服务）对应应用层，PaaS（Platform as a Service，平台即服务）对应平台层，IaaS（Infrastructure as a Service，基础设施即服务）对应基础设施层。自上而下依次为应用层、平台层、基础设施层。","i":"99759d4b"},{"src":"2022下 · 综合知识 · 第27题","stem":"在分布式系统中，中间件通常提供两种不同类型的支持，即( )","opts":["数据支持和交互支持","交互支持和提供公共服务","数据支持和提供公共服务","安全支持和提供公共服务"],"a":1,"exp":"在分布式系统中，中间件提供两种类型的支持：交互支持（提供分布式系统中各组件之间通信和协作的机制，如远程过程调用、消息传递等）和提供公共服务（提供命名服务、安全服务、事务管理等通用功能）。","i":"8eedd8d5"},{"src":"2024上 · 综合知识 · 第61题","stem":"下面不属于云计算之虚拟化技术的是()","opts":["KVM","Xen","Hyper-V","LVS"],"a":3,"exp":"原库无解析：按教材对应章节与选项表述判断。","i":"107852eb"}];
+  var CARDS = [{"q":"中间件五大类各是什么、代表产品是什么？","a":"数据库访问（ODBC / JDBC）、远程调用（RMI / gRPC / Dubbo）、面向消息（Kafka / RabbitMQ）、事务（Tuxedo）、分布式对象（CORBA / EJB）。"},{"q":"「异构系统之间异步通信与解耦」应选哪类中间件？","a":"消息中间件（MOM）：通过消息队列异步传递，生产者和消费者解耦，还能削峰填谷。"},{"q":"IaaS / PaaS / SaaS 的边界怎么分？","a":"IaaS 提供基础设施（计算、存储、网络）；PaaS 提供平台（中间件、数据库、运行环境）；SaaS 提供可直接使用的软件。IaaS 地皮、PaaS 毛坯房、SaaS 精装房。"},{"q":"云计算的 NIST 五个基本特征？","a":"按需自助服务、广泛的网络访问、资源池化、快速弹性伸缩、可计量的服务。"},{"q":"容器与虚拟机的区别？","a":"容器共享宿主机内核（OS 级虚拟化），秒级启动、镜像小、隔离弱、密度高；虚拟机有独立内核（全虚拟化），分钟级启动、镜像大、隔离强。"},{"q":"Serverless 的三形态与五代价？","a":"FaaS、BaaS、Serverless 容器；冷启动、执行时长上限、无状态需外置、并发与连接数限制、厂商锁定。"},{"q":"虚拟化的四种类型？","a":"全虚拟化（Guest OS 无需修改，如 VMware）、半虚拟化（Guest 需改造，如 Xen PV）、硬件辅助虚拟化（Intel VT / AMD-V）、OS 级虚拟化（容器，共享内核）。"}];
 
   var quizEl = document.getElementById('quiz');
   if (quizEl && QUIZ.length){

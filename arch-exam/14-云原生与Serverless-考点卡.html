@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
-<title>云原生架构与 Serverless · 考点速查卡 | 系统架构设计师</title>
+<title>云原生架构：云计算 · 四要素 · 设计原则 · 边缘计算 · 考点速查卡 | 系统架构设计师</title>
 <script id="sitehead">(function(){try{var t=localStorage.getItem('wb-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
 <style>
 :root{
@@ -1571,13 +1571,13 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 }
 </style>
 </head>
-<body data-page="14-云原生与Serverless-考点卡" data-prev="13-信息系统与层次式架构-考点卡" data-next="15-SOA与微服务-考点卡" data-nquiz="3" data-nvid="9">
+<body data-page="14-云原生与Serverless-考点卡" data-prev="42-层次式架构-考点卡" data-next="43-Serverless-考点卡" data-nquiz="3" data-nvid="4">
 
 <aside class="side" id="side" aria-label="章节目录导航">
   <div class="side-head"><a class="side-brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html"><span class="logo">考</span><b>架构考点</b></a><button class="side-x" id="sideX" type="button" aria-label="关闭导航">✕</button></div>
   <a class="side-home" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html">‹ 回学习台</a>
-  <div class="side-scroll"><div class="side-lab">章节目录 · 18 章 · 24 页</div>
-    <nav class="side-nav side-tree" aria-label="按章节顺序直达"><div class="side-part">核心篇</div><div class="side-ch"><b>01</b><span>软件工程</span></div><a class="sn sub" href="./21-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BC%80%E5%8F%91%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="软件工程：开发模型 · CMMI · 测试 · 复用与再工程"><b>1.1</b><span>软件工程</span></a><a class="sn sub" href="./22-UML%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E6%9E%90-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="UML 九图与结构化分析（DFD / ER）"><b>1.2</b><span>UML与结构化分析</span></a><div class="side-ch"><b>02</b><span>软件架构设计</span></div><a class="sn sub" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构基础与 4+1 视图"><b>2.1</b><span>架构基础</span></a><a class="sn sub" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="软件架构风格"><b>2.2</b><span>架构风格</span></a><a class="sn sub" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="ABSD 基于架构的软件开发"><b>2.3</b><span>ABSD</span></a><a class="sn sub" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="DSSA 特定领域软件架构"><b>2.4</b><span>DSSA</span></a><a class="sn sub" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="质量属性与质量属性场景"><b>2.5</b><span>质量属性</span></a><a class="sn sub" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="架构评估与 ATAM"><b>2.6</b><span>架构评估</span></a><div class="side-part">基础篇</div><a class="sn sub" href="./23-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%80%A7%E8%83%BD-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="计算机系统与性能：存储 · 流水线 · 操作系统"><b>03</b><span>计算机系统基础</span></a><a class="sn sub" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络基础与通信系统架构：OSI · TCP/UDP · 层次化网络"><b>04</b><span>计算机网络</span></a><a class="sn sub" href="./19-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="数据库系统：规范化 · 分布式 · 缓存 · NoSQL"><b>05</b><span>数据库系统</span></a><a class="sn sub" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统分类与系统工程方法：四类系统 · 霍尔三维"><b>06</b><span>系统工程与信息系统基础</span></a><a class="sn sub" href="./24-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="进度计算与经济管理：关键路径 · 数学 · 决策"><b>07</b><span>数学与经济管理</span></a><a class="sn sub" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号"><b>08</b><span>知识产权与标准化</span></a><a class="sn sub" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="嵌入式架构与 FACE"><b>09</b><span>嵌入式系统</span></a><a class="sn sub" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="可靠性设计与架构演化"><b>10</b><span>系统可靠性与架构演化</span></a><a class="sn sub" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息安全：密码学 · 访问控制 · 安全设备 · 等保"><b>11</b><span>信息安全技术基础</span></a><div class="side-part">案例篇</div><a class="sn sub" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统架构与层次式架构"><b>12</b><span>信息系统与层次式架构</span></a><a class="sn sub on" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="云原生架构与 Serverless"><b>13</b><span>云原生架构</span></a><a class="sn sub" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="SOA 与微服务架构"><b>14</b><span>SOA 与微服务架构</span></a><a class="sn sub" href="./16-%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全架构与安全模型"><b>15</b><span>安全架构</span></a><a class="sn sub" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="大数据架构：Lambda 与 Kappa"><b>16</b><span>大数据架构</span></a><a class="sn sub" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="中间件与新技术：云计算 · 物联网 · 区块链 · 大模型"><b>17</b><span>中间件与新技术</span></a><div class="side-part">论文篇</div><a class="sn sub" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="论文与案例作答：四部曲 · 素材抽屉 · 考场时间"><b>18</b><span>论文与案例作答</span></a></nav>
+  <div class="side-scroll"><div class="side-lab">章节目录 · 18 章 · 40 页</div>
+    <nav class="side-nav side-tree" aria-label="按章节顺序直达"><div class="side-part">核心篇</div><div class="side-ch"><b>01</b><span>软件工程</span></div><a class="sn sub" href="./21-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BC%80%E5%8F%91%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="软件工程：开发模型 · CMMI · 测试 · 复用与再工程"><b>1.1</b><span>软件工程</span></a><a class="sn sub" href="./22-UML%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E6%9E%90-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="UML 九图与结构化分析（DFD / ER）"><b>1.2</b><span>UML与结构化分析</span></a><div class="side-ch"><b>02</b><span>软件架构设计</span></div><a class="sn sub" href="./11-%E6%9E%B6%E6%9E%84%E5%9F%BA%E7%A1%80%E4%B8%8E4%E5%8A%A01%E8%A7%86%E5%9B%BE-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构基础与 4+1 视图"><b>2.1</b><span>架构基础</span></a><a class="sn sub" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="软件架构风格"><b>2.2</b><span>架构风格</span></a><a class="sn sub" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="ABSD 基于架构的软件开发"><b>2.3</b><span>ABSD</span></a><a class="sn sub" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="DSSA 特定领域软件架构"><b>2.4</b><span>DSSA</span></a><a class="sn sub" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="质量属性与质量属性场景"><b>2.5</b><span>质量属性</span></a><a class="sn sub" href="./08-%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0%E4%B8%8EATAM-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="架构评估与 ATAM"><b>2.6</b><span>架构评估</span></a><div class="side-part">基础篇</div><div class="side-ch"><b>03</b><span>计算机系统基础</span></div><a class="sn sub" href="./30-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A1%AC%E4%BB%B6%E4%B8%8E%E5%AD%98%E5%82%A8-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="计算机硬件与存储：存储层次 · Cache · RAID"><b>3.1</b><span>硬件与存储</span></a><a class="sn sub" href="./23-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%80%A7%E8%83%BD-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="流水线与性能计算：流水线 · 阿姆达尔 · 性能评价"><b>3.2</b><span>流水线与性能</span></a><a class="sn sub" href="./31-%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="操作系统：进程 · PV · 死锁 · 存储管理"><b>3.3</b><span>操作系统</span></a><div class="side-ch"><b>04</b><span>计算机网络</span></div><a class="sn sub" href="./26-%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%80%9A%E4%BF%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络基础：OSI · TCP/UDP · 子网划分"><b>4.1</b><span>网络基础</span></a><a class="sn sub" href="./32-%E9%80%9A%E4%BF%A1%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="通信系统架构：LAN/WAN · 5G · 层次化网络"><b>4.2</b><span>通信系统架构</span></a><div class="side-ch"><b>05</b><span>数据库系统</span></div><a class="sn sub" href="./19-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="关系规范化：函数依赖 · 范式 · 模式分解"><b>5.1</b><span>关系规范化</span></a><a class="sn sub" href="./33-%E5%88%86%E5%B8%83%E5%BC%8F%E6%95%B0%E6%8D%AE%E5%BA%93-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="分布式数据库：分片 · 复制 · CAP · 分布式事务"><b>5.2</b><span>分布式数据库</span></a><a class="sn sub" href="./34-%E7%BC%93%E5%AD%98%E4%B8%8E%E4%B8%80%E8%87%B4%E6%80%A7-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="缓存与一致性：读写模式 · 穿透击穿雪崩 · Redis"><b>5.3</b><span>缓存与一致性</span></a><a class="sn sub" href="./35-NoSQL%E4%B8%8E%E5%A4%9A%E6%A8%A1%E5%9E%8B%E6%95%B0%E6%8D%AE%E5%BA%93-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="NoSQL 与多模型数据库：四类 NoSQL · HBase · 选型"><b>5.4</b><span>NoSQL与多模型</span></a><div class="side-ch"><b>06</b><span>系统工程与信息系统基础</span></div><a class="sn sub" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="系统工程方法：霍尔三维 · 生命周期 · 开发方法"><b>6.1</b><span>系统工程方法</span></a><a class="sn sub" href="./36-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E5%88%86%E7%B1%BB-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统分类：TPS/MIS/DSS/ES · ERP/CRM/SCM · BI"><b>6.2</b><span>信息系统分类</span></a><div class="side-ch"><b>07</b><span>数学与经济管理</span></div><a class="sn sub" href="./24-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="关键路径与进度管理：正推逆推 · PERT · 盈亏平衡"><b>7.1</b><span>关键路径与进度</span></a><a class="sn sub" href="./37-%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%BB%8F%E6%B5%8E%E7%AE%A1%E7%90%86-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="数学与经济管理：线性规划 · 决策 · 最小生成树 · 最大流"><b>7.2</b><span>数学与经济管理</span></a><a class="sn sub" href="./28-%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%B8%8E%E6%A0%87%E5%87%86%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="知识产权与标准化：保护期限 · 权属 · 侵权 · 标准代号"><b>08</b><span>知识产权与标准化</span></a><a class="sn sub" href="./18-%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="嵌入式架构与 FACE"><b>09</b><span>嵌入式系统</span></a><div class="side-ch"><b>10</b><span>系统可靠性与架构演化</span></div><a class="sn sub" href="./12-%E5%8F%AF%E9%9D%A0%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="可靠性设计：指标 · 串并联 · 冗余 · 双机容错"><b>10.1</b><span>可靠性设计</span></a><a class="sn sub" href="./38-%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="架构演化：演化四类 · 六步骤 · 大型网站演化"><b>10.2</b><span>架构演化</span></a><div class="side-ch"><b>11</b><span>信息安全技术基础</span></div><a class="sn sub" href="./20-%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="密码学基础：对称非对称 · 签名 · PKI · 密钥管理"><b>11.1</b><span>密码学基础</span></a><a class="sn sub" href="./39-%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="访问控制模型：DAC · MAC · RBAC · ABAC"><b>11.2</b><span>访问控制模型</span></a><a class="sn sub" href="./40-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E8%AE%BE%E5%A4%87-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="网络安全设备：防火墙 · IDS/IPS · WAF · 堡垒机 · VPN"><b>11.3</b><span>网络安全设备</span></a><a class="sn sub" href="./41-%E5%AE%89%E5%85%A8%E7%AD%89%E7%BA%A7%E4%BF%9D%E6%8A%A4-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全等级保护：等保 2.0 五级 · 定级流程 · 技术要求"><b>11.4</b><span>安全等级保护</span></a><div class="side-part">案例篇</div><div class="side-ch"><b>12</b><span>信息系统与层次式架构</span></div><a class="sn sub" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="信息系统架构：TOGAF ADM · Zachman · 数字化转型"><b>12.1</b><span>信息系统架构</span></a><a class="sn sub" href="./42-%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="层次式架构：四层职责 · MVC/MVP/MVVM · DAO"><b>12.2</b><span>层次式架构</span></a><div class="side-ch"><b>13</b><span>云原生架构</span></div><a class="sn sub on" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="云原生架构：云计算 · 四要素 · 设计原则 · 边缘计算"><b>13.1</b><span>云原生架构</span></a><a class="sn sub" href="./43-Serverless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="Serverless：三形态 · 五特征 · 五代价"><b>13.2</b><span>Serverless</span></a><a class="sn sub" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="SOA 与微服务架构"><b>14</b><span>SOA 与微服务架构</span></a><a class="sn sub" href="./16-%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="安全架构与安全模型"><b>15</b><span>安全架构</span></a><a class="sn sub" href="./17-%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="大数据架构：Lambda 与 Kappa"><b>16</b><span>大数据架构</span></a><div class="side-ch"><b>17</b><span>中间件与新技术</span></div><a class="sn sub" href="./27-%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%B8%8E%E6%96%B0%E6%8A%80%E6%9C%AF-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="中间件与云计算：五类中间件 · IaaS/PaaS/SaaS · 虚拟化"><b>17.1</b><span>中间件与云计算</span></a><a class="sn sub" href="./44-%E7%89%A9%E8%81%94%E7%BD%91%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="物联网 · 区块链 · 大模型与数字孪生"><b>17.2</b><span>物联网与新技术</span></a><div class="side-part">论文篇</div><div class="side-ch"><b>18</b><span>论文与案例作答</span></div><a class="sn sub" href="./29-%E8%AE%BA%E6%96%87%E4%B8%8E%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="论文写作：四部曲 · 段落骨架 · 素材库 · 真题速查"><b>18.1</b><span>论文写作</span></a><a class="sn sub" href="./45-%E6%A1%88%E4%BE%8B%E4%BD%9C%E7%AD%94%E4%B8%8E%E8%80%83%E5%9C%BA%E7%AD%96%E7%95%A5-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="案例作答与考场策略：必答骨架 · 选答分布 · 时间分配"><b>18.2</b><span>案例作答</span></a></nav>
     <div class="side-lab">工具</div>
     <a class="side-tool" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#tools">▦ 训练工具</a>
     <a class="side-tool" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?practice=1">✦ 每日一练</a>
@@ -1588,8 +1588,8 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   <div class="readbar" id="readbar" aria-hidden="true"><i></i></div>
   <div class="wrap topin">
     <button class="sidebtn" id="sideToggle" type="button" aria-label="打开学习地图导航">☰</button>
-    <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">13 · 云原生</span></a>
-    <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="上一张：信息系统架构与层次式架构">‹ 信息系统与分层</a><a class="pnl" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：SOA 与微服务架构">SOA与微服务 ›</a></nav>
+    <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">13.1 · 云原生架构</span></a>
+    <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./42-%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="上一张：层次式架构：四层职责 · MVC/MVP/MVVM · DAO">‹ 层次式架构</a><a class="pnl" href="./43-Serverless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：Serverless：三形态 · 五特征 · 五代价">Serverless ›</a></nav>
     <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch13" title="练整章：云原生架构 · 3 道选择题">练本章 <i>3</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
   </div>
 </header>
@@ -1597,14 +1597,14 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <main class="wrap" id="top">
 
 <div class="hero">
-<div class="kicker"><b>学习顺序 13</b><span>第14章 + 无服务器 · V08 8.19–8.27 · 综合知识 + 案例改造题 + 论文</span><i>·</i><span>更新 2026-12-28</span></div>
-<h1>云原生架构与 Serverless</h1>
-<p class="lead">云原生不是「上云」，是<b>为云而生的设计方式</b>：容器化、微服务、DevOps / 持续交付、服务网格四要素；Serverless 是再往上抽象一层——<b>把服务器从心智模型里删掉</b>，代价是冷启动与无状态。</p>
-<div class="chips"><span class="chip"><b>综合知识</b> 服务模型 / 云原生四要素</span><span class="chip"><b>案例</b> 单体改造上云五步</span><span class="chip"><b>论文</b> 云原生 / Serverless 高频</span><span class="chip">本页 <b>3</b> 道真题</span><span class="chip"><b>7</b> 张记忆卡</span><span class="chip acc"><b>口诀 4 条</b></span><span class="chip acc">已对照 PPT · <b>2</b> 段</span><span class="chip acc"><b>5</b> 个子章节</span></div>
-<div class="heroact"><a class="hjump" href="#sV" title="跳到本页配套视频（本地 9 段）">▶ <b>本地视频</b> V08 8.19–8.27（约 35 分钟） · 9 段</a></div>
+<div class="kicker"><b>学习顺序 13.1</b><span>第14章 · V08 8.19–8.22 · 综合知识 + 案例改造题 + 论文</span><i>·</i><span>更新 2026-12-28</span></div>
+<h1>云原生架构：云计算 · 四要素 · 设计原则 · 边缘计算</h1>
+<p class="lead">云原生不是「上云」，是<b>为云而生的设计方式</b>：容器化、微服务、DevOps / 持续交付、服务网格四要素；六原则（服务化、弹性、可观测、韧性、自动化、零信任）；再补云服务三模型、NIST 五特征与边缘计算。</p>
+<div class="chips"><span class="chip"><b>综合知识</b> 服务模型 / 云原生四要素 / 边缘计算</span><span class="chip"><b>案例</b> 单体改造上云五步</span><span class="chip"><b>论文</b> 云原生 / 云边协同高频</span><span class="chip">本页 <b>3</b> 道真题</span><span class="chip"><b>7</b> 张记忆卡</span><span class="chip acc"><b>口诀 5 条</b></span><span class="chip acc">已对照 PPT · <b>2</b> 段</span><span class="chip acc"><b>3</b> 个子章节</span></div>
+<div class="heroact"><a class="hjump" href="#sV" title="跳到本页配套视频（本地 4 段）">▶ <b>本地视频</b> V08 8.19 云计算概念 / 8.20 云计算架构 / 8.21 云原生架构 / 8.22 边缘计算 · 4 段</a></div>
 <details class="starhelp"><summary>星条怎么读：对齐希赛 PPT 的重要程度</summary><p class="starleg">标题后的星星 = 该块内容的<b>重要程度</b>，<b>对齐希赛 2023 精讲 PPT</b> 每章「课程内容提要」的星级（PPT ★★★★★=5 / ★★★★=4 / ★★★=3 / ★★=2 / ★=1；半星 = 同主题内再细分）：<span class="stars" style="--v:5" role="img" aria-label="5 星 必考"></span><b>5</b> 必考　<span class="stars" style="--v:4" role="img" aria-label="4 星 重点"></span><b>4</b> 重点　<span class="stars" style="--v:3" role="img" aria-label="3 星 常考"></span><b>3</b> 常考　<span class="stars" style="--v:2" role="img" aria-label="2 星 熟悉"></span><b>2</b> 熟悉　<span class="stars" style="--v:1" role="img" aria-label="1 星 了解"></span><b>1</b> 了解。鼠标悬停星条看精确档位；先吃透 4★ 以上，3★ 常考，2★ 以下先略过。「子章节精学」里每个子章节同样按星标重要程度（不高于所属主题的 PPT 星）。</p></details>
-<details class="tocd"><summary>本页目录 <i>12 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 云原生架构</a><a href="#c2">3 Serverless（无服务器架构）</a><a href="#sP">4 课件精讲（PPT）</a><a href="#sU">5 子章节精学</a><a href="#sM">6 记忆口诀</a><a href="#sQ">7 真题演练</a><a href="#sD">8 真题分布</a><a href="#sF">9 记忆卡片</a><a href="#sC">10 自测清单</a><a href="#sV">11 配套视频</a><a href="#sO">12 关联知识库</a></div></details>
-<div class="kwrow"><span class="kw">云原生</span><span class="kw">云计算</span><span class="kw">IaaS</span><span class="kw">PaaS</span><span class="kw">SaaS</span><span class="kw">容器</span><span class="kw">Kubernetes</span><span class="kw">服务网格</span><span class="kw">Sidecar</span><span class="kw">Serverless</span><span class="kw">FaaS</span><span class="kw">BaaS</span><span class="kw">冷启动</span><span class="kw">边缘计算</span></div>
+<details class="tocd"><summary>本页目录 <i>11 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 云原生架构</a><a href="#sP">3 课件精讲（PPT）</a><a href="#sU">4 子章节精学</a><a href="#sM">5 记忆口诀</a><a href="#sQ">6 真题演练</a><a href="#sD">7 真题分布</a><a href="#sF">8 记忆卡片</a><a href="#sC">9 自测清单</a><a href="#sV">10 配套视频</a><a href="#sO">11 关联知识库</a></div></details>
+<div class="kwrow"><span class="kw">云原生</span><span class="kw">云计算</span><span class="kw">IaaS</span><span class="kw">PaaS</span><span class="kw">SaaS</span><span class="kw">容器</span><span class="kw">Kubernetes</span><span class="kw">服务网格</span><span class="kw">Sidecar</span><span class="kw">边缘计算</span><span class="kw">雾计算</span><span class="kw">不可变基础设施</span><span class="kw">微服务</span><span class="kw">DevOps</span></div>
 </div>
 
 <section id="s1">
@@ -1612,9 +1612,10 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <p class="sub">左边是本页主线，右边是每个考点的抓手；点下方卡片名可直达该节。</p>
 <div class="card figure"><svg class="dg" viewBox="0 0 1000 483" role="img" aria-label="本页考点地图">
 <defs><marker id="mE" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 L7 4 L1 7 z" style="fill:var(--accent)"/></marker></defs>
-<rect x="14" y="208.5" width="190" height="66" rx="14" class="bx-a"/>
-<text x="109" y="236.5" text-anchor="middle" class="t-c" style="font-size:14px">云原生四要素 + Serverl</text>
-<text x="109" y="256.5" text-anchor="middle" class="t-c" style="font-size:14px">ess 一层抽象</text>
+<rect x="14" y="198.5" width="190" height="86" rx="14" class="bx-a"/>
+<text x="109" y="226.5" text-anchor="middle" class="t-c" style="font-size:14px">云原生：云计算底座 → 四</text>
+<text x="109" y="246.5" text-anchor="middle" class="t-c" style="font-size:14px">要素 → 六原则 → 边缘计</text>
+<text x="109" y="266.5" text-anchor="middle" class="t-c" style="font-size:14px">算</text>
 <path d="M204 241.5 H224 V62.5 H240" class="ln-a" marker-end="url(#mE)"/>
 <rect x="244" y="12" width="742" height="101" rx="12" class="bx"/>
 <text x="260" y="36" class="t-c" style="font-size:14.5px">云计算：三服务模型 + 四部署</text>
@@ -1636,13 +1637,13 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <text x="262" y="343" class="t" style="font-size:12.8px">· 韧性：超时、重试、熔断、降级、隔离</text>
 <path d="M204 241.5 H224 V420.5 H240" class="ln-a" marker-end="url(#mE)"/>
 <rect x="244" y="370" width="742" height="101" rx="12" class="bx"/>
-<text x="260" y="394" class="t-c" style="font-size:14.5px">Serverless：三种形态 + 五特征</text>
-<text x="262" y="418" class="t" style="font-size:12.8px">· FaaS（函数）/ BaaS（后端能力）/ Serverless 容器</text>
-<text x="262" y="437" class="t" style="font-size:12.8px">· 免运维、自动弹性（可缩到 0）、事件驱动、按执行计费、无状态</text>
-<text x="262" y="456" class="t" style="font-size:12.8px">· 代价：冷启动、时长上限、无状态、并发限制、厂商锁定</text>
+<text x="260" y="394" class="t-c" style="font-size:14.5px">边缘计算与云边协同</text>
+<text x="262" y="418" class="t" style="font-size:12.8px">· 边缘计算：在靠近数据源侧处理，降时延、省带宽、数据不出域</text>
+<text x="262" y="437" class="t" style="font-size:12.8px">· 雾计算：介于云与端之间的一层（比边缘更靠近网络侧）</text>
+<text x="262" y="456" class="t" style="font-size:12.8px">· 云边协同：云负责训练 / 管理，边缘负责推理 / 实时处理</text>
 </svg></div>
-<div class="cardnav"><a href="#c1">云原生架构</a><a href="#c2">Serverless（无服务器架构）</a></div>
-<div class="callout"><p><b>案例改造题五步答法：</b>容器化 → 拆分服务 → 引入注册配置中心 → 加网关与可观测 → CI/CD。论文里写 Serverless 一定要补一句代价（冷启动 / 无状态 / 厂商锁定），只夸弹性会被判「没真用过」。</p></div>
+<div class="cardnav"><a href="#c1">云原生架构</a></div>
+<div class="callout"><p><b>案例改造题五步答法：</b>容器化 → 拆分服务 → 引入注册配置中心 → 加网关与可观测 → CI/CD。论文写云原生要补一句代价（复杂度、运维门槛、分布式一致性）。</p></div>
 </section>
 
 <section id="c1">
@@ -1670,49 +1671,22 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <ul><li><b>论文</b>：云原生/Serverless/微服务类题目，必须写出「四要素 + 一个真实落地细节（镜像、流水线、Sidecar、HPA 阈值）」，只写概念必挂</li><li><b>案例</b>：给一个单体系统要求改造上云 → 按「容器化 → 拆分服务 → 引入注册配置中心 → 加网关与可观测 → CI/CD」五步答</li><li><b>综合知识</b>：IaaS/PaaS/SaaS 边界、云的五特征、容器与 VM 区别</li></ul>
 </div></section>
 
-<section id="c2">
-<h2><span class="no">3</span><span class="ht">Serverless（无服务器架构）</span><span class="stars" style="--v:3.5" role="img" aria-label="本卡重要程度 3.5 / 5 · 次重点" title="本卡重要程度 3.5 / 5 · 次重点"></span></h2>
-<div class="md">
-<p class="sec-lead"><b>Serverless 不是「没有服务器」，是「把服务器的存在从开发和运维的心智模型里删掉」：开发者只交付函数或代码，平台负责伸缩、调度、补丁、高可用，计费按实际执行而非占用时长。</b></p>
-<div class="callout"><p><b>为什么是这样：</b></p><p>因为传统部署的成本结构与实际负载<b>严重不匹配</b>——业务有峰谷，但机器必须按峰值常驻，谷时资源闲置却照付费。Serverless 把「资源预留」换成「按需执行」，于是成本曲线第一次和负载曲线对齐。<b>代价也随之而来：既然平台随时可能冷启动一个新实例，那么「进程内状态」就不可依赖——这就是 Serverless 必须无状态的根本原因，不是设计偏好，是被计费模型逼出来的。</b></p></div>
-<h3 id="c2-1">一、三种形态<span class="stars" style="--v:3" role="img" aria-label="本小节重要程度 3.0 / 5 · 常考" title="本小节重要程度 3.0 / 5 · 常考"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>形态</th><th>说明</th><th>典型</th></tr></thead><tbody><tr><td><b>FaaS（函数即服务）</b></td><td>以函数为部署单元，事件触发执行</td><td>AWS Lambda、阿里云函数计算</td></tr><tr><td><b>BaaS（后端即服务）</b></td><td>托管的后端能力（数据库、认证、存储、推送）</td><td>Firebase、云数据库</td></tr><tr><td><b>Serverless 容器</b></td><td>容器形态但免运维、可缩到 0</td><td>AWS Fargate、Knative</td></tr></tbody></table></div>
-<div class="callout"><p>三者关系：<b>FaaS 是计算，BaaS 是能力，Serverless 容器是折中</b>（既保留容器的可控性，又拿到按需计费）。</p></div>
-<h3 id="c2-2">二、核心特征（五条）<span class="stars" style="--v:3.5" role="img" aria-label="本小节重要程度 3.5 / 5 · 次重点" title="本小节重要程度 3.5 / 5 · 次重点"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>特征</th><th>含义</th><th>架构含义</th></tr></thead><tbody><tr><td><b>免运维</b></td><td>无服务器、无 OS、无运行时管理</td><td>团队不需要 SRE 维护主机</td></tr><tr><td><b>自动弹性（含缩到 0）</b></td><td>按请求瞬时扩缩，闲时归零</td><td><b>成本与负载线性相关</b></td></tr><tr><td><b>事件驱动</b></td><td>HTTP、消息、定时、对象存储事件触发</td><td>天然适合异步、流式处理</td></tr><tr><td><b>按执行计费</b></td><td>按调用次数 + 执行时长（GB·秒）计费</td><td>高频长任务反而更贵</td></tr><tr><td><b>无状态</b></td><td>实例不保证复用，本地状态不可依赖</td><td><b>状态必须外置</b>（数据库/缓存/对象存储）</td></tr></tbody></table></div>
-<h3 id="c2-3">三、代价：五个必须写进方案的约束<span class="stars" style="--v:3" role="img" aria-label="本小节重要程度 3.0 / 5 · 常考" title="本小节重要程度 3.0 / 5 · 常考"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>约束</th><th>具体表现</th><th>架构应对</th></tr></thead><tbody><tr><td><b>冷启动延迟</b></td><td>新实例初始化需 100ms–数秒</td><td>预留实例/预热、精简依赖包、选择更小运行时</td></tr><tr><td><b>执行时长上限</b></td><td>通常 15 分钟以内</td><td>长任务拆分为编排（Step Functions）或转容器</td></tr><tr><td><b>无状态</b></td><td>无法在内存存会话</td><td>会话外置到 Redis；文件走对象存储</td></tr><tr><td><b>并发与连接数限制</b></td><td>单账户有并发配额；长连接不友好</td><td>需要长连接时用 WebSocket 托管服务或转容器</td></tr><tr><td><b>厂商锁定 / 可移植性差</b></td><td>触发器、SDK、权限模型各云不同</td><td>用标准协议（HTTP、消息）、抽象适配层，或选 Knative</td></tr></tbody></table></div>
-<div class="callout"><p><b>答题金句</b>（案例/论文都能用）： 「Serverless 以<b>冷启动延迟与状态无关性</b>为代价，换取<b>零闲置成本与无限弹性</b>；适用于<b>事件驱动、突发流量、低频任务</b>，不适用于<b>长连接、强低延迟、长时计算的场景</b>。因此在本系统中，将其用于<b>图片处理与报表导出等异步任务</b>，而<b>核心交易链路仍部署在常驻服务上</b>。」</p></div>
-<h3 id="c2-4">四、与容器/K8s 的定位区别<span class="stars" style="--v:3" role="img" aria-label="本小节重要程度 3.0 / 5 · 常考" title="本小节重要程度 3.0 / 5 · 常考"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th></th><th>Serverless（FaaS）</th><th>容器 + K8s</th></tr></thead><tbody><tr><td>部署单元</td><td>函数</td><td>容器镜像</td></tr><tr><td>伸缩粒度</td><td><b>按请求，毫秒级，可到 0</b></td><td>按 Pod，通常保留最小副本</td></tr><tr><td>运维负担</td><td><b>几乎为零</b></td><td>需维护集群、调度、网络</td></tr><tr><td>状态</td><td>无状态</td><td>可有状态（StatefulSet）</td></tr><tr><td>长任务/长连接</td><td>不适合</td><td>适合</td></tr><tr><td>成本模型</td><td>按调用</td><td>按节点常驻</td></tr><tr><td>适用</td><td>突发、低频、事件驱动</td><td>稳定高负载、复杂服务</td></tr></tbody></table></div>
-<div class="callout"><p><b>一句话判据</b>：<b>「负载是否可预测、是否长驻」</b>决定选容器还是 FaaS。稳定高负载用容器更便宜（FaaS 高频调用时单价反而高）；波动剧烈、低频用 FaaS 更省。</p></div>
-<h3 id="c2-5">五、Serverless 与云原生的关系<span class="stars" style="--v:3" role="img" aria-label="本小节重要程度 3.0 / 5 · 常考" title="本小节重要程度 3.0 / 5 · 常考"></span></h3>
-<p>云原生四要素（容器、微服务、DevOps、持续交付）里，Serverless 是<b>容器与微服务的进一步抽象</b>：</p>
-<pre class="ascii">物理机 → 虚拟机 → 容器 → Serverless（函数）
-        （每次抽象都在删掉一层运维职责）</pre>
-<div class="callout"><p>所以<b>「Serverless 是云原生的终极形态之一」这句话是对的</b>，但要在后面补一句「代价是控制力下降」——单纯说「终极」在论文里会被认为缺权衡。</p></div>
-<h3 id="c2-6">六、典型案例模式<span class="stars" style="--v:2.5" role="img" aria-label="本小节重要程度 2.5 / 5 · 次常考" title="本小节重要程度 2.5 / 5 · 次常考"></span></h3>
-<div class="tbl"><table class="small"><thead><tr><th>模式</th><th>场景</th><th>说明</th></tr></thead><tbody><tr><td><b>事件驱动处理</b></td><td>上传图片 → 自动压缩/转码</td><td>对象存储事件触发函数</td></tr><tr><td><b>API 后端（BFF）</b></td><td>移动端聚合接口</td><td>每端点一个函数，独立伸缩</td></tr><tr><td><b>定时任务</b></td><td>每日报表、数据同步</td><td>定时触发器替代 cron 机器</td></tr><tr><td><b>Webhook 接收</b></td><td>第三方回调</td><td>天然突发、低频</td></tr><tr><td><b>流式处理</b></td><td>消息队列消费</td><td>与 Kafka/MQ 触发器结合</td></tr></tbody></table></div>
-<h3 id="c2-7">真题怎么考</h3>
-<ol><li>Serverless 的核心特征（尤其「按执行计费」「自动缩到 0」「无状态」）</li><li>适用/不适用场景判断（长连接、长任务 → 不适用）</li><li>FaaS 与 BaaS 的区别</li><li>冷启动的影响与缓解手段</li><li>与容器方案的选型对比</li></ol>
-</div></section>
-
 <section id="sP">
-<h2><span class="no">4</span>课件精讲：希赛 PPT 这一章怎么讲</h2>
+<h2><span class="no">3</span>课件精讲：希赛 PPT 这一章怎么讲</h2>
 <p class="sub">对照希赛《精讲课件》逐页整理：保留原知识卡里的重要内容，下面补上课件强调的口径、数字、例题与答题话术。带「PPT 例题」的是课件原题。</p>
 <div class="md">
 <h4>一、课件定位：云原生是案例和论文的「新宠」<span class="stars" style="--v:2.5" role="img" aria-label="本块重要程度 2.5 / 5 · 次常考" title="本块重要程度 2.5 / 5 · 次常考"></span></h4>
 <ul><li>第 8 章案例特训给云原生的星级是「<b>★★（案例高频）</b>」，同时在云计算/云原生章节里给了定义、设计原则、架构模式、反模式、微服务设计约束——这一页按它逐条对齐。</li><li><b>云计算定义（PPT）</b>：集合大量计算设备和资源，对用户<b>屏蔽底层差异</b>的分布式处理架构；用户与提供实际服务的计算资源<b>相分离</b>。优点：超大规模、虚拟化、高可靠性、高可伸缩性、按需服务、成本低（前期投入低、综合使用成本也低）。</li><li><b>三类服务 + 三类部署</b>：IaaS（服务器、存储、网络）&lt; PaaS（虚拟中间件、运行环境和操作系统）&lt; SaaS（多租户、直接提供应用程序）；公有云 / 私有云 / 混合云。</li><li><b>云计算五层架构</b>：应用层（软件服务）— 管理层（安全管理、服务目录、服务组合、订阅管理、计量、质量）— 用户访问层 — 平台层 — 资源层（服务器、存储、网络、防火墙等虚拟化）。</li></ul>
-<h4>二、云原生四要素 + 七条设计原则 + 七种模式 + 三条反模式（必背）<span class="stars" style="--v:4" role="img" aria-label="本块重要程度 4.0 / 5 · 重点" title="本块重要程度 4.0 / 5 · 重点"></span></h4>
-<ul><li><b>云原生定义</b>：基于分布部署和统一运管的分布式云，以<b>容器、微服务、DevOps</b> 等技术为基础建立的一套云技术产品体系；四要素 = <b>容器 + 微服务 + DevOps + 持续交付</b>（On-cloud 到 In-cloud）。</li><li><b>云原生架构设计原则（7 条）</b>：① 服务化原则（微服务）；② 弹性原则（按业务变化自动伸缩）；③ 可观测原则（日志、链路跟踪、度量）；④ 韧性原则（抵御异常）；⑤ 所有过程自动化原则（自动化交付工具）；⑥ <b>零信任原则</b>（默认不信任内外部任何人/设备/系统）；⑦ 架构持续演进原则。</li><li><b>云原生架构模式（7 种）</b>：服务化架构、<b>Mesh 化（服务网格）</b>、<b>Serverless 模式</b>、存储计算分离、分布式事务、可观测架构、事件驱动架构。</li><li><b>云原生反模式（3 条）</b>：庞大的单体应用（该拆不拆）、<b>单体应用「硬拆」为微服务</b>（为拆而拆、数据依赖、性能降低）、<b>缺乏自动化能力的微服务</b>（手动维护大量微服务不现实）。</li><li><b>微服务设计约束（4 条）</b>：① 个体约束（改一个微服务不能影响另一个）；② 横向关系（通过第三方<b>服务注册中心</b>满足可发现性）；③ 纵向约束（<b>数据是微服务的私产</b>，访问必须经过微服务）；④ 全局分布式约束（高效运维整个系统）。</li><li><b>课件口径提醒</b>：这套 2023 精讲课件只在「云原生架构模式」里点名 <b>Serverless 模式</b>（与 Mesh、存储计算分离、分布式事务等并列），并把<b>零信任</b>写进云原生设计原则；Serverless/FaaS 的冷启动、BaaS 等细节按页面知识卡（V08 视频）与教材口径记忆。</li></ul>
+<h4>二、云原生四要素 + 七条设计原则（必背）<span class="stars" style="--v:4" role="img" aria-label="本块重要程度 4.0 / 5 · 重点" title="本块重要程度 4.0 / 5 · 重点"></span></h4>
+<ul><li><b>云原生定义</b>：基于分布部署和统一运管的分布式云，以<b>容器、微服务、DevOps</b> 等技术为基础建立的一套云技术产品体系；四要素 = <b>容器 + 微服务 + DevOps + 持续交付</b>（On-cloud 到 In-cloud）。</li><li><b>云原生架构设计原则（7 条）</b>：① 服务化原则（微服务）；② 弹性原则（按业务变化自动伸缩）；③ 可观测原则（日志、链路跟踪、度量）；④ 韧性原则（抵御异常）；⑤ 所有过程自动化原则（自动化交付工具）；⑥ <b>零信任原则</b>（默认不信任内外部任何人/设备/系统）；⑦ 架构持续演进原则。</li><li><b>课件口径提醒</b>：这套 2023 精讲课件只在「云原生架构模式」里点名 <b>Serverless 模式</b>（与 Mesh、存储计算分离、分布式事务等并列），并把<b>零信任</b>写进云原生设计原则；Serverless/FaaS 的冷启动、BaaS 等细节按页面知识卡（V08 视频）与教材口径记忆。</li></ul>
 <div class="callout"><p>PPT 答题话术（案例改造题）：改造步骤按「拆分服务边界（领域驱动）→ 容器化 → 服务注册/发现 + 网关 → 配置中心与可观测 → 持续交付（DevOps）→ 弹性伸缩 / 容错」写，再点名上面 7 条设计原则与 3 条反模式，避免写成「上云就是买虚拟机」。</p></div>
 </div>
 </section>
 
 <section id="sU">
-<h2><span class="no">5</span>子章节精学：知识点 · 考点 · 举例 · 口诀 · 宫殿</h2>
-<p class="sub">把本页正文与课件精讲重新拆成 <b>5 个</b>子章节（过细、过简单的条目按关联性合并），每个子章节配上 <b>星级</b> + <b>知识点 / 考点 / 举例 / 口诀 / 宫殿</b> 五样东西。本页记忆宫殿：<b>云上机场</b>——值机大厅（三种服务 + 部署 + 五特征）→ 登机口（四要素 + 七原则）→ 停机坪（七种模式 + 三条反模式）→ 无人便利店（Serverless）→ 边界哨所（边缘计算）。</p>
-<div class="ujump"><a href="#u1"><span class="un">1</span>云计算：三种服务 + 四种部署 + 五特征<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="#u2"><span class="un">2</span>云原生四要素 + 七个设计原则<span class="stars" style="--v:4" role="img" aria-label="本子章节重要程度 4.0 / 5 · 重点" title="本子章节重要程度 4.0 / 5 · 重点"></span></a><a href="#u3"><span class="un">3</span>云原生七种模式 + 三条反模式 + 微服务约束<span class="stars" style="--v:3.5" role="img" aria-label="本子章节重要程度 3.5 / 5 · 次重点" title="本子章节重要程度 3.5 / 5 · 次重点"></span></a><a href="#u4"><span class="un">4</span>Serverless：五特征与五个代价<span class="stars" style="--v:3.5" role="img" aria-label="本子章节重要程度 3.5 / 5 · 次重点" title="本子章节重要程度 3.5 / 5 · 次重点"></span></a><a href="#u5"><span class="un">5</span>边缘计算与云边协同<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a></div>
+<h2><span class="no">4</span>子章节精学：知识点 · 考点 · 举例 · 口诀 · 宫殿</h2>
+<p class="sub">把本页正文与课件精讲重新拆成 <b>3 个</b>子章节（过细、过简单的条目按关联性合并），每个子章节配上 <b>星级</b> + <b>知识点 / 考点 / 举例 / 口诀 / 宫殿</b> 五样东西。本页记忆宫殿：<b>云上机场·出发厅</b>——值机大厅（三种服务 + 部署 + 五特征）→ 登机口（云原生四要素 + 七原则）→ 边缘计算与云边协同。</p>
+<div class="ujump"><a href="#u1"><span class="un">1</span>云计算：三种服务 + 四种部署 + 五特征<span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span></a><a href="#u2"><span class="un">2</span>云原生四要素 + 七个设计原则<span class="stars" style="--v:4" role="img" aria-label="本子章节重要程度 4.0 / 5 · 重点" title="本子章节重要程度 4.0 / 5 · 重点"></span></a><a href="#u3"><span class="un">3</span>边缘计算与云边协同<span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span></a></div>
 <div class="ugrid">
 <article class="ucard">
 <h3 id="u1"><span class="un">1</span> <span class="ut">云计算：三种服务 + 四种部署 + 五特征</span><span class="stars" style="--v:3" role="img" aria-label="本子章节重要程度 3.0 / 5 · 常考" title="本子章节重要程度 3.0 / 5 · 常考"></span><a class="usrc" href="#c1-1">正文 c1-1 ↑</a></h3>
@@ -1735,27 +1709,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 </div>
 </article>
 <article class="ucard">
-<h3 id="u3"><span class="un">3</span> <span class="ut">云原生七种模式 + 三条反模式 + 微服务约束</span><span class="stars" style="--v:3.5" role="img" aria-label="本子章节重要程度 3.5 / 5 · 次重点" title="本子章节重要程度 3.5 / 5 · 次重点"></span><a class="usrc" href="#sP">正文 sP ↑</a></h3>
-<div class="ug">
-<div class="ub ub-kp"><span class="uk">知识点</span><div class="uv">七种模式：<b>服务化、Mesh 化、Serverless、存储计算分离、分布式事务、可观测架构、事件驱动</b>。三条反模式：<b>庞大单体</b>、<b>单体「硬拆」成微服务</b>、<b>缺乏自动化能力的微服务</b>。四条微服务约束：个体约束、横向（服务注册中心）、纵向（数据是私产）、全局分布式。</div></div>
-<div class="ub ub-ex"><span class="uk">考点</span><div class="uv">案例「改造为云原生」先避坑：别把单体硬拆、别拆了却不做自动化；「数据是微服务的私产」是纵向约束的题眼。</div></div>
-<div class="ub ub-eg"><span class="uk">举例</span><div class="uv">把一整块铸铁锅敲碎硬当零件（硬拆）会漏数据；先看业务边界再下刀，拆完还要有自动流水线把零件装回去（自动化）。</div></div>
-<div class="ub ub-mn"><span class="uk">口诀</span><div class="uv">不拆大单体、不硬拆单体、不做无自动化微服务</div></div>
-<div class="ub ub-pl"><span class="uk">宫殿</span><div class="uv">【停机坪】七条跑道贴着七个模式名；跑道头立三块红牌：大单体、硬拆、无自动化；旁边四个围栏把每架小飞机的数据锁在自己机库里。</div></div>
-</div>
-</article>
-<article class="ucard">
-<h3 id="u4"><span class="un">4</span> <span class="ut">Serverless：五特征与五个代价</span><span class="stars" style="--v:3.5" role="img" aria-label="本子章节重要程度 3.5 / 5 · 次重点" title="本子章节重要程度 3.5 / 5 · 次重点"></span><a class="usrc" href="#c2-2">正文 c2-2 ↑</a></h3>
-<div class="ug">
-<div class="ub ub-kp"><span class="uk">知识点</span><div class="uv">三种形态（FaaS / BaaS 等）；五特征：<b>免运维、弹到零、事件驱动、按执行计费、无状态</b>；五个约束：冷启动、执行时长上限、无状态、本地调试难、厂商锁定。与容器 / K8s 的区别：容器管到编排、Serverless 连机器都不看。</div></div>
-<div class="ub ub-ex"><span class="uk">考点</span><div class="uv">案例分析「什么场景适合 Serverless」：突发、低频、事件触发（图片处理、定时任务、IoT 上报）；不适合长驻、重状态、超长计算。</div></div>
-<div class="ub ub-eg"><span class="uk">举例</span><div class="uv">像无人便利店：平时灯都关着（弹到零），有人刷脸进门才亮灯结账（事件驱动），买完自动扣款（按执行计费）；但店内不能开火做饭（执行时长上限）。</div></div>
-<div class="ub ub-mn"><span class="uk">口诀</span><div class="uv">免运维、弹到零、事件驱、按执行、无状态</div></div>
-<div class="ub ub-pl"><span class="uk">宫殿</span><div class="uv">【无人便利店】门脸写着「Serverless」：灯随人亮、货架无店员、没人时全黑；后墙贴着五个小告示：冷启动、时长、无状态、难调试、锁厂商。</div></div>
-</div>
-</article>
-<article class="ucard">
-<h3 id="u5"><span class="un">5</span> <span class="ut">边缘计算与云边协同</span><span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span><a class="usrc" href="#c1-5">正文 c1-5 ↑</a></h3>
+<h3 id="u3"><span class="un">3</span> <span class="ut">边缘计算与云边协同</span><span class="stars" style="--v:2.5" role="img" aria-label="本子章节重要程度 2.5 / 5 · 次常考" title="本子章节重要程度 2.5 / 5 · 次常考"></span><a class="usrc" href="#c1-5">正文 c1-5 ↑</a></h3>
 <div class="ug">
 <div class="ub ub-kp"><span class="uk">知识点</span><div class="uv">边缘计算把计算放到<b>靠近数据源</b>（基站 / 网关 / 现场）：优势是<b>低时延、省带宽、数据本地合规</b>；短板是算力受限、运维分散。云边协同：<b>边缘做实时与轻量推理，云做训练、全局调度与长周期存储</b>。</div></div>
 <div class="ub ub-ex"><span class="uk">考点</span><div class="uv">选择题考「边缘计算的优点」「哪些场景适合边缘」；案例里物联网 / 工业质检 / 车路协同，答「云边协同」比只写「上云」得分高。</div></div>
@@ -1768,18 +1722,19 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 </section>
 
 <section id="sM">
-<h2><span class="no">6</span>记忆口诀（4 条）</h2>
+<h2><span class="no">5</span>记忆口诀（5 条）</h2>
 <p class="sub">每条口诀对应上面某一节；先出声读三遍，再闭眼回想它展开的是哪几条。</p>
 <div class="mnemo-grid">
 <div class="mnemo"><span class="seal">一</span><div><p class="line">IaaS 给机器，PaaS 给环境，SaaS 给功能</p><small>三种服务模型的边界；教材还提 BaaS / DaaS。</small></div></div>
-<div class="mnemo"><span class="seal">二</span><div><p class="line">云原生四件套：容器、微服务、DevOps、网格</p><small>四要素；服务网格管东西向流量，API 网关管南北向。</small></div></div>
-<div class="mnemo"><span class="seal">三</span><div><p class="line">Serverless 五特征：免运维、弹到零、事件驱、按执行、无状态</p><small>对应代价：冷启动、执行时长上限、状态外置、并发配额、厂商锁定。</small></div></div>
+<div class="mnemo"><span class="seal">二</span><div><p class="line">云原生四件套：容器、微服务、DevOps、网格</p><small>服务网格管东西向流量，API 网关管南北向。</small></div></div>
+<div class="mnemo"><span class="seal">三</span><div><p class="line">六原则：服务化、弹性、可观测、韧性、自动化、零信任</p><small>可观测三支柱：日志、指标、链路追踪。</small></div></div>
 <div class="mnemo"><span class="seal">四</span><div><p class="line">上云五步：容器 → 拆服务 → 注册配置 → 网关可观测 → CICD</p><small>案例改造题按这五步答，每步补一句「解决了什么」。</small></div></div>
+<div class="mnemo"><span class="seal">五</span><div><p class="line">边缘计算：靠近数据、低时延、省带宽、数据不出域</p><small>雾计算在云与端之间，云边协同 = 云训练 + 边推理。</small></div></div>
 </div>
 </section>
 
 <section id="sQ">
-<h2><span class="no">7</span>真题演练（3 题）</h2>
+<h2><span class="no">6</span>真题演练（3 题）</h2>
 <p class="sub">点选项即判对错、出解析。全部来自本地真题库（2020下–2026上，共 9 套）；2025下、2026上为考生回忆版，题干可能不完整。</p>
 <div class="scorebar"><span id="score">已答 0/3 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
 <div id="quiz"></div>
@@ -1787,7 +1742,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 </section>
 
 <section id="sD">
-<h2><span class="no">8</span>真题分布（综合 · 案例 · 论文）</h2>
+<h2><span class="no">7</span>真题分布（综合 · 案例 · 论文）</h2>
 <p class="sub">综合知识按本页关键词从 9 套真题里命中的题数；案例 / 论文按题目与材料关键词自动匹配，用来判断「这一章在案例和论文里怎么考」。</p>
 <div class="tbl"><table class="small"><thead><tr><th>年份</th><th>本页相关综合知识题数</th></tr></thead><tbody><tr><td><b>2025上</b></td><td>2</td></tr><tr><td><b>2026上</b></td><td>1</td></tr></tbody></table></div>
 <h3>案例怎么考</h3><ul class="qlist"><li><span class="yr">2022下</span>Web应用（MQTT协议、边缘计算、云计算）（试题五）</li><li><span class="yr">2023下</span>Web系统架构（JWT认证与Web安全）（试题二）</li><li><span class="yr">2024上</span>软件架构设计与评估（试题一）</li></ul>
@@ -1795,59 +1750,53 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 </section>
 
 <section id="sF">
-<h2><span class="no">9</span>记忆卡片（7 张）：点一下翻面</h2>
+<h2><span class="no">8</span>记忆卡片（7 张）：点一下翻面</h2>
 <p class="sub">正面是问题，点开看答案。每天 3 分钟过一遍，答不上的回看对应小节。</p>
 <div class="scorebar"><button class="btn solid" type="button" id="flipAll">全部翻开</button><button class="btn" type="button" id="flipNone">全部盖住</button><button class="btn" type="button" id="shuffle">打乱顺序</button><span id="fcstat">0 / 7 已翻看</span></div>
 <div id="cards"></div>
 </section>
 
 <section id="sC">
-<h2><span class="no">10</span>自测清单：能做到才算过</h2>
+<h2><span class="no">9</span>自测清单：能做到才算过</h2>
 <div class="card"><div class="bar"><i id="bar"></i></div>
 <p class="figcap" id="chkhint">勾选进度自动保存在本机浏览器</p>
-<ul class="chk-list"><li><input type="checkbox" class="chk" id="k1" data-k="k1"><label for="k1">能说出 IaaS / PaaS / SaaS 的边界与至少两个例子</label></li><li><input type="checkbox" class="chk" id="k2" data-k="k2"><label for="k2">能默写云原生四要素与六个设计原则</label></li><li><input type="checkbox" class="chk" id="k3" data-k="k3"><label for="k3">能说清服务网格（东西向）与 API 网关（南北向）的区别</label></li><li><input type="checkbox" class="chk" id="k4" data-k="k4"><label for="k4">能说出 Serverless 三形态、五特征、五代价，并判断什么场景不适合 FaaS</label></li><li><input type="checkbox" class="chk" id="k5" data-k="k5"><label for="k5">能用五步答出「单体系统改造上云」的案例方案</label></li><li><input type="checkbox" class="chk" id="k6" data-k="k6"><label for="k6">本页真题正确率 ≥ 80%</label></li></ul></div>
+<ul class="chk-list"><li><input type="checkbox" class="chk" id="k1" data-k="k1"><label for="k1">能说出 IaaS / PaaS / SaaS 的边界与至少两个例子</label></li><li><input type="checkbox" class="chk" id="k2" data-k="k2"><label for="k2">能默写云原生四要素与六个设计原则</label></li><li><input type="checkbox" class="chk" id="k3" data-k="k3"><label for="k3">能说清服务网格（东西向）与 API 网关（南北向）的区别</label></li><li><input type="checkbox" class="chk" id="k4" data-k="k4"><label for="k4">能说出边缘计算的价值与云边协同方式</label></li><li><input type="checkbox" class="chk" id="k5" data-k="k5"><label for="k5">能用五步答出「单体系统改造上云」的案例方案</label></li><li><input type="checkbox" class="chk" id="k6" data-k="k6"><label for="k6">本页真题正确率 ≥ 85%</label></li></ul></div>
 </section>
 
 <section id="sV">
-<h2><span class="no">11</span>配套视频：本地路径 · 共 9 段</h2>
+<h2><span class="no">10</span>配套视频：本地路径 · 共 4 段</h2>
 <p class="sub">对应本机的希赛精讲视频，根目录 <code>~/Downloads/软考视频课程/</code>（页面里的链接是相对路径 <code>../../../Downloads/软考视频课程/</code>，从 <code>09-考点图解/</code> 往上 3 级）。在浏览器 / Obsidian 里直接打开本页时，点任意一行即用默认播放器播放该视频；点行尾 <button class="vcp vcp-demo" type="button" tabindex="-1" aria-hidden="true"></button> 可复制完整路径。若是在 WorkBuddy 预览面板里（本地服务加载，浏览器不允许打开本地文件），点视频行会自动复制完整路径并提示，把路径粘到访达「前往文件夹」即可播放。</p>
 <div class="vgroups">
 <div class="vgroup">
-<div class="vgh"><span class="vch">V08</span><b class="vcn">8. 案例特训专题【架构设计】</b><span class="vr">8.19–8.27 云计算 / 云原生 / 边缘计算</span><span class="vn">约 35 分钟</span><span class="vcount">9 段</span><a class="vdir" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】" title="打开文件夹：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】">打开文件夹 ↗</a></div>
+<div class="vgh"><span class="vch">V08</span><b class="vcn">8. 案例特训专题【架构设计】</b><span class="vr">8.19–8.22 云计算概念与架构 / 云原生 / 边缘计算</span><span class="vn">约 30 分钟</span><span class="vcount">4 段</span><a class="vdir" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】" title="打开文件夹：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】">打开文件夹 ↗</a></div>
 <div class="vpath">~/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/</div>
 <ol class="vlist">
 <li><a class="vrow" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/%5B191%5D8.19.%20%E4%BA%91%E8%AE%A1%E7%AE%97%E6%A6%82%E5%BF%B5%E3%80%81%E4%BC%98%E7%82%B9%E5%8F%8A%E5%88%86%E7%B1%BB.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[191]8.19. 云计算概念、优点及分类.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[191]8.19. 云计算概念、优点及分类.mp4"><span class="vno">#191</span><span class="vsec">8.19</span><span class="vt">云计算概念、优点及分类</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[191]8.19. 云计算概念、优点及分类.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[191]8.19. 云计算概念、优点及分类.mp4"></button></li>
 <li><a class="vrow" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/%5B192%5D8.20.%20%E4%BA%91%E8%AE%A1%E7%AE%97%E6%9E%B6%E6%9E%84.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[192]8.20. 云计算架构.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[192]8.20. 云计算架构.mp4"><span class="vno">#192</span><span class="vsec">8.20</span><span class="vt">云计算架构</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[192]8.20. 云计算架构.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[192]8.20. 云计算架构.mp4"></button></li>
 <li><a class="vrow" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/%5B193%5D8.21.%20%E4%BA%91%E5%8E%9F%E7%94%9F%E6%9E%B6%E6%9E%84.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[193]8.21. 云原生架构.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[193]8.21. 云原生架构.mp4"><span class="vno">#193</span><span class="vsec">8.21</span><span class="vt">云原生架构</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[193]8.21. 云原生架构.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[193]8.21. 云原生架构.mp4"></button></li>
 <li><a class="vrow" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/%5B194%5D8.22.%20%E8%BE%B9%E7%BC%98%E8%AE%A1%E7%AE%97.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[194]8.22. 边缘计算.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[194]8.22. 边缘计算.mp4"><span class="vno">#194</span><span class="vsec">8.22</span><span class="vt">边缘计算</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[194]8.22. 边缘计算.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[194]8.22. 边缘计算.mp4"></button></li>
-<li><a class="vrow" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/%5B195%5D8.23.%20%E6%9E%B6%E6%9E%84%E8%AF%84%E4%BC%B0.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[195]8.23. 架构评估.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[195]8.23. 架构评估.mp4"><span class="vno">#195</span><span class="vsec">8.23</span><span class="vt">架构评估</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[195]8.23. 架构评估.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[195]8.23. 架构评估.mp4"></button></li>
-<li><a class="vrow" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/%5B196%5D8.24.%20%E5%A4%A7%E5%9E%8B%E7%BD%91%E7%AB%99%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E6%BC%94%E5%8C%96.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[196]8.24. 大型网站系统架构演化.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[196]8.24. 大型网站系统架构演化.mp4"><span class="vno">#196</span><span class="vsec">8.24</span><span class="vt">大型网站系统架构演化</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[196]8.24. 大型网站系统架构演化.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[196]8.24. 大型网站系统架构演化.mp4"></button></li>
-<li><a class="vrow" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/%5B197%5D8.25.%20%E5%8D%95%E4%BD%93%E6%9E%B6%E6%9E%84%E5%88%B0%E5%9E%82%E7%9B%B4%E6%9E%B6%E6%9E%84.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[197]8.25. 单体架构到垂直架构.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[197]8.25. 单体架构到垂直架构.mp4"><span class="vno">#197</span><span class="vsec">8.25</span><span class="vt">单体架构到垂直架构</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[197]8.25. 单体架构到垂直架构.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[197]8.25. 单体架构到垂直架构.mp4"></button></li>
-<li><a class="vrow" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/%5B198%5D8.26.%20%E4%BD%BF%E7%94%A8%E7%BC%93%E5%AD%98%E6%94%B9%E5%96%84%E7%BD%91%E7%AB%99%E6%80%A7%E8%83%BD.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[198]8.26. 使用缓存改善网站性能.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[198]8.26. 使用缓存改善网站性能.mp4"><span class="vno">#198</span><span class="vsec">8.26</span><span class="vt">使用缓存改善网站性能</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[198]8.26. 使用缓存改善网站性能.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[198]8.26. 使用缓存改善网站性能.mp4"></button></li>
-<li><a class="vrow" href="../../../Downloads/软考视频课程/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/8.%20%E6%A1%88%E4%BE%8B%E7%89%B9%E8%AE%AD%E4%B8%93%E9%A2%98%E3%80%90%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E3%80%91/%5B199%5D8.27.%20%E7%BC%93%E5%AD%98%E4%B8%8E%E6%95%B0%E6%8D%AE%E5%BA%93%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%80%E8%87%B4%E6%80%A7%E9%97%AE%E9%A2%98.mp4" target="_blank" rel="noopener" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[199]8.27. 缓存与数据库的数据一致性问题.mp4" title="完整路径：/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[199]8.27. 缓存与数据库的数据一致性问题.mp4"><span class="vno">#199</span><span class="vsec">8.27</span><span class="vt">缓存与数据库的数据一致性问题</span></a><button class="vcp" type="button" data-p="/Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[199]8.27. 缓存与数据库的数据一致性问题.mp4" title="复制完整路径" aria-label="复制完整路径 /Users/wangqiwei/Downloads/软考视频课程/8. 案例特训专题【架构设计】/8. 案例特训专题【架构设计】/[199]8.27. 缓存与数据库的数据一致性问题.mp4"></button></li>
 </ol>
 </div>
 </div>
 </section>
 
 <section id="sO">
-<h2><span class="no">12</span>关联 Obsidian 知识库</h2>
+<h2><span class="no">11</span>关联 Obsidian 知识库</h2>
 <p class="sub">点下面的卡片直接跳到知识库里对应的笔记（需要先打开 Obsidian）。</p>
 <div class="links">
 <a class="ob" href="https://lujaywang.github.io/"><b>云原生架构 · 知识卡</b><span>服务模型、四要素、六原则、架构模式、边缘计算</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>Serverless · 知识卡</b><span>三形态、五特征、五代价、与容器对比、案例模式</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>V08 案例架构设计 · 章笔记</b><span>8.19–8.25 云计算 / 云原生 / 边缘计算</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>V08 测评题</b><span>云计算与微服务小节自检</span><span class="go">在 Obsidian 打开 →</span></a>
-<a class="ob" href="https://lujaywang.github.io/"><b>中间件与云计算 · 知识卡（相关）</b><span>S21 的云与虚拟化部分</span><span class="go">在 Obsidian 打开 →</span></a>
+<a class="ob" href="https://lujaywang.github.io/"><b>V08 案例架构设计 · 章笔记</b><span>8.19–8.22 云计算 / 云原生 / 边缘计算</span><span class="go">在 Obsidian 打开 →</span></a>
+<a class="ob" href="https://lujaywang.github.io/"><b>Serverless · 知识卡（下一站）</b><span>S47 的三形态、五特征、五代价</span><span class="go">在 Obsidian 打开 →</span></a>
+<a class="ob" href="https://lujaywang.github.io/"><b>中间件与云计算 · 知识卡（相关）</b><span>S48 的云与虚拟化部分</span><span class="go">在 Obsidian 打开 →</span></a>
 <a class="ob" href="https://lujaywang.github.io/"><b>备考总览</b><span>W6 任务与自测节点</span><span class="go">在 Obsidian 打开 →</span></a>
 </div>
 <div class="pager">
-<a href="./13-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>‹ 上一张</span><b>12 信息系统架构与层次式架构</b></a>
-<a class="nx" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>下一张 ›</span><b>14 SOA 与微服务架构</b></a>
+<a href="./42-%E5%B1%82%E6%AC%A1%E5%BC%8F%E6%9E%B6%E6%9E%84-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>‹ 上一张</span><b>12.2 层次式架构：四层职责 · MVC/MVP/MVVM · DAO</b></a>
+<a class="nx" href="./43-Serverless-%E8%80%83%E7%82%B9%E5%8D%A1.html"><span>下一张 ›</span><b>13.2 Serverless：三形态 · 五特征 · 五代价</b></a>
 </div>
 </section>
 
-<footer>内容来源：Obsidian 知识卡（M2-架构风格与技术专题/云原生架构、M2-架构风格与技术专题/Serverless）；真题来源：本地真题库 2020下–2026上 共 9 套 / 750 题。2025下、2026上为考生回忆版，题干可能不完整；2024下 65–69 为来源重构版；案例 / 论文列表按关键词自动匹配，仅供定位考法。<br>返回 <a href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html">总目录与检索</a> · 由知识卡与真题库自动生成，随知识库同步。</footer>
+<footer>内容来源：Obsidian 知识卡（M2-架构风格与技术专题/云原生架构）；真题来源：本地真题库 2020下–2026上 共 9 套 / 750 题。2025下、2026上为考生回忆版，题干可能不完整；2024下 65–69 为来源重构版；案例 / 论文列表按关键词自动匹配，仅供定位考法。<br>返回 <a href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html">总目录与检索</a> · 由知识卡与真题库自动生成，随知识库同步。</footer>
 
 </main>
 
@@ -1855,7 +1804,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 (function(){
   var PAGE = '14-云原生与Serverless-考点卡';
   var QUIZ = [{"src":"2025上 · 综合知识 · 第12题","stem":"以下 () 属于微服务断路器模式的状态","opts":["激活状态,关闭状态,休眠状态","打开状态,关闭状态,熔断状态","打开状态,关闭状态,半打开状态","打开状态,休眠状态,挂起状态"],"a":2,"exp":"断路器模式是云计算和微服务架构中的一种保护性设计模式,其目的是避免系统中的调用链出现故障时,导致系统崩溃。通过断路器模式,可以检测到系统的故障并及时切断不稳定的调用,防止对失败的操作进行连续请求,保护服务的正常运行。断路器模式包含以下三个主要状态: 关闭状态 (Closed): 初始状态,允许请求通过。如果请求失败次数超过阈值,则状态切换为「打开状态」。 打开状态 (Open): 不允许请求通过,直接返回错误。经过一段时间后,将状态切换为「半开状态」。 半开状态 (Half-Open): 允许部分请求通过。如果请求成功,则状态切换为关闭状态;否则,切换回打开状态。","i":"91ed5964"},{"src":"2025上 · 综合知识 · 第53题","stem":"以下 () 不是边缘计算的特点?","opts":["降低功耗","提高带宽","低延迟","提高安全"],"a":1,"exp":"边缘计算是指数据可以在本地端 (边缘端) 处理计算,减少传输时间,增强效率性能,其核心特点包括低延迟、减少带宽需求、提高安全性、分布式计算。","i":"90c77e6a"},{"src":"2026上 · 综合知识 · 第25题","stem":"雾计算与边缘计算（）是正确的。","opts":["雾计算不需要边缘节点支持","雾计算不处理实时数据（边缘计算处理）","边缘计算仅依赖无线网络连接","边缘计算更贴近终端设备"],"a":3,"exp":"边缘计算通常部署在更贴近终端和数据源的位置。","i":"84afc48b"}];
-  var CARDS = [{"q":"云计算的三种服务模型与边界记法？","a":"IaaS（给机器，管 OS 以上）、PaaS（给运行环境，只管应用与数据）、SaaS（给功能，只管用）。"},{"q":"云计算的五种基本特征？","a":"按需自服务、广泛网络访问、资源池化、快速弹性、可计量服务。四种部署模式：公有云、私有云、混合云、社区云。"},{"q":"云原生四要素是什么？","a":"容器化、微服务、DevOps / 持续交付、服务网格。"},{"q":"云原生六个设计原则？","a":"服务化、弹性、可观测、韧性、自动化、零信任。"},{"q":"Serverless 的三种形态？","a":"FaaS（函数即服务）、BaaS（后端即服务）、Serverless 容器（如 Fargate / Knative）。"},{"q":"Serverless 的五个核心特征？","a":"免运维、自动弹性（可缩到 0）、事件驱动、按执行计费、无状态。"},{"q":"Serverless 的五个代价 / 约束？","a":"冷启动延迟、执行时长上限（通常 15 分钟内）、无状态需外置、并发与连接数限制、厂商锁定。"}];
+  var CARDS = [{"q":"云计算的三种服务模型与边界记法？","a":"IaaS（给机器，管 OS 以上）、PaaS（给运行环境，只管应用与数据）、SaaS（给功能，只管用）。"},{"q":"云计算的五种基本特征？","a":"按需自服务、广泛网络访问、资源池化、快速弹性、可计量服务。四种部署模式：公有云、私有云、混合云、社区云。"},{"q":"云原生四要素是什么？","a":"容器化、微服务、DevOps / 持续交付、服务网格。"},{"q":"云原生六个设计原则？","a":"服务化、弹性、可观测、韧性、自动化、零信任。"},{"q":"边缘计算与雾计算的区别？","a":"边缘计算在靠近数据源的设备 / 网关侧处理，降时延、省带宽、数据不出域；雾计算是介于云与端之间的中间层，强调网络侧协同；两者常与云边协同一起考。"},{"q":"为什么容器比虚拟机更适合云原生？","a":"容器共享宿主机内核、镜像小、秒级启动、密度高，便于弹性伸缩与 CI/CD；虚拟机隔离强但重、启动慢。"},{"q":"云原生架构的常见反模式？","a":"庞大单体、硬拆微服务、缺乏自动化；对应解法是合理拆分、服务治理与全流程自动化。"}];
 
   var quizEl = document.getElementById('quiz');
   if (quizEl && QUIZ.length){
