@@ -1556,6 +1556,11 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 .sync-card .dbtn{padding:7px 15px}
 .sync-meta{font-size:11.5px;color:var(--faint);line-height:1.8;margin-top:8px}
 .sync-meta b{color:var(--muted);font-weight:600}
+.sync-code{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;font-size:11.5px;color:var(--muted);line-height:1.8}
+.sync-code b{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--ink);background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:1px 7px;user-select:all}
+.sync-code input{font:inherit;font-size:11.5px;padding:5px 9px;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface-2);color:var(--ink);width:132px;letter-spacing:.06em}
+.sync-code .dbtn{padding:4px 11px;font-size:11.5px}
+.sync-code[hidden]{display:none!important}
 .sync-log{margin-top:6px;font-size:11.5px;color:var(--muted);line-height:1.75;overflow-wrap:anywhere}
 .sync-log.err{color:var(--bad)}
 .sync-help{margin-top:10px;font-size:12px;color:var(--muted);line-height:1.8}
@@ -2791,8 +2796,10 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   var W = window, D = document;
   var FILE = 'arch-exam-data.json';
   var API = 'https://api.github.com';
-  var CFG = {token:'wb-gh-token', gist:'wb-gh-gist', meta:'wb-gh-meta', dirty:'wb-dirty-at'};
+  var CFG = {token:'wb-gh-token', gist:'wb-gh-gist', meta:'wb-gh-meta', dirty:'wb-dirty-at', dev:'wb-dev', off:'wb-gh-off'};
   var SYNC_KEYS = ['wb-visited','wb-days','wb-quiz','wb-srs','wb-fav','wb-fav-at','wb-fav-del','wb-last','wb-cleared'];
+  /* 构建期内置（gist_secret.py → 简单混淆）：{b:密文, k:密钥} 或 null */
+  var SEC = {"b": "Wh1SSgswYmhNTWokN3gzF1GvyOGv9JXGwqqVz8TK1uTH36tTQAZEZzguMWwVHh9dDDJmJi3T1Y7Knfn7ueu0wpWDjOC28KH1DQ", "k": "0a97ad10fcc2"};
 
   function $(s, r){ return (r || D).querySelector(s); }
   function rawGet(k){ try{ return localStorage.getItem(k) || ''; }catch(e){ return ''; } }
@@ -2813,6 +2820,37 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     try{ D.dispatchEvent(new CustomEvent('wbday')); D.dispatchEvent(new CustomEvent('wbquiz')); D.dispatchEvent(new CustomEvent('wbsrs')); D.dispatchEvent(new CustomEvent('wbdata')); }catch(e){}
   }
   function emit(name){ try{ D.dispatchEvent(new CustomEvent(name)); }catch(e){} }
+
+  /* ---------- 内置 token 还原（简单 XOR + Base64，只做混淆、不是真加密） ---------- */
+  function b64bytes(t){
+    t = String(t || '').replace(/-/g, '+').replace(/_/g, '/');
+    while (t.length % 4) t += '=';
+    var bin = atob(t), a = new Uint8Array(bin.length), i;
+    for (i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i);
+    return a;
+  }
+  function decodeSecret(){
+    if (!SEC || !SEC.b || !SEC.k) return null;
+    try{
+      var raw = b64bytes(SEC.b), k = SEC.k, i, out = [];
+      for (i = 0; i < raw.length; i++) out.push(raw[i] ^ (k.charCodeAt(i % k.length) || 0) ^ ((i * 7 + 13) & 255));
+      var txt = '';
+      if (typeof TextDecoder === 'function') txt = new TextDecoder('utf-8').decode(new Uint8Array(out));
+      else { for (i = 0; i < out.length; i++) txt += String.fromCharCode(out[i]); }
+      var cut = txt.lastIndexOf('|');
+      return cut < 0 ? {token: txt, gist: ''} : {token: txt.slice(0, cut), gist: txt.slice(cut + 1)};
+    }catch(e){ return null; }
+  }
+  var BUILTIN = decodeSecret();
+
+  /* ---------- 本机同步码（每个浏览器一个槽位，跨设备抄同一码即共用一份） ---------- */
+  var DEV_AB = 'abcdefghijkmnpqrstuvwxyz23456789';
+  function genDev(){ var s = '', i; for (i = 0; i < 8; i++) s += DEV_AB.charAt(Math.floor(Math.random() * DEV_AB.length)); return s; }
+  var DEV = (function(){
+    var v = rawGet(CFG.dev);
+    if (!v || !/^[a-z0-9]{6,12}$/.test(v)){ v = genDev(); rawSet(CFG.dev, v); }
+    return v;
+  })();
 
   /* ---------- 合并（纯函数，测试可直接调用） ---------- */
   function mergeDay(a, b){
@@ -2991,14 +3029,25 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   }
 
   /* ---------- 状态 ---------- */
+  var manualOff = rawGet(CFG.off) === '1';
   var state = {
-    token: rawGet(CFG.token),
+    token: '',
     gist: rawGet(CFG.gist),
     meta: parse(rawGet(CFG.meta), null),
-    syncing: false, again: false, error: '', dirty: false, lastSync: 0
+    builtin: false, syncing: false, again: false, error: '', dirty: false, lastSync: 0
   };
+  (function initAuth(){
+    if (BUILTIN && BUILTIN.token && !manualOff){
+      state.token = BUILTIN.token; state.builtin = true;
+      /* 内置固定 Gist id 优先（避免多台设备同时首次打开时各建一个 Gist） */
+      if (BUILTIN.gist){ state.gist = BUILTIN.gist; rawSet(CFG.gist, BUILTIN.gist); }
+    } else {
+      state.token = rawGet(CFG.token);
+    }
+  })();
   if (state.meta && state.meta.at) state.lastSync = nnum(state.meta.at);
-  function connected(){ return !!(state.token && state.gist); }
+  /* 内置 token 时允许「还没解析出 Gist id」也算可用：首次会先列 / 创建 Gist */
+  function connected(){ return !!(state.token && (state.gist || state.builtin)); }
   function statusText(){
     if (!connected()) return {t:'未连接', c:''};
     if (state.syncing) return {t:'同步中…', c:'busy'};
@@ -3047,25 +3096,63 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
   }
   function gistName(){ return '学习记录 · 架构考点（私有）'; }
 
-  /* ---------- 同步主流程：拉取 → 合并 → 写回本机 → 有差异则推送 ---------- */
+  /* ---------- 找出现成私有 Gist（没有就建一个） ---------- */
+  function gistFiles(payload){ var o = {}; o[FILE] = {content: JSON.stringify(payload)}; return o; }
+  var gistPending = null;
+  function ensureGist(){
+    if (state.gist) return Promise.resolve(state.gist);
+    if (gistPending) return gistPending;
+    var tok = state.token;
+    gistPending = api('GET', '/gists?per_page=100', null, tok).then(function(list){
+      var found = '';
+      if (isArr(list)) list.forEach(function(g){ if (!found && g && g.files && g.files[FILE]) found = g.id; });
+      if (found) return found;
+      var doc = {v:2, updatedAt: Date.now(), devices:{}};
+      return api('POST', '/gists', {description: gistName(), public: false, files: gistFiles(doc)}, tok).then(function(g){ return g && g.id; });
+    }).then(function(gid){
+      if (!gid) throw new Error('创建 / 查找 Gist 失败');
+      state.gist = gid; rawSet(CFG.gist, gid);
+      gistPending = null;
+      return gid;
+    }, function(e){ gistPending = null; throw e; });
+    return gistPending;
+  }
+  /* 远端文档归一：v1 单文档 → 迁移成本机这一格；v2 → 原样 */
+  function readDoc(g){
+    var raw = parseRemote(g);
+    if (raw && raw.v === 2 && isObj(raw.devices)) return raw;
+    if (raw && isObj(raw.keys)){
+      var d = {};
+      d[DEV] = {updatedAt: nnum(raw.updatedAt), keys: raw.keys};
+      return {v:2, updatedAt: nnum(raw.updatedAt), devices: d};
+    }
+    return {v:2, updatedAt: 0, devices:{}};
+  }
+
+  /* ---------- 同步主流程：拉取 → 合并（只动自己那一格）→ 写回本机 → 有差异则推送 ---------- */
   function doSync(){
     if (!connected()) return Promise.resolve();
     state.syncing = true; state.error = ''; emit('wbsync'); renderUI();
-    var tokenNow = state.token, gistId = state.gist;
-    return api('GET', '/gists/' + encodeURIComponent(gistId), null, tokenNow).then(function(g){
-      var remote = parseRemote(g) || {v:1, updatedAt:0, keys:{}};
+    var tokenNow = state.token, gid = state.gist;
+    return (gid ? Promise.resolve(gid) : ensureGist()).then(function(gidNow){
+      gid = gidNow;
+      return api('GET', '/gists/' + encodeURIComponent(gid), null, tokenNow);
+    }).then(function(g){
+      var doc = readDoc(g);
+      var slot = isObj(doc.devices[DEV]) ? doc.devices[DEV] : {updatedAt: 0, keys: {}};
+      var remote = {v:1, updatedAt: nnum(slot.updatedAt), keys: isObj(slot.keys) ? slot.keys : {}};
       var local = localPayload();
-      // 本地时间：若本地从未写过（dirty=0），用当前时间兜底，避免合并后 updatedAt=0
-      if (!local.updatedAt) local.updatedAt = nnum(remote.updatedAt) || 0;
+      if (!local.updatedAt) local.updatedAt = remote.updatedAt || 0;
       var merged = mergePayload(local, remote);
       var now = Date.now();
       var needPush = canonical(merged) !== canonical(remote);
-      merged.updatedAt = needPush ? now : (nnum(remote.updatedAt) || now);
+      merged.updatedAt = needPush ? now : (remote.updatedAt || now);
       applyKeys(merged.keys);
       if (needPush){
-        var payload = {v:1, updatedAt: merged.updatedAt, keys: merged.keys};
-        return api('PATCH', '/gists/' + encodeURIComponent(gistId), {files: (function(){ var o = {}; o[FILE] = {content: JSON.stringify(payload)}; return o; })()}, tokenNow).then(function(){
-          finishOk(merged.updatedAt, needPush);
+        doc.devices[DEV] = {updatedAt: merged.updatedAt, keys: merged.keys};
+        doc.updatedAt = Math.max(nnum(doc.updatedAt), merged.updatedAt);
+        return api('PATCH', '/gists/' + encodeURIComponent(gid), {files: gistFiles(doc)}, tokenNow).then(function(){
+          finishOk(merged.updatedAt, true);
         });
       }
       finishOk(merged.updatedAt, false);
@@ -3105,14 +3192,14 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
       }
       if (found) return found;
       // 没有现成 Gist：用当前本地数据新建一个私有 Gist
-      var payload = localPayload();
-      payload.updatedAt = payload.updatedAt || Date.now();
-      var body = {description: gistName(), public: false, files: (function(){ var o = {}; o[FILE] = {content: JSON.stringify(payload)}; return o; })()};
+      var lp = localPayload(), ts = lp.updatedAt || Date.now(), dv = {};
+      dv[DEV] = {updatedAt: ts, keys: lp.keys};
+      var body = {description: gistName(), public: false, files: gistFiles({v:2, updatedAt: ts, devices: dv})};
       return api('POST', '/gists', body, token).then(function(g){ return g && g.id; });
     }).then(function(gid){
       if (!gid) throw new Error('创建 / 查找 Gist 失败');
-      state.token = token; state.gist = gid;
-      rawSet(CFG.token, token); rawSet(CFG.gist, gid);
+      state.token = token; state.gist = gid; state.builtin = false;
+      rawSet(CFG.token, token); rawSet(CFG.gist, gid); rawDel(CFG.off);
       state.syncing = false;
       return syncNow().then(function(){ return true; });
     }).catch(function(e){
@@ -3123,9 +3210,33 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     });
   }
   function disconnect(){
-    state.token = ''; state.gist = ''; state.meta = null; state.error = ''; state.dirty = false; state.lastSync = 0;
-    rawDel(CFG.token); rawDel(CFG.gist); rawDel(CFG.meta);
+    state.token = ''; state.meta = null; state.error = ''; state.dirty = false; state.lastSync = 0; state.syncing = false;
+    rawDel(CFG.token); rawDel(CFG.meta); rawDel(CFG.dirty);
+    if (BUILTIN && BUILTIN.token){
+      // 内置 token：只是本机停用（下次仍可一键恢复），不删 Gist 绑定
+      rawSet(CFG.off, '1'); state.builtin = false;
+    } else {
+      state.gist = ''; rawDel(CFG.gist);
+    }
     emit('wbsync'); renderUI();
+  }
+  function resume(){
+    if (!BUILTIN || !BUILTIN.token){ return; }
+    rawDel(CFG.off);
+    state.token = BUILTIN.token; state.builtin = true; state.error = '';
+    if (!state.gist) state.gist = BUILTIN.gist || '';
+    emit('wbsync'); renderUI();
+    setTimeout(function(){ syncNow(); }, 60);
+  }
+  function adopt(code){
+    code = String(code || '').trim().toLowerCase();
+    if (!/^[a-z0-9]{6,12}$/.test(code)){ setError('同步码应为 6–12 位小写字母 / 数字'); return false; }
+    if (code === DEV) return true;
+    DEV = code; rawSet(CFG.dev, code);
+    state.error = '';
+    emit('wbsync'); renderUI();
+    syncNow();
+    return true;
   }
 
   /* ---------- UI（学习档案面板里的卡片；文章页没有卡片时静默跳过） ---------- */
@@ -3135,13 +3246,21 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     var st = statusText();
     var stEl = q('#syncState'); if (stEl){ stEl.textContent = st.t; stEl.className = 'sync-state' + (st.c ? ' ' + st.c : ''); }
     var form = q('#syncForm'), bar = q('#syncBar'), meta = q('#syncMeta'), log = q('#syncLog');
-    if (form) form.hidden = connected();
+    var codeRow = q('#syncCodeRow'), codeVal = q('#syncCodeVal'), resumeBar = q('#syncResumeBar'), offBtn = q('#syncOffBtn');
+    var builtinOn = !!(state.builtin && state.token);
+    /* 内置 token 正常时不给手动表单；内置失效（401 / 限流）才露出手动回退入口 */
+    if (form) form.hidden = state.builtin ? !state.error : !!connected();
     if (bar) bar.hidden = !connected();
+    if (offBtn) offBtn.textContent = builtinOn ? '停用云同步' : '断开同步';
+    if (resumeBar) resumeBar.hidden = !(BUILTIN && BUILTIN.token && !connected() && rawGet(CFG.off) === '1');
+    if (codeRow) codeRow.hidden = !connected();
+    if (codeVal) codeVal.textContent = DEV;
     if (meta){
-      if (connected()){
-        meta.innerHTML = '私有 Gist <b>' + state.gist.slice(0, 8) + '…</b> · 最后同步 <b>' + fmtTime(state.lastSync) + '</b> · 改动后自动推送（6 秒防抖）';
+      if (connected() && !state.error){
+        meta.innerHTML = (builtinOn ? '已自动连接（页面内置加密 Token）' : '手动连接') +
+          ' · 私有 Gist <b>' + (state.gist ? state.gist.slice(0, 8) + '…' : '查找中') + '</b> · 最后同步 <b>' + fmtTime(state.lastSync) + '</b> · 改动后 2 秒自动推送';
       } else {
-        meta.textContent = state.error ? '' : '未连接：学习记录仍只保存在本机浏览器。';
+        meta.textContent = state.error ? '' : (rawGet(CFG.off) === '1' ? '已停用云同步：记录只保存在本机浏览器。' : '未连接：学习记录仍只保存在本机浏览器。');
       }
     }
     if (log){
@@ -3165,13 +3284,19 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
         return;
       }
       if (act === 'now'){ syncNow(); return; }
+      if (act === 'resume'){ resume(); return; }
+      if (act === 'adopt'){
+        var ci = q('#syncCode');
+        adopt(ci ? ci.value : '');
+        return;
+      }
       if (act === 'off'){
         if (b.getAttribute('data-arm') !== '1'){
           b.setAttribute('data-arm', '1'); b.textContent = '再点一次断开';
           setTimeout(function(){ if (b.isConnected){ b.removeAttribute('data-arm'); b.textContent = '断开同步'; } }, 4000);
           return;
         }
-        b.removeAttribute('data-arm'); b.textContent = '断开同步';
+        b.removeAttribute('data-arm'); b.textContent = (state.builtin && state.token) ? '停用云同步' : '断开同步';
         disconnect();
         return;
       }
@@ -3182,6 +3307,10 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
       if (t && t.id === 'syncToken' && q('#syncCard')){
         ev.preventDefault();
         connect(t.value).then(function(ok){ if (ok) t.value = ''; });
+      }
+      if (t && t.id === 'syncCode' && q('#syncCard')){
+        ev.preventDefault();
+        adopt(t.value);
       }
     });
   }
@@ -3194,26 +3323,27 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     emit('wbsync'); renderUI();
     if (!connected()) return;
     if (pushTimer) clearTimeout(pushTimer);
-    pushTimer = setTimeout(function(){ pushTimer = null; syncNow(); }, 6000);
+    pushTimer = setTimeout(function(){ pushTimer = null; syncNow(); }, 2000);
   }
   function autoPull(force){
     if (!connected() || state.syncing) return;
     var now = Date.now();
-    if (!force && now - lastPull < 20000) return;
+    if (!force && now - lastPull < 8000) return;
     lastPull = now;
     syncNow();
   }
   D.addEventListener('wbwrite', function(){ schedulePush(); });
   D.addEventListener('visibilitychange', function(){ if (D.visibilityState === 'visible') autoPull(false); });
   W.addEventListener('online', function(){ autoPull(true); });
-  setInterval(function(){ if (D.visibilityState === 'visible') autoPull(false); }, 45000);
+  setInterval(function(){ if (D.visibilityState === 'visible') autoPull(false); }, 15000);
   bindUI();
   renderUI();
-  if (connected()) setTimeout(function(){ autoPull(true); }, 1200);
+  if (connected()) setTimeout(function(){ autoPull(true); }, 400);
 
   W.SYNC = {
-    status: function(){ return {connected:connected(), syncing:state.syncing, error:state.error, dirty:state.dirty, lastSync:state.lastSync, gist:state.gist ? state.gist.slice(0, 8) : ''}; },
+    status: function(){ return {connected:connected(), builtin:!!(state.builtin && state.token), syncing:state.syncing, error:state.error, dirty:state.dirty, lastSync:state.lastSync, gist:state.gist ? state.gist.slice(0, 8) : '', dev: DEV}; },
     connect: connect, syncNow: syncNow, disconnect: disconnect, render: renderUI,
+    resume: resume, adopt: adopt, hasSecret: function(){ return !!(BUILTIN && BUILTIN.token); },
     merge: mergePayload, local: localPayload, canonical: canonical,
     keys: SYNC_KEYS.slice()
   };
