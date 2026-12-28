@@ -1314,7 +1314,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     <button class="sidebtn" id="sideToggle" type="button" aria-label="打开学习地图导航">☰</button>
     <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">2.3 · ABSD</span></a>
     <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./01-%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="上一张：软件架构风格">‹ 架构风格</a><a class="pnl" href="./03-DSSA-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="下一张：DSSA 特定领域软件架构">DSSA ›</a></nav>
-    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch2" title="练整章：软件架构设计 · 9 道选择题">练本章 <i>9</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
+    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch2" title="练整章：软件架构设计 · 101 道选择题">练本章 <i>101</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
   </div>
 </header>
 
@@ -1727,9 +1727,9 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 
   <!-- 9 quiz -->
   <section id="s9">
-    <h2><span class="no">9</span>真题演练（10 题）</h2>
+    <h2><span class="no">9</span>真题演练（11 题）</h2>
     <p class="sub">2021下、2022下、2023下、2025下 共 4 套考到 ABSD（8 题 10 空）；下面每空一道，全是真题原文。2025下为考生回忆版。</p>
-    <div class="scorebar"><span id="score">已答 0/10 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
+    <div class="scorebar"><span id="score">已答 0/11 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
     <div id="quiz"></div>
   </section>
 
@@ -1798,19 +1798,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <script>
 (function(){
   var PAGE = 'absd';
-  var QUIZ = [
-    {src:'2021下 · 综合 44', stem:'基于架构的软件设计(ABSD)方法是架构驱动的方法，该方法是一个（ ）的方法。', opts:['自顶向下','自底向上','原型','自顶向下和自底向上结合'], a:0, exp:'ABSD 是自顶向下的方法：从高层架构开始，逐步细化到具体的构件和模块设计。'},
-    {src:'2021下 · 综合 45', stem:'软件系统的架构通过 ABSD 方法得到细化，直到能产生（ ）。', opts:['软件质量属性','软件连接性','软件构件或模块','软件接口'], a:2, exp:'细化终点是软件构件或模块（构件和类），这是可以直接实现的粒度。'},
-    {src:'2022下 · 综合 46', stem:'基于体系结构的软件设计(ABSD)方法是体系结构驱动，是指构成体系结构的（ ）的组合驱动的。', opts:['产品、功能需求和设计活动','商业、质量和功能需求','商业、产品和功能需求','商业、质量和设计活动'], a:1, exp:'三驱动：商业需求 + 质量需求 + 功能需求。注意不是「产品需求」，也不是「设计活动」。'},
-    {src:'2022下 · 综合 47', stem:'（同上材料）ABSD 方法是一个自顶向下、递归细化的方法，软件系统的体系结构通过该方法得到细化，直到能产生（ ）。', opts:['软件产品和代码','软件构件和类','软件构件和连接件','类和软件代码'], a:1, exp:'细化到「软件构件和类」。不是代码，也不是构件和连接件。'},
-    {src:'2023下 · 综合 41', stem:'在 ABSD 方法中，顶层被分解为（ ）。', opts:['功能子系统','概念子系统','层次子系统','逻辑子系统'], a:1, exp:'体系结构最顶层被分解为概念子系统（Conceptual Subsystem），体现高层抽象。'},
-    {src:'2023下 · 综合 42', stem:'（同上材料）ABSD 体系结构需求一般来自 3 个方面，分别是系统的质量目标、系统的商业目标和（ ）。', opts:['用户需求','系统需求','开发人员的商业目标','现有的遗留系统'], a:2, exp:'架构需求 3 来源：系统的质量目标、系统的商业目标、开发人员的商业目标。'},
-    {src:'2023下 · 综合 49', stem:'ABSD 模型把整个基于体系结构的软件过程划分为体系结构需求、设计、文档化、复审、实现和（ ）6 个子过程。', opts:['测试','部署','演化','运维'], a:2, exp:'六阶段：需求、设计、文档化、复审、实现、演化。演化是最后一个子过程。'},
-    {src:'2025下 · 综合 16', stem:'某公司采用基于架构的软件设计（ABSD）方法。ABSD 方法有三个基础，分别是对系统进行功能分解、采用（ ）实现质量属性和商业需求、采用软件模板设计软件结构。', opts:['架构风格','设计模式','架构策略','软件框架'], a:0, exp:'三基础：功能分解；采用架构风格实现质量属性和商业需求；采用软件模板设计软件结构。'},
-    {src:'2025下 · 综合 69（第 1 空）', stem:'ABSD 强调由商业、质量和功能需求的组合驱动软件架构设计。它强调采用（　）来描述软件架构。', opts:['视图','用例','架构描述语言','UML'], a:0, exp:'ABSD 强调用视图（View）描述软件架构，用用例（Use Case）描述需求。'},
-    {src:'2025下 · 综合 69（第 2 空）', stem:'（同上）它强调采用（　）来描述需求。', opts:['视图','用例','架构描述语言','UML'], a:1, exp:'用视图描述架构，用用例描述需求——这一对搭配要背成固定组合。'}
-  ];
-
+  var QUIZ = [{"i":"64d96836","src":"2021下 · 综合 44","stem":"基于架构的软件设计(ABSD)方法是架构驱动的方法，该方法是一个（ ）的方法。","opts":["自顶向下","自底向上","原型","自顶向下和自底向上结合"],"a":0,"exp":"ABSD 是自顶向下的方法：从高层架构开始，逐步细化到具体的构件和模块设计。"},{"i":"ffacb162","src":"2021下 · 综合 45","stem":"软件系统的架构通过 ABSD 方法得到细化，直到能产生（ ）。","opts":["软件质量属性","软件连接性","软件构件或模块","软件接口"],"a":2,"exp":"细化终点是软件构件或模块（构件和类），这是可以直接实现的粒度。"},{"i":"17df79a9","src":"2022下 · 综合 46","stem":"基于体系结构的软件设计(ABSD)方法是体系结构驱动，是指构成体系结构的（ ）的组合驱动的。","opts":["产品、功能需求和设计活动","商业、质量和功能需求","商业、产品和功能需求","商业、质量和设计活动"],"a":1,"exp":"三驱动：商业需求 + 质量需求 + 功能需求。注意不是「产品需求」，也不是「设计活动」。"},{"i":"4fa17d6f","src":"2022下 · 综合 47","stem":"（同上材料）ABSD 方法是一个自顶向下、递归细化的方法，软件系统的体系结构通过该方法得到细化，直到能产生（ ）。","opts":["软件产品和代码","软件构件和类","软件构件和连接件","类和软件代码"],"a":1,"exp":"细化到「软件构件和类」。不是代码，也不是构件和连接件。"},{"i":"b360e657","src":"2023下 · 综合 41","stem":"在 ABSD 方法中，顶层被分解为（ ）。","opts":["功能子系统","概念子系统","层次子系统","逻辑子系统"],"a":1,"exp":"体系结构最顶层被分解为概念子系统（Conceptual Subsystem），体现高层抽象。"},{"i":"09de6fa5","src":"2023下 · 综合 42","stem":"（同上材料）ABSD 体系结构需求一般来自 3 个方面，分别是系统的质量目标、系统的商业目标和（ ）。","opts":["用户需求","系统需求","开发人员的商业目标","现有的遗留系统"],"a":2,"exp":"架构需求 3 来源：系统的质量目标、系统的商业目标、开发人员的商业目标。"},{"i":"6f591d46","src":"2023下 · 综合 49","stem":"ABSD 模型把整个基于体系结构的软件过程划分为体系结构需求、设计、文档化、复审、实现和（ ）6 个子过程。","opts":["测试","部署","演化","运维"],"a":2,"exp":"六阶段：需求、设计、文档化、复审、实现、演化。演化是最后一个子过程。"},{"i":"94041961","src":"2025下 · 综合 16","stem":"某公司采用基于架构的软件设计（ABSD）方法。ABSD 方法有三个基础，分别是对系统进行功能分解、采用（ ）实现质量属性和商业需求、采用软件模板设计软件结构。","opts":["架构风格","设计模式","架构策略","软件框架"],"a":0,"exp":"三基础：功能分解；采用架构风格实现质量属性和商业需求；采用软件模板设计软件结构。"},{"i":"6f7ca161","src":"2025下 · 综合 69（第 1 空）","stem":"ABSD 强调由商业、质量和功能需求的组合驱动软件架构设计。它强调采用（　）来描述软件架构。","opts":["视图","用例","架构描述语言","UML"],"a":0,"exp":"ABSD 强调用视图（View）描述软件架构，用用例（Use Case）描述需求。"},{"i":"49d098e7","src":"2025下 · 综合 69（第 2 空）","stem":"（同上）它强调采用（　）来描述需求。","opts":["视图","用例","架构描述语言","UML"],"a":1,"exp":"用视图描述架构，用用例描述需求——这一对搭配要背成固定组合。"},{"i":"7f46e234","src":"2024下 · 综合 33","stem":"体系结构需求一般来自三个方面，分别是（ ）。","opts":["系统的质量目标、系统的商业目标和系统开发人员的商业目标","框架的功能需求、系统的质量目标和环境的商业目标","系统的质量目标、系统的商业目标和系统开发人员的质量目标","系统的功能需求、系统的商业目标和系统开发人员的商业目标"],"a":0,"exp":"体系结构需求一般来自3个方面：系统的质量目标、系统的商业目标和系统开发人员的商业目标。"}];
   var CARDS = [
     {q:'ABSD 是什么？三个关键词？', a:'基于架构的软件设计（Architecture-Based Software Design）。架构驱动、自顶向下、递归细化，直到产生软件构件和类。'},
     {q:'ABSD 的三个基础？', a:'① 功能分解；② 采用架构风格实现质量属性和商业需求；③ 采用软件模板设计软件结构。'},
@@ -1852,6 +1840,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
           d.querySelector('.sol').hidden = false;
           answered++; if (ok) right++;
           scoreEl.textContent = '已答 ' + answered + '/' + QUIZ.length + ' · 正确 ' + right;
+            try { if (window.WB && window.WB.recordQuiz && q.i) window.WB.recordQuiz(q.i, ok); } catch(e){}
         });
         opts.appendChild(b);
       });

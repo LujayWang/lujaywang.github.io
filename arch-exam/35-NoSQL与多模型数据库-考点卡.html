@@ -1571,7 +1571,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 }
 </style>
 </head>
-<body data-page="35-NoSQL与多模型数据库-考点卡" data-prev="34-缓存与一致性-考点卡" data-next="25-信息系统与系统工程-考点卡" data-nquiz="0" data-nvid="4">
+<body data-page="35-NoSQL与多模型数据库-考点卡" data-prev="34-缓存与一致性-考点卡" data-next="25-信息系统与系统工程-考点卡" data-nquiz="14" data-nvid="4">
 
 <aside class="side" id="side" aria-label="章节目录导航">
   <div class="side-head"><a class="side-brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html"><span class="logo">考</span><b>架构考点</b></a><button class="side-x" id="sideX" type="button" aria-label="关闭导航">✕</button></div>
@@ -1590,7 +1590,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     <button class="sidebtn" id="sideToggle" type="button" aria-label="打开学习地图导航">☰</button>
     <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">5.4 · NoSQL与多模型</span></a>
     <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./34-%E7%BC%93%E5%AD%98%E4%B8%8E%E4%B8%80%E8%87%B4%E6%80%A7-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="上一张：缓存与一致性：读写模式 · 穿透击穿雪崩 · Redis">‹ 缓存与一致性</a><a class="pnl" href="./25-%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：系统工程方法：霍尔三维 · 生命周期 · 开发方法">系统工程方法 ›</a></nav>
-    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch5" title="练整章：数据库系统 · 18 道选择题">练本章 <i>18</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
+    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch5" title="练整章：数据库系统 · 54 道选择题">练本章 <i>54</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
   </div>
 </header>
 
@@ -1600,10 +1600,10 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <div class="kicker"><b>学习顺序 5.4</b><span>第6章 + 第14章 · V16 16.11–16.12 / 16.15 + V08 8.46 · 综合知识 + 案例选答 + 论文</span><i>·</i><span>更新 2026-12-28</span></div>
 <h1>NoSQL 与多模型数据库：四类 NoSQL · HBase · 选型</h1>
 <p class="lead">NoSQL 放弃「一张表一个 schema」换水平扩展与灵活结构：<b>键值 / 列族 / 文档 / 图</b>四类各记代表与场景；再记 HBase 的 RowKey / 列族 / Region，以及多模型数据库、搜索引擎与向量库这些新考点。</p>
-<div class="chips"><span class="chip"><b>综合知识</b> 四类 NoSQL 归属 / HBase 概念</span><span class="chip"><b>案例选答</b> 关系型 vs NoSQL 六维对比 + 选型</span><span class="chip"><b>论文</b> 多模型数据库 / 向量数据库</span><span class="chip"><b>7</b> 张记忆卡</span><span class="chip acc"><b>口诀 5 条</b></span><span class="chip acc">已对照 PPT · <b>2</b> 段</span><span class="chip acc"><b>1</b> 个子章节</span></div>
+<div class="chips"><span class="chip"><b>综合知识</b> 四类 NoSQL 归属 / HBase 概念</span><span class="chip"><b>案例选答</b> 关系型 vs NoSQL 六维对比 + 选型</span><span class="chip"><b>论文</b> 多模型数据库 / 向量数据库</span><span class="chip">本页 <b>14</b> 道练习</span><span class="chip"><b>7</b> 张记忆卡</span><span class="chip acc"><b>口诀 5 条</b></span><span class="chip acc">已对照 PPT · <b>2</b> 段</span><span class="chip acc"><b>1</b> 个子章节</span></div>
 <div class="heroact"><a class="hjump" href="#sV" title="跳到本页配套视频（本地 4 段）">▶ <b>本地视频</b> V16 16.11–16.12 NoSQL 与案例 + 16.15 大数据 + V08 8.46 NoSQL 与搜索引擎 · 4 段</a></div>
 <details class="starhelp"><summary>星条怎么读：对齐希赛 PPT 的重要程度</summary><p class="starleg">标题后的星星 = 该块内容的<b>重要程度</b>，<b>对齐希赛 2023 精讲 PPT</b> 每章「课程内容提要」的星级（PPT ★★★★★=5 / ★★★★=4 / ★★★=3 / ★★=2 / ★=1；半星 = 同主题内再细分）：<span class="stars" style="--v:5" role="img" aria-label="5 星 必考"></span><b>5</b> 必考　<span class="stars" style="--v:4" role="img" aria-label="4 星 重点"></span><b>4</b> 重点　<span class="stars" style="--v:3" role="img" aria-label="3 星 常考"></span><b>3</b> 常考　<span class="stars" style="--v:2" role="img" aria-label="2 星 熟悉"></span><b>2</b> 熟悉　<span class="stars" style="--v:1" role="img" aria-label="1 星 了解"></span><b>1</b> 了解。鼠标悬停星条看精确档位；先吃透 4★ 以上，3★ 常考，2★ 以下先略过。「子章节精学」里每个子章节同样按星标重要程度（不高于所属主题的 PPT 星）。</p></details>
-<details class="tocd"><summary>本页目录 <i>10 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 NoSQL与多模型数据库</a><a href="#sP">3 课件精讲（PPT）</a><a href="#sU">4 子章节精学</a><a href="#sM">5 记忆口诀</a><a href="#sD">6 真题分布</a><a href="#sF">7 记忆卡片</a><a href="#sC">8 自测清单</a><a href="#sV">9 配套视频</a><a href="#sO">10 关联知识库</a></div></details>
+<details class="tocd"><summary>本页目录 <i>11 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 NoSQL与多模型数据库</a><a href="#sP">3 课件精讲（PPT）</a><a href="#sU">4 子章节精学</a><a href="#sM">5 记忆口诀</a><a href="#sQ">6 真题演练</a><a href="#sD">7 真题分布</a><a href="#sF">8 记忆卡片</a><a href="#sC">9 自测清单</a><a href="#sV">10 配套视频</a><a href="#sO">11 关联知识库</a></div></details>
 <div class="kwrow"><span class="kw">NoSQL</span><span class="kw">键值</span><span class="kw">列族</span><span class="kw">文档</span><span class="kw">图数据库</span><span class="kw">Redis</span><span class="kw">HBase</span><span class="kw">MongoDB</span><span class="kw">Neo4j</span><span class="kw">Cassandra</span><span class="kw">RowKey</span><span class="kw">列族</span><span class="kw">Region</span><span class="kw">多模型数据库</span><span class="kw">向量数据库</span><span class="kw">Elasticsearch</span><span class="kw">CAP</span><span class="kw">BASE</span><span class="kw">柔性事务</span></div>
 </div>
 
@@ -1716,29 +1716,38 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 </div>
 </section>
 
+<section id="sQ">
+<h2><span class="no">6</span>真题演练 / 自编练习（14 题）</h2>
+<p class="sub">点选项即判对错、出解析。共 14 题：3 道本地真题（2020下–2026上，共 9 套）+ 11 道按本页知识点自编（来源标「自编」）；2025下、2026上为考生回忆版，题干可能不完整。</p>
+<div class="scorebar"><span id="score">已答 0/14 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
+<div id="quiz"></div>
+<p class="figcap" style="margin-top:10px">口径说明：只选与本页考点直接相关的综合知识题；多问题只取其中一题；已避开 07 / 08 两页用过的题；2024下 65–69 题干为来源重构版（已标「来源重构」）；2024上 64 / 68 / 73 / 75 原库缺解析或缺选项，未收录。</p>
+</section>
+
 <section id="sD">
-<h2><span class="no">6</span>真题分布（综合 · 案例 · 论文）</h2>
+<h2><span class="no">7</span>真题分布（综合 · 案例 · 论文）</h2>
 <p class="sub">综合知识按本页关键词从 9 套真题里命中的题数；案例 / 论文按题目与材料关键词自动匹配，用来判断「这一章在案例和论文里怎么考」。</p>
+<div class="tbl"><table class="small"><thead><tr><th>年份</th><th>本页相关综合知识题数</th></tr></thead><tbody><tr><td><b>2026上</b></td><td>2</td></tr><tr><td><b>2022下</b></td><td>1</td></tr></tbody></table></div>
 <h3>案例怎么考</h3><ul class="qlist"><li><span class="yr">2020下</span>数据库设计（试题二）</li><li><span class="yr">2020下</span>Redis缓存与数据管理（试题四）</li><li><span class="yr">2021下</span>软件架构风格与质量属性（试题一）</li><li><span class="yr">2021下</span>系统开发 — 面向对象建模（预约挂号管理系统）（试题二）</li><li><span class="yr">2021下</span>Web应用 — 云平台智能家居（试题五）</li><li><span class="yr">2021下</span>数据库 — 反规范化设计与Redis同步（试题四）</li><li><span class="yr">2022下</span>嵌入式系统（宇航装备架构、故障检测与诊断）（试题三）</li><li><span class="yr">2022下</span>数据库（同步和异步、缓存分片、布隆过滤器）（试题四）</li></ul>
 <h3>论文怎么考</h3><ul class="qlist"><li><span class="yr">2020下</span>论数据分片技术及其应用</li><li><span class="yr">2025上</span>论多模型数据库及应用</li><li><span class="yr">2026上</span>论向量数据库在项目中的应用</li></ul>
 </section>
 
 <section id="sF">
-<h2><span class="no">7</span>记忆卡片（7 张）：点一下翻面</h2>
+<h2><span class="no">8</span>记忆卡片（7 张）：点一下翻面</h2>
 <p class="sub">正面是问题，点开看答案。每天 3 分钟过一遍，答不上的回看对应小节。</p>
 <div class="scorebar"><button class="btn solid" type="button" id="flipAll">全部翻开</button><button class="btn" type="button" id="flipNone">全部盖住</button><button class="btn" type="button" id="shuffle">打乱顺序</button><span id="fcstat">0 / 7 已翻看</span></div>
 <div id="cards"></div>
 </section>
 
 <section id="sC">
-<h2><span class="no">8</span>自测清单：能做到才算过</h2>
+<h2><span class="no">9</span>自测清单：能做到才算过</h2>
 <div class="card"><div class="bar"><i id="bar"></i></div>
 <p class="figcap" id="chkhint">勾选进度自动保存在本机浏览器</p>
 <ul class="chk-list"><li><input type="checkbox" class="chk" id="k1" data-k="k1"><label for="k1">能说出四类 NoSQL 的代表与典型场景</label></li><li><input type="checkbox" class="chk" id="k2" data-k="k2"><label for="k2">能默写关系型 vs NoSQL 六维对比表</label></li><li><input type="checkbox" class="chk" id="k3" data-k="k3"><label for="k3">能说出 HBase 的 RowKey / 列族 / Region 与防热点设计</label></li><li><input type="checkbox" class="chk" id="k4" data-k="k4"><label for="k4">能解释多模型数据库的优势与向量数据库的用途</label></li><li><input type="checkbox" class="chk" id="k5" data-k="k5"><label for="k5">能按选型五问给一个案例选数据库并说明代价</label></li><li><input type="checkbox" class="chk" id="k6" data-k="k6"><label for="k6">本页真题正确率 ≥ 80%</label></li></ul></div>
 </section>
 
 <section id="sV">
-<h2><span class="no">9</span>配套视频：本地路径 · 共 4 段</h2>
+<h2><span class="no">10</span>配套视频：本地路径 · 共 4 段</h2>
 <p class="sub">对应本机的希赛精讲视频，根目录 <code>~/Downloads/软考视频课程/</code>（页面里的链接是相对路径 <code>../../../Downloads/软考视频课程/</code>，从 <code>09-考点图解/</code> 往上 3 级）。在浏览器 / Obsidian 里直接打开本页时，点任意一行即用默认播放器播放该视频；点行尾 <button class="vcp vcp-demo" type="button" tabindex="-1" aria-hidden="true"></button> 可复制完整路径。若是在 WorkBuddy 预览面板里（本地服务加载，浏览器不允许打开本地文件），点视频行会自动复制完整路径并提示，把路径粘到访达「前往文件夹」即可播放。</p>
 <div class="vgroups">
 <div class="vgroup">
@@ -1761,7 +1770,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 </section>
 
 <section id="sO">
-<h2><span class="no">10</span>关联 Obsidian 知识库</h2>
+<h2><span class="no">11</span>关联 Obsidian 知识库</h2>
 <p class="sub">点下面的卡片直接跳到知识库里对应的笔记（需要先打开 Obsidian）。</p>
 <div class="links">
 <a class="ob" href="https://lujaywang.github.io/"><b>NoSQL与多模型数据库 · 知识卡</b><span>四类 NoSQL、选型五问、多模型、HBase</span><span class="go">在 Obsidian 打开 →</span></a>
@@ -1783,7 +1792,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <script>
 (function(){
   var PAGE = '35-NoSQL与多模型数据库-考点卡';
-  var QUIZ = [];
+  var QUIZ = [{"src":"2026上 · 综合知识 · 第21题","stem":"知识图谱中本体（Ontology）的核心作用是（）。","opts":["可视化图谱的节点-边结构","定义概念层级、关系规则与约束","存储海量实体属性数据","执行SPARQL复杂查询"],"a":1,"exp":"本体定义领域概念、层级、关系及约束，是知识图谱的语义模式。","i":"637fe3b8"},{"src":"2026上 · 综合知识 · 第44题","stem":"信息检索系统中，倒排索引主要作用是（）。","opts":["加速关键词到文档的检索过程","提高文档存储效率","减少系统内存占用","提高文档压缩率"],"a":0,"exp":"倒排索引建立词项到文档列表的映射，用于加速关键词检索。","i":"6f626328"},{"src":"2022下 · 综合知识 · 第19题","stem":"数据管理能力成熟度评估模型(DCMM)是我国首个数据管理领域的国家标准，DCMM提出了符合我国企业的数据管理框架，该框架将组织数据管理能力划分为8个能力域，分别为：数据战略、数据治理、数据架构、数据标准、数据质量、数据安全、( )。","opts":["数据应用和数据生存周期","数据应用和数据测试","数据维护和数据生存周期","数据维护和数据测试"],"a":0,"exp":"DCMM（Data Management Capability Maturity Model）将组织数据管理能力划分为8个能力域：数据战略、数据治理、数据架构、数据标准、数据质量、数据安全、数据应用和数据生存周期。数据应用关注数据价值的实现，数据生存周期关注数据从创建到销毁的全过程管理。","i":"7003e8e0"},{"src":"自编 · 知识点精练","stem":"下列 NoSQL 数据库与其数据模型的对应，正确的是（ ）。","opts":["HBase — 文档型","MongoDB — 列族型","HBase — 列族型；MongoDB — 文档型","Neo4j — 键值型"],"a":2,"exp":"四类归属：键值 Redis/Memcached；列族 HBase/Cassandra；文档 MongoDB/CouchDB；图 Neo4j/JanusGraph。","i":"7aa3e425"},{"src":"自编 · 知识点精练","stem":"系统需要存储用户之间的好友关系，并频繁做多跳关系查询（如好友的好友），最合适的数据库是（ ）。","opts":["Redis","MongoDB","Neo4j","HBase"],"a":2,"exp":"图数据库以节点和边建模，擅长多跳遍历，适用于社交关系、风控、知识图谱。","i":"6f6868b4"},{"src":"自编 · 知识点精练","stem":"商品详情字段经常变化、且结构不统一，最适宜的 NoSQL 类型是（ ）。","opts":["键值型","列族型","文档型","图型"],"a":2,"exp":"文档型（MongoDB/CouchDB）以 JSON/BSON 存文档，schema 灵活、可按字段建索引，适合内容管理与结构多变的商品详情。","i":"43059abb"},{"src":"自编 · 知识点精练","stem":"关系型数据库与 NoSQL 的典型差异，下列说法错误的是（ ）。","opts":["关系型通常强一致 ACID，NoSQL 常采用 BASE 最终一致","关系型以垂直扩展为主，NoSQL 便于水平扩展","关系型支持 JOIN，NoSQL 往往靠反规范化冗余或应用层拼装","NoSQL 一定比关系型数据库支持更强的多表事务"],"a":3,"exp":"NoSQL 一般放弃跨表强事务换取扩展与灵活；强事务场景仍应使用关系型。","i":"ca540ec8"},{"src":"自编 · 知识点精练","stem":"关于 CAP 与 BASE，下列说法正确的是（ ）。","opts":["分布式系统中可以同时完全满足 C、A、P","分布式系统必须容忍分区（P），实际是在 CP 与 AP 之间取舍；互联网业务多选 AP + BASE","CP 系统在分区时仍会继续提供读写服务","BASE 就是强一致性"],"a":1,"exp":"P 必须选；CP 如 ZooKeeper/HBase，分区时可能拒绝服务保一致；AP 如 Cassandra/Eureka；BASE = 基本可用 + 软状态 + 最终一致。","i":"a782bb0d"},{"src":"自编 · 知识点精练","stem":"HBase 中 RowKey 采用单调递增的时间戳前缀，最容易导致的问题是（ ），常见解法是（ ）。","opts":["读放大；增加副本","写入热点集中在一个 Region；加盐 / 哈希前缀 / 反转 RowKey","数据丢失；开启 WAL","查询变慢；建二级索引"],"a":1,"exp":"RowKey 按字典序排序，单调递增会使写入集中在最后一个 Region；用加盐、哈希前缀、反转等打散。","i":"8e76aaec"},{"src":"自编 · 知识点精练","stem":"关于 HBase 列族与列式存储（如 Parquet/ClickHouse），下列说法正确的是（ ）。","opts":["HBase 是列式存储，按列组织数据","HBase 是列族型，按 RowKey 组织、列族内聚；列式存储按列组织，利于分析","两者完全等价，只是名称不同","列式存储只支持按 RowKey 点查"],"a":1,"exp":"列族 ≠ 列式：HBase 按行键索引、列族物理分存；列式存储按列连续存放，适合批量分析压缩。","i":"324effab"},{"src":"自编 · 知识点精练","stem":"关于多模型数据库与多套专用数据库（Polyglot），下列说法正确的是（ ）。","opts":["多模型数据库是一个引擎支持多种模型，可在同一事务中访问不同模型","多模型数据库必然比每套专用数据库性能更强","Polyglot 架构跨库操作不需要分布式事务","多模型数据库只能支持文档和键值两种模型"],"a":0,"exp":"多模型一个引擎支持文档 / 图 / 键值等，跨模型可同一事务；Polyglot 每模型一个产品，跨库需分布式事务、运维复杂。","i":"de52c433"},{"src":"自编 · 知识点精练","stem":"关于向量数据库，下列说法正确的是（ ）。","opts":["向量数据库按精确匹配字符串检索","向量数据库存储 embedding，按余弦 / 内积等相似度度量检索，常用 HNSW/IVF 做 ANN 近似最近邻索引","向量数据库不支持与业务字段混合过滤","向量数据库只能用于图片存储"],"a":1,"exp":"向量数据库用于语义搜索、RAG、推荐：embedding → 索引（HNSW/IVF）→ ANN 检索 → 与业务库混合过滤。","i":"829ff31d"},{"src":"自编 · 知识点精练","stem":"关于 Elasticsearch 的倒排索引，下列说法正确的是（ ）。","opts":["它把文档 ID 映射到全文，便于顺序扫描","它把词项映射到包含该词的文档列表，加速关键词检索，通常近实时刷新","它可以直接替代关系数据库承担核心交易","它保证强一致事务与实时可见"],"a":1,"exp":"倒排索引 = 词 → 文档列表，支持全文检索与相关性打分；数据以数据库为准，通过 binlog/MQ 同步，默认约 1 秒刷新，近实时。","i":"55db786e"},{"src":"自编 · 知识点精练","stem":"关于 NoSQL 选型，下列做法最合理的是（ ）。","opts":["所有数据全部迁到 NoSQL，彻底去掉关系型数据库","核心交易用关系型保一致，热点查询与海量明细用 NoSQL 承担，二者混合使用","只要数据量大就选图数据库","为保证强一致，所有 NoSQL 都应改用 2PC"],"a":1,"exp":"选型先看结构稳定性、数据量/并发、事务要求、关联深度与查询模式；工程结论是混合使用：关系型保核心交易，NoSQL 承担海量、多变、高并发、弱关联。","i":"09b58118"}];
   var CARDS = [{"q":"四类 NoSQL 的代表与适用场景？","a":"键值（Redis / Tokyo Cabinet）：缓存、会话、日志，查找快、数据无结构；列族（HBase / Cassandra）：海量稀疏数据、按列簇存、扩展性强；文档（MongoDB / CouchDB）：半结构化 JSON、结构可变；图（Neo4j）：社交关系、推荐、最短路径，不适合水平集群。"},{"q":"关系型数据库与 NoSQL 的六维对比？","a":"应用领域（通用 / 特定）、数据容量（有限 / 海量）、数据类型（结构化 / 非结构化）、并发（支持但性能低 / 高并发）、事务（强 ACID / 弱或柔性 BASE）、扩展方式（向上扩展 / 向外扩展）。"},{"q":"HBase 的 RowKey、列族、Region 各是什么？","a":"RowKey 是行键、按字典序排序、唯一索引；列族在创建表时定义、列可动态增加、Cell 有时间戳多版本；Region 是表按 RowKey 水平切分后的分区，由 RegionServer 管理、Master 分配与故障转移。"},{"q":"HBase 的 RowKey 设计如何避免热点？","a":"加盐（前缀散列）、哈希、反转、时间戳倒序等，把连续写入打散到多个 Region；避免过短过长的 RowKey。"},{"q":"什么是多模型数据库？它的优势？","a":"一个数据库引擎同时支持多种数据模型（如文档 + 图 + 键值），跨模型可用同一事务与同一查询语言，减少多系统间的数据同步与一致性成本。"},{"q":"向量数据库解决什么问题？","a":"存储文本 / 图像等的向量表示（embedding），用近似最近邻（ANN）检索相似内容，支撑 RAG、推荐、以图搜图等场景。"},{"q":"NoSQL 的「柔性事务」指什么？","a":"放弃 ACID 强一致，用 BASE（基本可用、软状态、最终一致）与补偿 / 幂等 / 对账实现业务最终一致。"}];
 
   var quizEl = document.getElementById('quiz');

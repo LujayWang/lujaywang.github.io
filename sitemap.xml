@@ -198,13 +198,6 @@
   </url>
   
   <url>
-    <loc>https://lujaywang.github.io/repository/index.html</loc>
-    
-    <lastmod>2021-09-02</lastmod>
-    
-  </url>
-  
-  <url>
     <loc>https://lujaywang.github.io/tags/index.html</loc>
     
     <lastmod>2021-09-02</lastmod>
@@ -212,7 +205,14 @@
   </url>
   
   <url>
-    <loc>https://lujaywang.github.io/categories/index.html</loc>
+    <loc>https://lujaywang.github.io/repository/index.html</loc>
+    
+    <lastmod>2021-09-02</lastmod>
+    
+  </url>
+  
+  <url>
+    <loc>https://lujaywang.github.io/links/index.html</loc>
     
     <lastmod>2021-09-02</lastmod>
     
@@ -226,14 +226,14 @@
   </url>
   
   <url>
-    <loc>https://lujaywang.github.io/404.html</loc>
+    <loc>https://lujaywang.github.io/categories/index.html</loc>
     
     <lastmod>2021-09-02</lastmod>
     
   </url>
   
   <url>
-    <loc>https://lujaywang.github.io/links/index.html</loc>
+    <loc>https://lujaywang.github.io/404.html</loc>
     
     <lastmod>2021-09-02</lastmod>
     
@@ -249,27 +249,6 @@
 
   
   <url>
-    <loc>https://lujaywang.github.io/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://lujaywang.github.io/tags/MySQL/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://lujaywang.github.io/tags/java/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://lujaywang.github.io/tags/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
@@ -277,7 +256,7 @@
   </url>
   
   <url>
-    <loc>https://lujaywang.github.io/tags/%E8%A7%82%E5%AF%9F%E8%80%85%E6%A8%A1%E5%BC%8F/</loc>
+    <loc>https://lujaywang.github.io/tags/java/</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -298,7 +277,14 @@
   </url>
   
   <url>
-    <loc>https://lujaywang.github.io/tags/spring/</loc>
+    <loc>https://lujaywang.github.io/tags/MySQL/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://lujaywang.github.io/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -311,17 +297,31 @@
     <priority>0.6</priority>
   </url>
   
-
-  
   <url>
-    <loc>https://lujaywang.github.io/categories/%E6%95%B0%E6%8D%AE%E5%BA%93/</loc>
+    <loc>https://lujaywang.github.io/tags/%E8%A7%82%E5%AF%9F%E8%80%85%E6%A8%A1%E5%BC%8F/</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
+    <loc>https://lujaywang.github.io/tags/spring/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+
+  
+  <url>
     <loc>https://lujaywang.github.io/categories/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://lujaywang.github.io/categories/%E6%95%B0%E6%8D%AE%E5%BA%93/</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>

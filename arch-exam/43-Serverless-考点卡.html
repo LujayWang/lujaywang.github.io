@@ -1571,7 +1571,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 }
 </style>
 </head>
-<body data-page="43-Serverless-考点卡" data-prev="14-云原生与Serverless-考点卡" data-next="15-SOA与微服务-考点卡" data-nquiz="0" data-nvid="5">
+<body data-page="43-Serverless-考点卡" data-prev="14-云原生与Serverless-考点卡" data-next="15-SOA与微服务-考点卡" data-nquiz="13" data-nvid="5">
 
 <aside class="side" id="side" aria-label="章节目录导航">
   <div class="side-head"><a class="side-brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html"><span class="logo">考</span><b>架构考点</b></a><button class="side-x" id="sideX" type="button" aria-label="关闭导航">✕</button></div>
@@ -1590,7 +1590,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     <button class="sidebtn" id="sideToggle" type="button" aria-label="打开学习地图导航">☰</button>
     <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">13.2 · Serverless</span></a>
     <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./14-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%B8%8EServerless-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="上一张：云原生架构：云计算 · 四要素 · 设计原则 · 边缘计算">‹ 云原生架构</a><a class="pnl" href="./15-SOA%E4%B8%8E%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：SOA 与微服务架构">SOA与微服务 ›</a></nav>
-    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch13" title="练整章：云原生架构 · 3 道选择题">练本章 <i>3</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
+    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch13" title="练整章：云原生架构 · 21 道选择题">练本章 <i>21</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
   </div>
 </header>
 
@@ -1600,10 +1600,10 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <div class="kicker"><b>学习顺序 13.2</b><span>第14章 · V08 8.17 / 8.19–8.22（无独立段，相关视频）· 综合知识 + 案例 + 论文</span><i>·</i><span>更新 2026-12-28</span></div>
 <h1>Serverless：三形态 · 五特征 · 五代价</h1>
 <p class="lead">Serverless 不是「没有服务器」，是<b>把服务器从心智模型里删掉</b>：FaaS / BaaS / Serverless 容器三形态，免运维、自动弹性（可缩到 0）、事件驱动、按执行计费、无状态五特征；代价是冷启动、时长上限、无状态、并发限制、厂商锁定。</p>
-<div class="chips"><span class="chip"><b>综合知识</b> FaaS / BaaS / 冷启动 / 适用边界</span><span class="chip"><b>案例</b> 「什么场景不适合 FaaS」</span><span class="chip"><b>论文</b> Serverless 类题目直接套用</span><span class="chip"><b>6</b> 张记忆卡</span><span class="chip acc"><b>口诀 3 条</b></span><span class="chip acc">已对照 PPT · <b>2</b> 段</span><span class="chip acc"><b>2</b> 个子章节</span></div>
+<div class="chips"><span class="chip"><b>综合知识</b> FaaS / BaaS / 冷启动 / 适用边界</span><span class="chip"><b>案例</b> 「什么场景不适合 FaaS」</span><span class="chip"><b>论文</b> Serverless 类题目直接套用</span><span class="chip">本页 <b>13</b> 道练习</span><span class="chip"><b>6</b> 张记忆卡</span><span class="chip acc"><b>口诀 3 条</b></span><span class="chip acc">已对照 PPT · <b>2</b> 段</span><span class="chip acc"><b>2</b> 个子章节</span></div>
 <div class="heroact"><a class="hjump" href="#sV" title="跳到本页配套视频（本地 5 段）">▶ <b>本地视频</b> V08 8.17 微服务架构模式（含 Serverless 位置）/ 8.19–8.22 云计算 · 云原生 · 边缘计算（无独立 Serverless 段） · 5 段</a></div>
 <details class="starhelp"><summary>星条怎么读：对齐希赛 PPT 的重要程度</summary><p class="starleg">标题后的星星 = 该块内容的<b>重要程度</b>，<b>对齐希赛 2023 精讲 PPT</b> 每章「课程内容提要」的星级（PPT ★★★★★=5 / ★★★★=4 / ★★★=3 / ★★=2 / ★=1；半星 = 同主题内再细分）：<span class="stars" style="--v:5" role="img" aria-label="5 星 必考"></span><b>5</b> 必考　<span class="stars" style="--v:4" role="img" aria-label="4 星 重点"></span><b>4</b> 重点　<span class="stars" style="--v:3" role="img" aria-label="3 星 常考"></span><b>3</b> 常考　<span class="stars" style="--v:2" role="img" aria-label="2 星 熟悉"></span><b>2</b> 熟悉　<span class="stars" style="--v:1" role="img" aria-label="1 星 了解"></span><b>1</b> 了解。鼠标悬停星条看精确档位；先吃透 4★ 以上，3★ 常考，2★ 以下先略过。「子章节精学」里每个子章节同样按星标重要程度（不高于所属主题的 PPT 星）。</p></details>
-<details class="tocd"><summary>本页目录 <i>10 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 Serverless（无服务器架构）</a><a href="#sP">3 课件精讲（PPT）</a><a href="#sU">4 子章节精学</a><a href="#sM">5 记忆口诀</a><a href="#sD">6 真题分布</a><a href="#sF">7 记忆卡片</a><a href="#sC">8 自测清单</a><a href="#sV">9 配套视频</a><a href="#sO">10 关联知识库</a></div></details>
+<details class="tocd"><summary>本页目录 <i>11 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 Serverless（无服务器架构）</a><a href="#sP">3 课件精讲（PPT）</a><a href="#sU">4 子章节精学</a><a href="#sM">5 记忆口诀</a><a href="#sQ">6 真题演练</a><a href="#sD">7 真题分布</a><a href="#sF">8 记忆卡片</a><a href="#sC">9 自测清单</a><a href="#sV">10 配套视频</a><a href="#sO">11 关联知识库</a></div></details>
 <div class="kwrow"><span class="kw">Serverless</span><span class="kw">无服务器</span><span class="kw">FaaS</span><span class="kw">BaaS</span><span class="kw">函数计算</span><span class="kw">冷启动</span><span class="kw">事件驱动</span><span class="kw">按执行计费</span><span class="kw">无状态</span><span class="kw">厂商锁定</span><span class="kw">Knative</span><span class="kw">Fargate</span><span class="kw">网关</span></div>
 </div>
 
@@ -1717,29 +1717,38 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 </div>
 </section>
 
+<section id="sQ">
+<h2><span class="no">6</span>真题演练 / 自编练习（13 题）</h2>
+<p class="sub">点选项即判对错、出解析。共 13 题：1 道本地真题（2020下–2026上，共 9 套）+ 12 道按本页知识点自编（来源标「自编」）；2025下、2026上为考生回忆版，题干可能不完整。</p>
+<div class="scorebar"><span id="score">已答 0/13 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
+<div id="quiz"></div>
+<p class="figcap" style="margin-top:10px">口径说明：只选与本页考点直接相关的综合知识题；多问题只取其中一题；已避开 07 / 08 两页用过的题；2024下 65–69 题干为来源重构版（已标「来源重构」）；2024上 64 / 68 / 73 / 75 原库缺解析或缺选项，未收录。</p>
+</section>
+
 <section id="sD">
-<h2><span class="no">6</span>真题分布（综合 · 案例 · 论文）</h2>
+<h2><span class="no">7</span>真题分布（综合 · 案例 · 论文）</h2>
 <p class="sub">综合知识按本页关键词从 9 套真题里命中的题数；案例 / 论文按题目与材料关键词自动匹配，用来判断「这一章在案例和论文里怎么考」。</p>
+<div class="tbl"><table class="small"><thead><tr><th>年份</th><th>本页相关综合知识题数</th></tr></thead><tbody><tr><td><b>2024上</b></td><td>1</td></tr></tbody></table></div>
 <h3>案例怎么考</h3><ul class="qlist"><li><span class="yr">2026上</span>自适应学习与智能辅导系统（知识图谱）（试题2）</li></ul>
 <h3>论文怎么考</h3><ul class="qlist"><li><span class="yr">2020下</span>论云原生架构及其应用</li><li><span class="yr">2025下</span>论无服务器架构（Serverless）</li><li><span class="yr">2025下</span>论基于云原生数据库的企业信息系统架构</li></ul>
 </section>
 
 <section id="sF">
-<h2><span class="no">7</span>记忆卡片（6 张）：点一下翻面</h2>
+<h2><span class="no">8</span>记忆卡片（6 张）：点一下翻面</h2>
 <p class="sub">正面是问题，点开看答案。每天 3 分钟过一遍，答不上的回看对应小节。</p>
 <div class="scorebar"><button class="btn solid" type="button" id="flipAll">全部翻开</button><button class="btn" type="button" id="flipNone">全部盖住</button><button class="btn" type="button" id="shuffle">打乱顺序</button><span id="fcstat">0 / 6 已翻看</span></div>
 <div id="cards"></div>
 </section>
 
 <section id="sC">
-<h2><span class="no">8</span>自测清单：能做到才算过</h2>
+<h2><span class="no">9</span>自测清单：能做到才算过</h2>
 <div class="card"><div class="bar"><i id="bar"></i></div>
 <p class="figcap" id="chkhint">勾选进度自动保存在本机浏览器</p>
 <ul class="chk-list"><li><input type="checkbox" class="chk" id="k1" data-k="k1"><label for="k1">能说出 Serverless 三形态、五特征、五代价</label></li><li><input type="checkbox" class="chk" id="k2" data-k="k2"><label for="k2">能判断什么场景不适合 FaaS 并说明理由</label></li><li><input type="checkbox" class="chk" id="k3" data-k="k3"><label for="k3">能对比 Serverless 与容器 / K8s 的定位与优缺点</label></li><li><input type="checkbox" class="chk" id="k4" data-k="k4"><label for="k4">能用「削峰 / 事件驱动 / 定时任务 / 文件处理」举出 Serverless 适用场景</label></li><li><input type="checkbox" class="chk" id="k5" data-k="k5"><label for="k5">本页真题正确率 ≥ 80%</label></li></ul></div>
 </section>
 
 <section id="sV">
-<h2><span class="no">9</span>配套视频：本地路径 · 共 5 段</h2>
+<h2><span class="no">10</span>配套视频：本地路径 · 共 5 段</h2>
 <p class="sub">对应本机的希赛精讲视频，根目录 <code>~/Downloads/软考视频课程/</code>（页面里的链接是相对路径 <code>../../../Downloads/软考视频课程/</code>，从 <code>09-考点图解/</code> 往上 3 级）。在浏览器 / Obsidian 里直接打开本页时，点任意一行即用默认播放器播放该视频；点行尾 <button class="vcp vcp-demo" type="button" tabindex="-1" aria-hidden="true"></button> 可复制完整路径。若是在 WorkBuddy 预览面板里（本地服务加载，浏览器不允许打开本地文件），点视频行会自动复制完整路径并提示，把路径粘到访达「前往文件夹」即可播放。</p>
 <div class="vgroups">
 <div class="vgroup">
@@ -1757,7 +1766,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 </section>
 
 <section id="sO">
-<h2><span class="no">10</span>关联 Obsidian 知识库</h2>
+<h2><span class="no">11</span>关联 Obsidian 知识库</h2>
 <p class="sub">点下面的卡片直接跳到知识库里对应的笔记（需要先打开 Obsidian）。</p>
 <div class="links">
 <a class="ob" href="https://lujaywang.github.io/"><b>Serverless · 知识卡</b><span>三形态、五特征、五代价、与容器对比、案例模式</span><span class="go">在 Obsidian 打开 →</span></a>
@@ -1779,7 +1788,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <script>
 (function(){
   var PAGE = '43-Serverless-考点卡';
-  var QUIZ = [];
+  var QUIZ = [{"src":"2024上 · 综合知识 · 第48题","stem":"以下关于事件和事件驱动的描述中，()是不正确的。","opts":["事件是可以被窗体或控件识别的操作","事件可以由用户操作触发","一个事件的发生不会影响另一个事件","事件可以由系统的状态改变触发"],"a":2,"exp":"原库无解析：按教材对应章节与选项表述判断。","i":"7923c568"},{"src":"自编 · 知识点精练","stem":"Serverless 的三种主要形态是（ ）。","opts":["FaaS、BaaS、Serverless 容器","IaaS、PaaS、SaaS","虚拟机、容器、裸金属","单体、微服务、SOA"],"a":0,"exp":"Serverless 三形态：FaaS（函数即服务）、BaaS（后端即服务）、Serverless 容器（如 Fargate/Knative）。","i":"85ba9acc"},{"src":"自编 · 知识点精练","stem":"下列产品与 Serverless 形态对应正确的是（ ）。","opts":["AWS Lambda — Serverless 容器；Knative — FaaS","AWS Lambda — FaaS；AWS Fargate/Knative — Serverless 容器","Firebase — FaaS；阿里云函数计算 — BaaS","所有容器平台都缩不到 0，不属于 Serverless"],"a":1,"exp":"FaaS 代表：AWS Lambda、阿里云函数计算；BaaS 代表：Firebase、托管数据库 / 认证 / 存储；Serverless 容器：AWS Fargate、Knative。","i":"25cd7790"},{"src":"自编 · 知识点精练","stem":"下列哪项不是 Serverless 的核心特征？（ ）","opts":["免运维（无需管理服务器与操作系统）","自动弹性并可缩容到 0","按执行计费（调用次数 + 执行时长）","实例内本地状态可长期保存"],"a":3,"exp":"Serverless 五特征：免运维、自动弹性（含缩到 0）、事件驱动、按执行计费、无状态。实例不保证复用，本地状态不可依赖。","i":"812ead3d"},{"src":"自编 · 知识点精练","stem":"Serverless 函数必须无状态，根本原因是（ ）。","opts":["无状态更容易写单元测试","平台随时可能销毁或新建实例，实例不保证复用；同时按需执行也要求状态外置","无状态可以降低内存占用","函数不支持读写数据库"],"a":1,"exp":"实例不保证复用，本地内存中的状态不可依赖；会话与文件必须外置到 Redis、数据库或对象存储。","i":"90d1ecf7"},{"src":"自编 · 知识点精练","stem":"关于 Serverless 的冷启动，下列说法正确的是（ ）。","opts":["冷启动是指数据库连接超时","新实例初始化需要 100ms 到数秒，可通过预留实例 / 预热、精简依赖包、选择更小运行时缓解","冷启动只发生在首次部署时","冷启动无法缓解"],"a":1,"exp":"冷启动 = 新实例初始化（拉镜像 / 初始化运行时）带来的延迟，100ms–数秒；缓解：预留实例 / 预热、精简依赖、小运行时。","i":"2fc96384"},{"src":"自编 · 知识点精练","stem":"主流 Serverless 平台单次函数执行时长上限通常约为（ ），因此长任务应（ ）。","opts":["15 秒；放在函数内循环重试","15 分钟；拆分为编排流程或改用容器 / 长期服务","24 小时；无需处理","没有上限；任意长任务都可直接跑"],"a":1,"exp":"常见 FaaS 单次执行上限约 15 分钟；长任务应拆分编排（如 Step Functions）或转容器 / 常驻服务。","i":"ab27d0d0"},{"src":"自编 · 知识点精练","stem":"关于 Serverless 的计费方式，下列说法正确的是（ ）。","opts":["按预留服务器节点时长计费，与调用量无关","按调用次数 + 执行时长（如 GB·秒）计费；高频长时间任务反而可能更贵","完全不收费","只按代码行数计费"],"a":1,"exp":"按实际执行计费（调用次数 + 执行时长 × 内存规格）；低频突发任务省成本，高频长任务单价可能高于容器。","i":"752d8720"},{"src":"自编 · 知识点精练","stem":"某业务流量稳定、存在大量长连接和长任务，选型时应优先考虑（ ）。","opts":["FaaS，因为弹性最好","容器 + Kubernetes，因为负载可预测、长任务 / 长连接更适合","都无所谓，成本相同","只用定时触发器"],"a":1,"exp":"稳定高负载 / 长连接 / 长任务选容器 / K8s；突发、低频、事件驱动选 FaaS。判据是负载是否可预测、是否长驻。","i":"ae844e2c"},{"src":"自编 · 知识点精练","stem":"下列场景最适合采用 Serverless 的是（ ）。","opts":["上传图片后自动压缩转码","需要维持数小时长连接的实时对局服务器","核心交易链路，要求极低且稳定的延迟","持续满载运行的大数据分析集群"],"a":0,"exp":"图片处理属于对象存储事件触发的异步、突发任务，适合 FaaS；长连接、极低延迟核心交易、长期满载任务不适合。","i":"ecbd3cab"},{"src":"自编 · 知识点精练","stem":"Serverless 的主要代价不包括（ ）。","opts":["冷启动延迟","执行时长上限","无状态导致状态需外置","需要自行维护宿主机操作系统补丁"],"a":3,"exp":"Serverless 免运维，不需要自己维护主机；主要代价是冷启动、时长上限、无状态、并发 / 连接限制、厂商锁定。","i":"b2fbe794"},{"src":"自编 · 知识点精练","stem":"为降低 Serverless 的厂商锁定风险，较合理的做法是（ ）。","opts":["把业务逻辑全部写进云厂商专有 SDK","使用标准协议（HTTP、消息）与抽象适配层，或选用 Knative 等可移植方案","禁止使用任何托管服务","把所有函数改成单体应用"],"a":1,"exp":"厂商锁定来自触发器、SDK、权限模型差异；应对：标准协议、抽象适配层、Knative / 开源框架，并评估迁移成本。","i":"ab3f67e2"},{"src":"自编 · 知识点精练","stem":"关于 Serverless 与云原生的关系，下列说法正确的是（ ）。","opts":["Serverless 与云原生无关","Serverless 是容器与微服务的进一步抽象，可视为云原生形态之一，但代价是控制力下降","Serverless 比虚拟机控制力更强","云原生只能用 Serverless 实现"],"a":1,"exp":"物理机 → 虚拟机 → 容器 → Serverless，每一次抽象都删掉一层运维职责；Serverless 是云原生形态之一，代价是控制力下降（冷启动、限制、锁定）。","i":"26230633"}];
   var CARDS = [{"q":"Serverless 的三种形态？","a":"FaaS（函数即服务）、BaaS（后端即服务）、Serverless 容器（如 Fargate / Knative）。"},{"q":"Serverless 的五个核心特征？","a":"免运维、自动弹性（可缩到 0）、事件驱动、按执行计费、无状态。"},{"q":"Serverless 的五个代价 / 约束？","a":"冷启动延迟、执行时长上限（通常 15 分钟内）、无状态需外置、并发与连接数限制、厂商锁定。"},{"q":"什么场景不适合用 FaaS？","a":"长连接 / WebSocket、长事务或超长任务、重计算 / GPU 任务、强状态或需要本地持久盘、对冷启动极敏感的在线接口。"},{"q":"Serverless 与容器 / K8s 的定位区别？","a":"容器 / K8s 仍需管理集群与节点（或至少管调度单元），Serverless 把节点与扩缩容完全托管，按实际执行计费，但控制粒度更小、受运行时约束。"},{"q":"Serverless 与云原生的关系？","a":"Serverless 是云原生弹性 / 自动化原则的进一步抽象；云原生四要素中的容器 / 微服务 / DevOps / 服务网格仍是基础，Serverless 把「运行在哪」也托管掉。"}];
 
   var quizEl = document.getElementById('quiz');

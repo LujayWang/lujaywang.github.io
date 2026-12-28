@@ -1312,7 +1312,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     <button class="sidebtn" id="sideToggle" type="button" aria-label="打开学习地图导航">☰</button>
     <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">2.4 · DSSA</span></a>
     <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./02-ABSD-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="上一张：ABSD 基于架构的软件开发">‹ ABSD</a><a class="pnl" href="./07-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%9C%BA%E6%99%AF-%E5%9B%BE%E8%A7%A3%E8%AE%B0%E5%BF%86%E5%8D%A1.html" title="下一张：质量属性与质量属性场景">质量属性 ›</a></nav>
-    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch2" title="练整章：软件架构设计 · 9 道选择题">练本章 <i>9</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
+    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch2" title="练整章：软件架构设计 · 101 道选择题">练本章 <i>101</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
   </div>
 </header>
 
@@ -1726,9 +1726,9 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 
   <!-- 9 quiz -->
   <section id="s9">
-    <h2><span class="no">9</span>真题演练（10 题）</h2>
+    <h2><span class="no">9</span>真题演练（11 题）</h2>
     <p class="sub">2021下 ~ 2026上，9 套里 7 套出现。2025下、2026上为考生回忆版。</p>
-    <div class="scorebar"><span id="score">已答 0/10 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
+    <div class="scorebar"><span id="score">已答 0/11 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
     <div id="quiz"></div>
   </section>
 
@@ -1796,19 +1796,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <script>
 (function(){
   var PAGE = 'dssa';
-  var QUIZ = [
-    {src:'2021下 · 综合 49', stem:'DSSA 是指特定应用领域中为一组应用提供组织结构参考的标准软件架构。从功能覆盖的范围角度，（ ）定义了一个特定的系统族，包含整个系统族内的多个系统，可作为该领域系统的可行解决方案的一个通用软件架构。', opts:['垂直域','水平域','功能域','属性域'], a:0, exp:'DSSA 从功能覆盖角度分为垂直域和水平域：垂直域定义一个完整的系统族，覆盖从顶层到底层的完整功能（例：航空电子系统）。'},
-    {src:'2022下 · 综合 53', stem:'DSSA 实施过程中包含一些基本活动。其中，领域模型是（ ）阶段的主要目标。', opts:['领域设计','领域实现','领域分析','领域工程'], a:2, exp:'领域分析 → 领域模型；领域设计 → DSSA 参考架构；领域实现 → 可复用构件。'},
-    {src:'2023下 · 综合 35', stem:'关于 DSSA（特定领域软件架构）说法正确的是（ ）。', opts:['DSSA 适用于所有领域','不同领域的 DSSA 使用方法完全相同','由于领域不同，DSSA 使用存在一定差异','DSSA 主要用于制造业领域'], a:2, exp:'DSSA 的核心价值在于领域特定性：不同领域（航空、金融、嵌入式等）的 DSSA 因领域特性不同而存在差异。'},
-    {src:'2023下 · 综合 50（第 1 空）', stem:'在 DSSA 中，领域分析阶段获得的主要成果是（ ）。', opts:['领域概念模型','领域对象模型','领域模型','系统上下文模型'], a:2, exp:'领域分析的产出是领域模型（描述领域内共同需求与特征）。'},
-    {src:'2023下 · 综合 51（第 2 空）', stem:'在 DSSA 中，领域设计阶段获得的是（ ）。', opts:['领域专用语言','参考架构','特定领域软件架构','构件规格说明'], a:2, exp:'领域设计阶段产出 DSSA 本身（特定领域软件架构），即该领域的参考架构。B「参考架构」是它的同义表述，命题取教材原文术语「特定领域软件架构」。'},
-    {src:'2024上 · 综合 29', stem:'在特定应用领域软件体系结构的设计中，（ ）阶段的主要目标是获得领域模型。', opts:['领域实现','领域设计','领域建模','领域分析'], a:3, exp:'获得领域模型 = 领域分析阶段的目标。与 2022下 53、2023下 50 互证。'},
-    {src:'2024下 · 综合 61', stem:'下面关于 DSSA（Domain Specific Software Architecture）说法正确的是（ ）。', opts:['DSSA 的建立过程是并发的、递归的和反复进行的','在 DSSA 中，定义领域特定的元素阶段的重点是确定什么在感兴趣的领域中以及本过程到何时结束，这个阶段的一个关键输出是领域中的应用应该满足一系列用户的需求','定义领域模型和体系结构阶段的目标是通过为 DSSA 增加构件，使它能够被用来产生问题域中的新应用','在不同的领域中，DSSA 的创建和使用过程完全相同'], a:0, exp:'DSSA 建立过程的 5 个阶段是并发的、递归的、反复的（螺旋模型）。B 把「定义领域范围」的目标说成「定义领域特定元素」；C 把「增加构件」说成「定义领域模型和体系结构」；D 错（不同领域有差异）。'},
-    {src:'2025下 · 综合 61', stem:'特定领域软件架构（DSSA）从功能覆盖的范围角度，（ ）定义了一个特定的系统族中包含的产品。', opts:['垂直域','水平域','领域模型','参考架构'], a:0, exp:'与 2021下 49 同一考点：垂直域定义了一个特定系统族，包含整个系统族内的多个系统。'},
-    {src:'2026上 · 综合 61', stem:'DSSA 建立过程可分为多个阶段，以（ ）的方式进行。', opts:['单线程','螺旋迭代','瀑布串行','非递归'], a:1, exp:'DSSA 建立过程是并发、递归、反复进行的，即螺旋迭代。'},
-    {src:'2026上 · 综合 62', stem:'编译领域字典和领域术语的同义词词典是（ ）的目标。', opts:['定义领域模型和体系结构阶段','定义领域范围阶段','定义领域特定的元素阶段','定义领域特定的设计和实现需求约束阶段'], a:2, exp:'「定义领域特定的元素」阶段的目标包括建立领域字典、整理领域术语及同义词词典。'}
-  ];
-
+  var QUIZ = [{"i":"84692d90","src":"2021下 · 综合 49","stem":"DSSA 是指特定应用领域中为一组应用提供组织结构参考的标准软件架构。从功能覆盖的范围角度，（ ）定义了一个特定的系统族，包含整个系统族内的多个系统，可作为该领域系统的可行解决方案的一个通用软件架构。","opts":["垂直域","水平域","功能域","属性域"],"a":0,"exp":"DSSA 从功能覆盖角度分为垂直域和水平域：垂直域定义一个完整的系统族，覆盖从顶层到底层的完整功能（例：航空电子系统）。"},{"i":"81167fb8","src":"2022下 · 综合 53","stem":"DSSA 实施过程中包含一些基本活动。其中，领域模型是（ ）阶段的主要目标。","opts":["领域设计","领域实现","领域分析","领域工程"],"a":2,"exp":"领域分析 → 领域模型；领域设计 → DSSA 参考架构；领域实现 → 可复用构件。"},{"i":"46c4c784","src":"2023下 · 综合 35","stem":"关于 DSSA（特定领域软件架构）说法正确的是（ ）。","opts":["DSSA 适用于所有领域","不同领域的 DSSA 使用方法完全相同","由于领域不同，DSSA 使用存在一定差异","DSSA 主要用于制造业领域"],"a":2,"exp":"DSSA 的核心价值在于领域特定性：不同领域（航空、金融、嵌入式等）的 DSSA 因领域特性不同而存在差异。"},{"i":"0f405ba1","src":"2023下 · 综合 50（第 1 空）","stem":"在 DSSA 中，领域分析阶段获得的主要成果是（ ）。","opts":["领域概念模型","领域对象模型","领域模型","系统上下文模型"],"a":2,"exp":"领域分析的产出是领域模型（描述领域内共同需求与特征）。"},{"i":"aca9b750","src":"2023下 · 综合 51（第 2 空）","stem":"在 DSSA 中，领域设计阶段获得的是（ ）。","opts":["领域专用语言","参考架构","特定领域软件架构","构件规格说明"],"a":2,"exp":"领域设计阶段产出 DSSA 本身（特定领域软件架构），即该领域的参考架构。B「参考架构」是它的同义表述，命题取教材原文术语「特定领域软件架构」。"},{"i":"36f15fbc","src":"2024上 · 综合 29","stem":"在特定应用领域软件体系结构的设计中，（ ）阶段的主要目标是获得领域模型。","opts":["领域实现","领域设计","领域建模","领域分析"],"a":3,"exp":"获得领域模型 = 领域分析阶段的目标。与 2022下 53、2023下 50 互证。"},{"i":"94c1c116","src":"2024下 · 综合 61","stem":"下面关于 DSSA（Domain Specific Software Architecture）说法正确的是（ ）。","opts":["DSSA 的建立过程是并发的、递归的和反复进行的","在 DSSA 中，定义领域特定的元素阶段的重点是确定什么在感兴趣的领域中以及本过程到何时结束，这个阶段的一个关键输出是领域中的应用应该满足一系列用户的需求","定义领域模型和体系结构阶段的目标是通过为 DSSA 增加构件，使它能够被用来产生问题域中的新应用","在不同的领域中，DSSA 的创建和使用过程完全相同"],"a":0,"exp":"DSSA 建立过程的 5 个阶段是并发的、递归的、反复的（螺旋模型）。B 把「定义领域范围」的目标说成「定义领域特定元素」；C 把「增加构件」说成「定义领域模型和体系结构」；D 错（不同领域有差异）。"},{"i":"383ac1d4","src":"2025下 · 综合 61","stem":"特定领域软件架构（DSSA）从功能覆盖的范围角度，（ ）定义了一个特定的系统族中包含的产品。","opts":["垂直域","水平域","领域模型","参考架构"],"a":0,"exp":"与 2021下 49 同一考点：垂直域定义了一个特定系统族，包含整个系统族内的多个系统。"},{"i":"a8c13940","src":"2026上 · 综合 61","stem":"DSSA 建立过程可分为多个阶段，以（ ）的方式进行。","opts":["单线程","螺旋迭代","瀑布串行","非递归"],"a":1,"exp":"DSSA 建立过程是并发、递归、反复进行的，即螺旋迭代。"},{"i":"c264f96a","src":"2026上 · 综合 62","stem":"编译领域字典和领域术语的同义词词典是（ ）的目标。","opts":["定义领域模型和体系结构阶段","定义领域范围阶段","定义领域特定的元素阶段","定义领域特定的设计和实现需求约束阶段"],"a":2,"exp":"「定义领域特定的元素」阶段的目标包括建立领域字典、整理领域术语及同义词词典。"},{"i":"d4b23f86","src":"2021下 · 综合 50","stem":"（）定义了在多个系统和多个系统族中功能区域的共有部分，在子系统级上涵盖多个系统族的特定部分功能。","opts":["垂直域","水平域","功能域","属性域"],"a":1,"exp":"水平域定义跨多个系统族的共有功能部分，如用户界面、数据库访问等通用功能，这些功能在多个不同领域的系统中都会用到。"}];
   var CARDS = [
     {q:'DSSA 全称 + 一句话定义？', a:'Domain-Specific Software Architecture。特定应用领域中，为一组应用提供组织结构参考的标准软件架构（参考架构）；面向一族系统，不是单个系统。'},
     {q:'领域工程三阶段与产出？', a:'领域分析 → 领域模型；领域设计 → DSSA（参考架构）；领域实现 → 可复用构件（构件库）。口诀：模—架—件。'},
@@ -1851,6 +1839,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
           d.querySelector('.sol').hidden = false;
           answered++; if (ok) right++;
           scoreEl.textContent = '已答 ' + answered + '/' + QUIZ.length + ' · 正确 ' + right;
+            try { if (window.WB && window.WB.recordQuiz && q.i) window.WB.recordQuiz(q.i, ok); } catch(e){}
         });
         opts.appendChild(b);
       });

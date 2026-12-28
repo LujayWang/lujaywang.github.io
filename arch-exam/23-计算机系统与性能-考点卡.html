@@ -1571,7 +1571,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 }
 </style>
 </head>
-<body data-page="23-计算机系统与性能-考点卡" data-prev="30-计算机硬件与存储-考点卡" data-next="31-操作系统-考点卡" data-nquiz="0" data-nvid="5">
+<body data-page="23-计算机系统与性能-考点卡" data-prev="30-计算机硬件与存储-考点卡" data-next="31-操作系统-考点卡" data-nquiz="20" data-nvid="5">
 
 <aside class="side" id="side" aria-label="章节目录导航">
   <div class="side-head"><a class="side-brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html"><span class="logo">考</span><b>架构考点</b></a><button class="side-x" id="sideX" type="button" aria-label="关闭导航">✕</button></div>
@@ -1590,7 +1590,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
     <button class="sidebtn" id="sideToggle" type="button" aria-label="打开学习地图导航">☰</button>
     <a class="brand" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html" title="回学习台"><span class="logo">考</span><span class="bt">架构考点</span><span class="bsep">/</span><span class="bcur">3.2 · 流水线与性能</span></a>
     <nav class="tabs" aria-label="页面导航"><a class="pnl" href="./30-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A1%AC%E4%BB%B6%E4%B8%8E%E5%AD%98%E5%82%A8-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="上一张：计算机硬件与存储：存储层次 · Cache · RAID">‹ 硬件与存储</a><a class="pnl" href="./31-%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F-%E8%80%83%E7%82%B9%E5%8D%A1.html" title="下一张：操作系统：进程 · PV · 死锁 · 存储管理">操作系统 ›</a></nav>
-    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch3" title="练整章：计算机系统基础 · 18 道选择题">练本章 <i>18</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
+    <div class="acts"><a class="iconbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html?focus=1" title="全站检索（/）" aria-label="全站检索"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a><button class="iconbtn" id="favBtn" type="button" title="收藏本页（B）" aria-label="收藏本页">☆</button><button class="iconbtn" id="themeBtn" type="button" title="切换主题（T）" aria-label="切换主题">◐</button><a class="quizbtn" href="./00-%E6%80%BB%E7%9B%AE%E5%BD%95%E4%B8%8E%E6%A3%80%E7%B4%A2.html#quiz-ch3" title="练整章：计算机系统基础 · 45 道选择题">练本章 <i>45</i></a><a class="vault" href="https://lujaywang.github.io/">打开知识卡</a></div>
   </div>
 </header>
 
@@ -1600,10 +1600,10 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <div class="kicker"><b>学习顺序 3.2</b><span>第2章 2.3 + 2.15 · V12 12.16.2 / 12.10–12.13 · 综合知识计算题</span><i>·</i><span>更新 2026-12-28</span></div>
 <h1>流水线与性能计算：流水线 · 阿姆达尔 · 性能评价</h1>
 <p class="lead">流水线把一条指令拆成 k 段并行，<b>吞吐率上去了、单条延迟没变</b>。要算的只有四个量：周期、执行时间、吞吐率、加速比；再加阿姆达尔定律算「局部优化的天花板」，以及 CPI / MIPS / 性能评价四类。</p>
-<div class="chips"><span class="chip"><b>综合知识</b> 流水线时间 / 吞吐率 / 加速比</span><span class="chip"><b>综合知识</b> 阿姆达尔上限 / CPI·MIPS</span><span class="chip"><b>论文</b> 性能优化段的口径</span><span class="chip"><b>6</b> 张记忆卡</span><span class="chip acc"><b>口诀 4 条</b></span><span class="chip acc">已对照 PPT · <b>4</b> 段</span><span class="chip acc"><b>2</b> 个子章节</span></div>
+<div class="chips"><span class="chip"><b>综合知识</b> 流水线时间 / 吞吐率 / 加速比</span><span class="chip"><b>综合知识</b> 阿姆达尔上限 / CPI·MIPS</span><span class="chip"><b>论文</b> 性能优化段的口径</span><span class="chip">本页 <b>20</b> 道练习</span><span class="chip"><b>6</b> 张记忆卡</span><span class="chip acc"><b>口诀 4 条</b></span><span class="chip acc">已对照 PPT · <b>4</b> 段</span><span class="chip acc"><b>2</b> 个子章节</span></div>
 <div class="heroact"><a class="hjump" href="#sV" title="跳到本页配套视频（本地 5 段）">▶ <b>本地视频</b> V12 12.16.2 流水线 + 12.10–12.13 性能指标 / 调整 / 阿姆达尔 / 评价 · 5 段</a></div>
 <details class="starhelp"><summary>星条怎么读：对齐希赛 PPT 的重要程度</summary><p class="starleg">标题后的星星 = 该块内容的<b>重要程度</b>，<b>对齐希赛 2023 精讲 PPT</b> 每章「课程内容提要」的星级（PPT ★★★★★=5 / ★★★★=4 / ★★★=3 / ★★=2 / ★=1；半星 = 同主题内再细分）：<span class="stars" style="--v:5" role="img" aria-label="5 星 必考"></span><b>5</b> 必考　<span class="stars" style="--v:4" role="img" aria-label="4 星 重点"></span><b>4</b> 重点　<span class="stars" style="--v:3" role="img" aria-label="3 星 常考"></span><b>3</b> 常考　<span class="stars" style="--v:2" role="img" aria-label="2 星 熟悉"></span><b>2</b> 熟悉　<span class="stars" style="--v:1" role="img" aria-label="1 星 了解"></span><b>1</b> 了解。鼠标悬停星条看精确档位；先吃透 4★ 以上，3★ 常考，2★ 以下先略过。「子章节精学」里每个子章节同样按星标重要程度（不高于所属主题的 PPT 星）。</p></details>
-<details class="tocd"><summary>本页目录 <i>10 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 流水线与性能计算</a><a href="#sP">3 课件精讲（PPT）</a><a href="#sU">4 子章节精学</a><a href="#sM">5 记忆口诀</a><a href="#sD">6 真题分布</a><a href="#sF">7 记忆卡片</a><a href="#sC">8 自测清单</a><a href="#sV">9 配套视频</a><a href="#sO">10 关联知识库</a></div></details>
+<details class="tocd"><summary>本页目录 <i>11 节</i></summary><div class="toc"><a href="#s1">1 考点地图</a><a href="#c1">2 流水线与性能计算</a><a href="#sP">3 课件精讲（PPT）</a><a href="#sU">4 子章节精学</a><a href="#sM">5 记忆口诀</a><a href="#sQ">6 真题演练</a><a href="#sD">7 真题分布</a><a href="#sF">8 记忆卡片</a><a href="#sC">9 自测清单</a><a href="#sV">10 配套视频</a><a href="#sO">11 关联知识库</a></div></details>
 <div class="kwrow"><span class="kw">流水线</span><span class="kw">吞吐率</span><span class="kw">加速比</span><span class="kw">阿姆达尔定律</span><span class="kw">CPI</span><span class="kw">MIPS</span><span class="kw">MFLOPS</span><span class="kw">主频</span><span class="kw">外频</span><span class="kw">倍频</span><span class="kw">基准测试</span><span class="kw">性能评价</span><span class="kw">性能调整</span></div>
 </div>
 
@@ -1725,29 +1725,38 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 </div>
 </section>
 
+<section id="sQ">
+<h2><span class="no">6</span>真题演练 / 自编练习（20 题）</h2>
+<p class="sub">点选项即判对错、出解析。共 20 题：12 道本地真题（2020下–2026上，共 9 套）+ 8 道按本页知识点自编（来源标「自编」）；2025下、2026上为考生回忆版，题干可能不完整。</p>
+<div class="scorebar"><span id="score">已答 0/20 · 正确 0</span><button class="btn" id="reset" type="button">重做本组</button></div>
+<div id="quiz"></div>
+<p class="figcap" style="margin-top:10px">口径说明：只选与本页考点直接相关的综合知识题；多问题只取其中一题；已避开 07 / 08 两页用过的题；2024下 65–69 题干为来源重构版（已标「来源重构」）；2024上 64 / 68 / 73 / 75 原库缺解析或缺选项，未收录。</p>
+</section>
+
 <section id="sD">
-<h2><span class="no">6</span>真题分布（综合 · 案例 · 论文）</h2>
+<h2><span class="no">7</span>真题分布（综合 · 案例 · 论文）</h2>
 <p class="sub">综合知识按本页关键词从 9 套真题里命中的题数；案例 / 论文按题目与材料关键词自动匹配，用来判断「这一章在案例和论文里怎么考」。</p>
+<div class="tbl"><table class="small"><thead><tr><th>年份</th><th>本页相关综合知识题数</th></tr></thead><tbody><tr><td><b>2025下</b></td><td>5</td></tr><tr><td><b>2024上</b></td><td>2</td></tr><tr><td><b>2021下</b></td><td>1</td></tr><tr><td><b>2025上</b></td><td>1</td></tr><tr><td><b>2023下</b></td><td>1</td></tr><tr><td><b>2022下</b></td><td>1</td></tr><tr><td><b>2020下</b></td><td>1</td></tr></tbody></table></div>
 <h3>案例怎么考</h3><ul class="qlist"><li><span class="yr">2020下</span>Web系统架构 — SSM框架与工业检测（试题五）</li><li><span class="yr">2020下</span>Redis缓存与数据管理（试题四）</li><li><span class="yr">2021下</span>Web应用 — 云平台智能家居（试题五）</li><li><span class="yr">2021下</span>数据库 — 反规范化设计与Redis同步（试题四）</li><li><span class="yr">2022下</span>数据库（同步和异步、缓存分片、布隆过滤器）（试题四）</li><li><span class="yr">2023下</span>数据库与缓存（Redis数据丢失、读写分离）（试题三）</li><li><span class="yr">2024下</span>质量属性（试题一）</li><li><span class="yr">2025上</span>架构评估 — 在线大模型训练平台（试题一）</li></ul>
 <h3>论文怎么考</h3><ul class="qlist"><li><span class="yr">2025下</span>论软件系统的性能测试</li><li><span class="yr">2026上</span>论高并发系统的设计与实践</li></ul>
 </section>
 
 <section id="sF">
-<h2><span class="no">7</span>记忆卡片（6 张）：点一下翻面</h2>
+<h2><span class="no">8</span>记忆卡片（6 张）：点一下翻面</h2>
 <p class="sub">正面是问题，点开看答案。每天 3 分钟过一遍，答不上的回看对应小节。</p>
 <div class="scorebar"><button class="btn solid" type="button" id="flipAll">全部翻开</button><button class="btn" type="button" id="flipNone">全部盖住</button><button class="btn" type="button" id="shuffle">打乱顺序</button><span id="fcstat">0 / 6 已翻看</span></div>
 <div id="cards"></div>
 </section>
 
 <section id="sC">
-<h2><span class="no">8</span>自测清单：能做到才算过</h2>
+<h2><span class="no">9</span>自测清单：能做到才算过</h2>
 <div class="card"><div class="bar"><i id="bar"></i></div>
 <p class="figcap" id="chkhint">勾选进度自动保存在本机浏览器</p>
 <ul class="chk-list"><li><input type="checkbox" class="chk" id="k1" data-k="k1"><label for="k1">能算流水线周期、总时间、吞吐率与加速比（含找最慢段）</label></li><li><input type="checkbox" class="chk" id="k2" data-k="k2"><label for="k2">能默写阿姆达尔公式与上限，并解释 f 与 s</label></li><li><input type="checkbox" class="chk" id="k3" data-k="k3"><label for="k3">能换算主频 / 外频 / 倍频，写出 CPI 与 MIPS 公式</label></li><li><input type="checkbox" class="chk" id="k4" data-k="k4"><label for="k4">能说出性能评价四类方法与性能调整的流程</label></li><li><input type="checkbox" class="chk" id="k5" data-k="k5"><label for="k5">本页真题正确率 ≥ 80%</label></li></ul></div>
 </section>
 
 <section id="sV">
-<h2><span class="no">9</span>配套视频：本地路径 · 共 5 段</h2>
+<h2><span class="no">10</span>配套视频：本地路径 · 共 5 段</h2>
 <p class="sub">对应本机的希赛精讲视频，根目录 <code>~/Downloads/软考视频课程/</code>（页面里的链接是相对路径 <code>../../../Downloads/软考视频课程/</code>，从 <code>09-考点图解/</code> 往上 3 级）。在浏览器 / Obsidian 里直接打开本页时，点任意一行即用默认播放器播放该视频；点行尾 <button class="vcp vcp-demo" type="button" tabindex="-1" aria-hidden="true"></button> 可复制完整路径。若是在 WorkBuddy 预览面板里（本地服务加载，浏览器不允许打开本地文件），点视频行会自动复制完整路径并提示，把路径粘到访达「前往文件夹」即可播放。</p>
 <div class="vgroups">
 <div class="vgroup">
@@ -1765,7 +1774,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 </section>
 
 <section id="sO">
-<h2><span class="no">10</span>关联 Obsidian 知识库</h2>
+<h2><span class="no">11</span>关联 Obsidian 知识库</h2>
 <p class="sub">点下面的卡片直接跳到知识库里对应的笔记（需要先打开 Obsidian）。</p>
 <div class="links">
 <a class="ob" href="https://lujaywang.github.io/"><b>流水线与性能计算 · 知识卡</b><span>流水线四公式、阿姆达尔、CPI / MIPS、四类评价</span><span class="go">在 Obsidian 打开 →</span></a>
@@ -1787,7 +1796,7 @@ html[data-theme="dark"] .errbar b{color:#ff9b95}
 <script>
 (function(){
   var PAGE = '23-计算机系统与性能-考点卡';
-  var QUIZ = [];
+  var QUIZ = [{"src":"2025下 · 综合知识 · 第49题","stem":"CPU的频率有主频、倍频和外频。某处理器外频是200MHz，倍频是13，该款处理器的主频是（）。","opts":["15.38MHz","200MHz","2.6GHz","1300MHz"],"a":2,"exp":"主频 = 外频 × 倍频 = 200MHz × 13 = 2600MHz = 2.6GHz。","i":"f53e4291"},{"src":"2025下 · 综合知识 · 第42题","stem":"以下关于计算机性能改进的叙述中，正确的是（）。","opts":["使用虚存的计算机系统如果主存太小，则页面交换频率将增加，CPU使用效率就会降低，因此应当增加更多的内存","如果某计算机系统的CPU利用率已经很高，则增加内存可以显著提高系统性能","如果磁盘利用率不高，则减少内存不会影响系统性能","增加CPU数量总是能提高系统的性能"],"a":0,"exp":"虚存系统中主存过小会导致频繁页面交换（抖动），CPU大量时间花在处理页面中断上，效率降低。增加内存可以减少页面交换，提高CPU利用效率。","i":"162fbcb8"},{"src":"2025下 · 综合知识 · 第31题","stem":"在实际应用中，用户通常依靠评价程序来测试系统性能。以下评价程序中，（）的评测准确程度最低。","opts":["真实程序","核心程序","小型基准测试程序","合成基准测试程序"],"a":3,"exp":"评测准确程度从高到低：真实程序 > 核心程序 > 小型基准测试程序 > 合成基准测试程序。","i":"908c155d"},{"src":"2025下 · 综合知识 · 第43题","stem":"GPU目前已广泛应用于各行各业，最新的GPU峰值性能可高达（）以上。","opts":["1 TFlops","10 TFlops","100 TFlops","1000 TFlops"],"a":2,"exp":"最新的高端GPU（如NVIDIA H100、H200等）峰值性能已经超过100 TFlops（FP32精度），部分在特定精度下甚至更高。","i":"1aa9e9fd"},{"src":"2024上 · 综合知识 · 第53题","stem":"性能是指(53)，可通过(54)提高系统的性能。","opts":["处理事务所需的时间或单位时间内处理事务的数量","快速且低成本地修改或改变系统的能力","将体系结构扩展或修改为新结构的能力","系统完成期望工作功能的能力"],"a":0,"exp":"原库无解析：按教材对应章节与选项表述判断。","i":"3b129e59"},{"src":"2024上 · 综合知识 · 第54题","stem":"性能是指(53)，可通过(54)提高系统的性能。","opts":["审计跟踪","增加资源（如CPU、内存）","主动冗余","Ping/Echo"],"a":1,"exp":"原库无解析：按教材对应章节与选项表述判断。","i":"41a238e8"},{"src":"2021下 · 综合知识 · 第54题","stem":"性能是指系统的响应能力，即经过多长时间才能对某个事件做出响应，或者在某段时间内系统所能处理的事件的（）。","opts":["个数","速度","消耗","故障率"],"a":0,"exp":"性能指标包括响应时间和吞吐量，吞吐量是指单位时间内系统能处理的事件个数（如每秒处理的请求数）。","i":"28e0fe43"},{"src":"2025上 · 综合知识 · 第17题","stem":"不属于 Web 服务器性能评测方法的是 ()","opts":["基准性能测试","压力测试","可靠性测试","UI 测试"],"a":3,"exp":"在 Web 服务器的测试中,反映其性能的指标主要有: 最大并发连接数、响应延迟和吞吐量等。常见的 Web 服务器性能评测方法有基准性能测试、压力测试和可靠性测试。","i":"30d709b1"},{"src":"2023下 · 综合知识 · 第45题","stem":"关于 NPU（神经网络处理器）的说法，正确的是（ ）。","opts":["计算能力强，但能耗高","计算速度快，性能好","应用广泛，但成本高","设计复杂，性能一般"],"a":1,"exp":"NPU（Neural Processing Unit）是专门为深度学习/神经网络计算优化的处理器，特点是计算速度快、能效比高（相比CPU/GPU），擅长矩阵运算和并行计算。NPU的设计目标是高性能+低功耗，非\"能耗高\"。","i":"7c9941d2"},{"src":"2022下 · 综合知识 · 第11题","stem":"AI芯片是当前人工智能技术发展的核心技术，其能力要支持训练和推理。通常，AI芯片的技术架构包括( )等三种。","opts":["GPU、FPGA、ASIC","CPU、FPGA、DSP","GPU、CPU、ASIC","GPU、FPGA、SOC"],"a":0,"exp":"AI芯片的三种主要技术架构：GPU（图形处理器，通用并行计算）、FPGA（现场可编程门阵列，灵活可定制）、ASIC（专用集成电路，如Google TPU，性能和能效最高但灵活性最低）。这三种是业界公认的AI芯片技术路线。","i":"e388de18"},{"src":"2020下 · 综合知识 · 第60题","stem":"某在线教育平台架构设计中，\"并发用户10万，响应时间小于3秒\"这个性能需求可采用（ ）策略。","opts":["抽象接口","信息隐藏","主动冗余","资源调度"],"a":3,"exp":"提高性能可以采用资源调度策略，合理分配和调度资源来满足并发需求。","i":"91aa07ac"},{"src":"2025下 · 综合知识 · 第8题","stem":"多道程序设计技术不仅使CPU得到充分利用，同时改善I/O设备和内存的（），从而提高了整个系统的资源利用率和系统吞吐量。","opts":["稳定性","可靠性","利用率","兼容性"],"a":2,"exp":"多道程序设计的核心目标是提高系统资源利用率。通过让多个程序并发执行，提高CPU、I/O设备和内存的利用率。","i":"c91a6cef"},{"src":"自编 · 知识点精练","stem":"某流水线由取指、分析、执行三段组成，各段耗时分别为 2ns、3ns、1ns，则该流水线的周期为（ ）。","opts":["1ns","2ns","3ns","6ns"],"a":2,"exp":"流水线周期 Δt = max(各段耗时) = 3ns（最慢段决定节奏，木桶效应）。","i":"13769346"},{"src":"自编 · 知识点精练","stem":"承上题，k=3 段、Δt=3ns，连续执行 n=10 条指令，流水线执行时间 T 为（ ）。","opts":["30ns","33ns","36ns","39ns"],"a":2,"exp":"T = (k + n − 1) × Δt = (3 + 10 − 1) × 3 = 36ns。","i":"d926a8b4"},{"src":"自编 · 知识点精练","stem":"某流水线周期 Δt=2ns，其最大吞吐率是（ ）。","opts":["2.5×10^8 条/秒","5×10^8 条/秒","1×10^9 条/秒","2×10^9 条/秒"],"a":1,"exp":"最大吞吐率 = 1/Δt = 1/(2×10^-9 s) = 5×10^8 条/秒。","i":"5c46acf4"},{"src":"自编 · 知识点精练","stem":"某 4 段流水线每段耗时 2ns，连续执行 10 条指令，相比不使用流水线（每条指令 4×2ns），加速比为（ ）。","opts":["2.00","3.08","4.00","10.00"],"a":1,"exp":"T=(4+10−1)×2=26ns；非流水 10×4×2=80ns；S=80/26≈3.08。公式 S=n·k·Δt/T；n 趋于无穷时趋于 k=4。","i":"ef724bf1"},{"src":"自编 · 知识点精练","stem":"采用阿姆达尔定律：某系统中 60% 的执行时间可被优化，该部分优化后速度提升为原来的 3 倍，整个系统的加速比约为（ ）。","opts":["1.50","1.67","2.50","3.00"],"a":1,"exp":"S = 1/((1−f)+f/s) = 1/(0.4+0.6/3) = 1/0.6 ≈ 1.67。","i":"eb884668"},{"src":"自编 · 知识点精练","stem":"某程序中只有 40% 的部分可以被优化，即使把这部分优化到无穷快，整个系统的加速比上限是（ ）。","opts":["约 1.67","2.50","4.00","无穷大"],"a":0,"exp":"S 上限 = 1/(1−f) = 1/0.6 ≈ 1.67；可优化比例 f 决定天花板。","i":"3cfd3e8f"},{"src":"自编 · 知识点精练","stem":"某 CPU 主频为 2GHz，程序平均 CPI=2，执行 10^9 条指令需要的时间约为（ ）。","opts":["0.5s","1s","2s","4s"],"a":1,"exp":"时间 = 指令数 × CPI / 主频 = (10^9 × 2) / (2×10^9) = 1s。CPI = 总时钟周期数 / 指令数。","i":"4ad01e22"},{"src":"自编 · 知识点精练","stem":"下列关于计算机性能指标的说法，正确的是（ ）。","opts":["主频越高的 CPU 性能一定越高","主频高不等于性能高，还要看 CPI 与指令集效率","吞吐率就是响应时间","MIPS 越高说明程序一定运行得越快"],"a":1,"exp":"主频只是时钟频率；性能还取决于 CPI、指令条数与指令集效率。MIPS 受指令集与程序类型影响，不能跨体系结构直接比较。","i":"328b7b9e"}];
   var CARDS = [{"q":"k 段流水线执行 n 条指令的时间、吞吐率与加速比？","a":"T = (k + n − 1)·Δt（Δt 为最慢段耗时）；TP = n / T，最大吞吐率 1/Δt；S = n·k·Δt / T，n 大时趋近 k。"},{"q":"阿姆达尔定律的公式与结论？","a":"S = 1 / ((1−f) + f/s)；f 为可优化部分比例，s 为该部分加速倍数。即使 s→∞，S 也不超过 1/(1−f)。"},{"q":"CPI、MIPS、MFLOPS 的定义与换算？","a":"CPI = 总周期 / 总指令数；MIPS = 指令条数 / (执行时间×10^6) = 主频 / CPI = 主频 × IPC；MFLOPS = 浮点操作次数 / (执行时间×10^6)。"},{"q":"主频、外频、倍频的关系？","a":"主频 = 外频 × 倍频；CPU 时钟周期 = 1 / 主频。例：外频 200MHz × 倍频 13 = 2.6GHz。"},{"q":"性能评价的四类方法？","a":"时钟频率（主频 / CPI）、基准测试程序（真实程序 / 核心程序 / 小型基准 / 合成基准）、理论分析（Amdahl 定律）、仿真。"},{"q":"性能调整的对象与方法？","a":"数据库调 CPU / 内存、查询语句、进程线程、日志；应用调可用性、响应时间、并发用户数、资源占用；方法 = 查找并消除瓶颈：准备 → 收集 → 配置 → 设目标 → 测试。"}];
 
   var quizEl = document.getElementById('quiz');
